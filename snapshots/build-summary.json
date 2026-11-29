@@ -1,40 +1,40 @@
 {
   "success": true,
-  "generatedAt": "2026-11-28T14:21:02+00:00",
+  "generatedAt": "2026-11-29T14:19:36+00:00",
   "categoriesRequested": [
-    "pasta",
-    "pasta integrale",
-    "riso",
-    "riso basmati",
-    "farro",
-    "orzo",
-    "cous cous",
-    "quinoa",
-    "polenta",
-    "gnocchi",
-    "passata",
-    "passata di pomodoro",
-    "pomodori pelati",
-    "sugo pronto",
-    "pesto",
-    "tonno",
-    "tonno in scatola",
-    "sgombro in scatola",
-    "ceci",
-    "lenticchie",
-    "fagioli",
-    "legumi in scatola",
-    "mais in scatola",
-    "aceto",
-    "fette biscottate",
-    "pandoro",
-    "latte",
-    "yogurt",
-    "acqua",
-    "caffe"
+    "aceto balsamico",
+    "olio",
+    "olio extravergine",
+    "sale",
+    "sale iodato",
+    "zucchero",
+    "dolcificante",
+    "farina",
+    "semola",
+    "lievito",
+    "brodo",
+    "dado da brodo",
+    "biscotti",
+    "frollini",
+    "cracker",
+    "grissini",
+    "taralli",
+    "cereali",
+    "muesli",
+    "corn flakes",
+    "plumcake",
+    "merendine",
+    "pane",
+    "pancarre",
+    "piadina",
+    "panettone",
+    "colomba",
+    "miele",
+    "marmellata",
+    "confettura"
   ],
   "categoriesTotal": 144,
-  "carriedForward": 14,
+  "carriedForward": 37,
   "attempts": {
     "pasta": "2026-11-28T14:08:41+00:00",
     "pasta integrale": "2026-11-28T14:09:11+00:00",
@@ -60,8 +60,38 @@
     "legumi in scatola": "2026-11-28T14:16:52+00:00",
     "mais in scatola": "2026-11-28T14:17:07+00:00",
     "aceto": "2026-11-28T14:17:22+00:00",
+    "aceto balsamico": "2026-11-29T14:11:06+00:00",
+    "olio": "2026-11-29T14:11:16+00:00",
+    "olio extravergine": "2026-11-29T14:11:31+00:00",
+    "sale": "2026-11-29T14:11:41+00:00",
+    "sale iodato": "2026-11-29T14:12:21+00:00",
+    "zucchero": "2026-11-29T14:12:31+00:00",
+    "dolcificante": "2026-11-29T14:12:46+00:00",
+    "farina": "2026-11-29T14:13:06+00:00",
+    "semola": "2026-11-29T14:13:26+00:00",
+    "lievito": "2026-11-29T14:13:46+00:00",
+    "brodo": "2026-11-29T14:14:06+00:00",
+    "dado da brodo": "2026-11-29T14:14:21+00:00",
+    "biscotti": "2026-11-29T14:14:36+00:00",
+    "frollini": "2026-11-29T14:14:56+00:00",
     "fette biscottate": "2026-11-28T14:17:52+00:00",
+    "cracker": "2026-11-29T14:15:06+00:00",
+    "grissini": "2026-11-29T14:15:21+00:00",
+    "taralli": "2026-11-29T14:15:51+00:00",
+    "cereali": "2026-11-29T14:16:06+00:00",
+    "muesli": "2026-11-29T14:16:26+00:00",
+    "corn flakes": "2026-11-29T14:16:41+00:00",
+    "plumcake": "2026-11-29T14:16:56+00:00",
+    "merendine": "2026-11-29T14:17:06+00:00",
+    "pane": "2026-11-29T14:17:26+00:00",
+    "pancarre": "2026-11-29T14:17:36+00:00",
+    "piadina": "2026-11-29T14:17:51+00:00",
+    "panettone": "2026-11-29T14:18:06+00:00",
     "pandoro": "2026-11-28T14:18:07+00:00",
+    "colomba": "2026-11-29T14:18:36+00:00",
+    "miele": "2026-11-29T14:18:46+00:00",
+    "marmellata": "2026-11-29T14:19:06+00:00",
+    "confettura": "2026-11-29T14:19:26+00:00",
     "latte": "2026-11-28T14:18:22+00:00",
     "yogurt": "2026-11-28T14:19:02+00:00",
     "acqua": "2026-11-28T14:19:22+00:00",
@@ -69,123 +99,123 @@
   },
   "results": [
     {
-      "category": "pasta",
+      "category": "aceto balsamico",
       "status": "ready"
     },
     {
-      "category": "pasta integrale",
+      "category": "olio",
       "status": "ready"
     },
     {
-      "category": "riso",
+      "category": "olio extravergine",
       "status": "ready"
     },
     {
-      "category": "riso basmati",
+      "category": "sale",
       "status": "ready"
     },
     {
-      "category": "farro",
+      "category": "sale iodato",
       "status": "ready"
     },
     {
-      "category": "orzo",
+      "category": "zucchero",
       "status": "ready"
     },
     {
-      "category": "cous cous",
+      "category": "dolcificante",
       "status": "ready"
     },
     {
-      "category": "quinoa",
+      "category": "farina",
       "status": "ready"
     },
     {
-      "category": "polenta",
+      "category": "semola",
       "status": "ready"
     },
     {
-      "category": "gnocchi",
+      "category": "lievito",
       "status": "ready"
     },
     {
-      "category": "passata",
+      "category": "brodo",
       "status": "ready"
     },
     {
-      "category": "passata di pomodoro",
+      "category": "dado da brodo",
       "status": "ready"
     },
     {
-      "category": "pomodori pelati",
+      "category": "biscotti",
       "status": "ready"
     },
     {
-      "category": "sugo pronto",
+      "category": "frollini",
       "status": "ready"
     },
     {
-      "category": "pesto",
+      "category": "cracker",
       "status": "ready"
     },
     {
-      "category": "tonno",
+      "category": "grissini",
       "status": "ready"
     },
     {
-      "category": "tonno in scatola",
+      "category": "taralli",
       "status": "ready"
     },
     {
-      "category": "sgombro in scatola",
+      "category": "cereali",
       "status": "ready"
     },
     {
-      "category": "ceci",
+      "category": "muesli",
       "status": "ready"
     },
     {
-      "category": "lenticchie",
+      "category": "corn flakes",
       "status": "ready"
     },
     {
-      "category": "fagioli",
+      "category": "plumcake",
       "status": "ready"
     },
     {
-      "category": "legumi in scatola",
+      "category": "merendine",
       "status": "ready"
     },
     {
-      "category": "mais in scatola",
+      "category": "pane",
       "status": "ready"
     },
     {
-      "category": "aceto",
+      "category": "pancarre",
       "status": "ready"
     },
     {
-      "category": "fette biscottate",
+      "category": "piadina",
       "status": "ready"
     },
     {
-      "category": "pandoro",
+      "category": "panettone",
       "status": "ready"
     },
     {
-      "category": "latte",
+      "category": "colomba",
       "status": "ready"
     },
     {
-      "category": "yogurt",
+      "category": "miele",
       "status": "ready"
     },
     {
-      "category": "acqua",
+      "category": "marmellata",
       "status": "ready"
     },
     {
-      "category": "caffe",
+      "category": "confettura",
       "status": "ready"
     }
   ]

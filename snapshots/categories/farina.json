@@ -1,21 +1,84 @@
 {
   "cached": true,
   "categoryKey": "farina",
-  "channelTitle": null,
+  "channelTitle": "Open Food Facts",
   "displayQuery": "farina",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-11-27T15:11:59+00:00",
+  "lastUpdatedAt": "2026-11-29T14:13:23+00:00",
   "message": "Downloaded snapshot ready.",
-  "products": [],
+  "products": [
+    {
+      "amazonLink": "https://amazon.com/s?k=Chabrior+Farine+Blanche+T65+Bio+farina",
+      "barcode": "3250391781836",
+      "name": "Chabrior Farine Blanche T65 Bio",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 1,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3250391781836"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Belbake+Farina+bianca",
+      "barcode": "20003142",
+      "name": "Belbake Farina bianca",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/20003142"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+Farina+di+GRANO+Tipo+0",
+      "barcode": "3560071407858",
+      "name": "CARREFOUR FRANCE Farina di GRANO Tipo 0",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071407858"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=DM+Wafer+di+lenticchie+salati+farina",
+      "barcode": "4066447562644",
+      "name": "DM Wafer di lenticchie salati",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4066447562644"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Sch%C3%A4r+Mix+pan+preparado+de+harina+de+lentejas+para+farina",
+      "barcode": "8008698004845",
+      "name": "Schär Mix pan preparado de harina de lentejas para",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8008698004845"
+    }
+  ],
   "refreshRequested": false,
   "sourceSignals": [
-    "official consumer source"
+    "open product database",
+    "Open Food Facts",
+    "Codacons"
   ],
   "stale": false,
-  "status": "missing",
+  "status": "ready",
   "success": true,
-  "trustedSourceSummary": null,
-  "videoSource": null,
-  "videoUrl": null
+  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Codacons) but did not contain an explicit product list for this category.",
+  "videoSource": "Open Food Facts: farina",
+  "videoUrl": "https://world.openfoodfacts.org/category/flours"
 }
