@@ -1,40 +1,40 @@
 {
   "success": true,
-  "generatedAt": "2026-11-29T14:19:36+00:00",
+  "generatedAt": "2026-11-30T17:07:50+00:00",
   "categoriesRequested": [
-    "aceto balsamico",
-    "olio",
-    "olio extravergine",
-    "sale",
-    "sale iodato",
-    "zucchero",
-    "dolcificante",
-    "farina",
-    "semola",
-    "lievito",
-    "brodo",
-    "dado da brodo",
-    "biscotti",
-    "frollini",
-    "cracker",
-    "grissini",
-    "taralli",
-    "cereali",
-    "muesli",
-    "corn flakes",
-    "plumcake",
-    "merendine",
-    "pane",
-    "pancarre",
-    "piadina",
-    "panettone",
-    "colomba",
-    "miele",
-    "marmellata",
-    "confettura"
+    "crema spalmabile",
+    "crema al cioccolato",
+    "cioccolato fondente",
+    "cioccolato al latte",
+    "patatine",
+    "popcorn",
+    "frutta secca",
+    "latte uht",
+    "latte alta digeribilita",
+    "latte di soia",
+    "latte di avena",
+    "yogurt greco",
+    "burro",
+    "mozzarella",
+    "mozzarella di bufala",
+    "ricotta",
+    "stracchino",
+    "grana padano",
+    "parmigiano reggiano",
+    "formaggio spalmabile",
+    "uova",
+    "prosciutto cotto",
+    "prosciutto crudo",
+    "bresaola",
+    "wurstel",
+    "salmone affumicato",
+    "pizza surgelata",
+    "gelato",
+    "hamburger vegetali",
+    "bastoncini di pesce"
   ],
   "categoriesTotal": 144,
-  "carriedForward": 37,
+  "carriedForward": 63,
   "attempts": {
     "pasta": "2026-11-28T14:08:41+00:00",
     "pasta integrale": "2026-11-28T14:09:11+00:00",
@@ -92,131 +92,161 @@
     "miele": "2026-11-29T14:18:46+00:00",
     "marmellata": "2026-11-29T14:19:06+00:00",
     "confettura": "2026-11-29T14:19:26+00:00",
+    "crema spalmabile": "2026-11-30T16:51:09+00:00",
+    "crema al cioccolato": "2026-11-30T16:51:29+00:00",
+    "cioccolato fondente": "2026-11-30T16:51:44+00:00",
+    "cioccolato al latte": "2026-11-30T16:51:54+00:00",
+    "patatine": "2026-11-30T16:52:29+00:00",
+    "popcorn": "2026-11-30T16:52:44+00:00",
+    "frutta secca": "2026-11-30T16:53:09+00:00",
     "latte": "2026-11-28T14:18:22+00:00",
+    "latte uht": "2026-11-30T16:53:34+00:00",
+    "latte alta digeribilita": "2026-11-30T16:53:54+00:00",
+    "latte di soia": "2026-11-30T16:54:14+00:00",
+    "latte di avena": "2026-11-30T16:54:24+00:00",
     "yogurt": "2026-11-28T14:19:02+00:00",
+    "yogurt greco": "2026-11-30T16:54:54+00:00",
+    "burro": "2026-11-30T16:55:09+00:00",
+    "mozzarella": "2026-11-30T16:55:44+00:00",
+    "mozzarella di bufala": "2026-11-30T16:56:09+00:00",
+    "ricotta": "2026-11-30T16:56:24+00:00",
+    "stracchino": "2026-11-30T16:56:59+00:00",
+    "grana padano": "2026-11-30T16:57:19+00:00",
+    "parmigiano reggiano": "2026-11-30T16:57:39+00:00",
+    "formaggio spalmabile": "2026-11-30T16:59:09+00:00",
+    "uova": "2026-11-30T16:59:29+00:00",
+    "prosciutto cotto": "2026-11-30T16:59:59+00:00",
+    "prosciutto crudo": "2026-11-30T17:00:25+00:00",
+    "bresaola": "2026-11-30T17:01:50+00:00",
+    "wurstel": "2026-11-30T17:02:15+00:00",
+    "salmone affumicato": "2026-11-30T17:03:25+00:00",
+    "pizza surgelata": "2026-11-30T17:03:55+00:00",
+    "gelato": "2026-11-30T17:05:25+00:00",
+    "hamburger vegetali": "2026-11-30T17:06:00+00:00",
+    "bastoncini di pesce": "2026-11-30T17:06:20+00:00",
     "acqua": "2026-11-28T14:19:22+00:00",
     "caffe": "2026-11-28T14:19:47+00:00"
   },
   "results": [
     {
-      "category": "aceto balsamico",
+      "category": "crema spalmabile",
       "status": "ready"
     },
     {
-      "category": "olio",
+      "category": "crema al cioccolato",
       "status": "ready"
     },
     {
-      "category": "olio extravergine",
+      "category": "cioccolato fondente",
       "status": "ready"
     },
     {
-      "category": "sale",
+      "category": "cioccolato al latte",
       "status": "ready"
     },
     {
-      "category": "sale iodato",
+      "category": "patatine",
       "status": "ready"
     },
     {
-      "category": "zucchero",
+      "category": "popcorn",
       "status": "ready"
     },
     {
-      "category": "dolcificante",
+      "category": "frutta secca",
       "status": "ready"
     },
     {
-      "category": "farina",
+      "category": "latte uht",
       "status": "ready"
     },
     {
-      "category": "semola",
+      "category": "latte alta digeribilita",
       "status": "ready"
     },
     {
-      "category": "lievito",
+      "category": "latte di soia",
       "status": "ready"
     },
     {
-      "category": "brodo",
+      "category": "latte di avena",
       "status": "ready"
     },
     {
-      "category": "dado da brodo",
+      "category": "yogurt greco",
       "status": "ready"
     },
     {
-      "category": "biscotti",
+      "category": "burro",
       "status": "ready"
     },
     {
-      "category": "frollini",
+      "category": "mozzarella",
       "status": "ready"
     },
     {
-      "category": "cracker",
+      "category": "mozzarella di bufala",
       "status": "ready"
     },
     {
-      "category": "grissini",
+      "category": "ricotta",
       "status": "ready"
     },
     {
-      "category": "taralli",
+      "category": "stracchino",
       "status": "ready"
     },
     {
-      "category": "cereali",
+      "category": "grana padano",
       "status": "ready"
     },
     {
-      "category": "muesli",
+      "category": "parmigiano reggiano",
+      "status": "error: Timed out while preparing snapshot for 'parmigiano reggiano'. Last status: refreshing"
+    },
+    {
+      "category": "formaggio spalmabile",
       "status": "ready"
     },
     {
-      "category": "corn flakes",
+      "category": "uova",
       "status": "ready"
     },
     {
-      "category": "plumcake",
+      "category": "prosciutto cotto",
       "status": "ready"
     },
     {
-      "category": "merendine",
+      "category": "prosciutto crudo",
       "status": "ready"
     },
     {
-      "category": "pane",
+      "category": "bresaola",
       "status": "ready"
     },
     {
-      "category": "pancarre",
+      "category": "wurstel",
       "status": "ready"
     },
     {
-      "category": "piadina",
+      "category": "salmone affumicato",
       "status": "ready"
     },
     {
-      "category": "panettone",
+      "category": "pizza surgelata",
+      "status": "error: Timed out while preparing snapshot for 'pizza surgelata'. Last status: refreshing"
+    },
+    {
+      "category": "gelato",
       "status": "ready"
     },
     {
-      "category": "colomba",
+      "category": "hamburger vegetali",
       "status": "ready"
     },
     {
-      "category": "miele",
-      "status": "ready"
-    },
-    {
-      "category": "marmellata",
-      "status": "ready"
-    },
-    {
-      "category": "confettura",
-      "status": "ready"
+      "category": "bastoncini di pesce",
+      "status": "error: Timed out while preparing snapshot for 'bastoncini di pesce'. Last status: refreshing"
     }
   ]
 }

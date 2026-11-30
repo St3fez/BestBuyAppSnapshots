@@ -1,21 +1,145 @@
 {
   "cached": true,
   "categoryKey": "mozzarella",
-  "channelTitle": null,
+  "channelTitle": "Open Food Facts",
   "displayQuery": "mozzarella",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-11-27T15:14:46+00:00",
+  "lastUpdatedAt": "2026-11-30T16:56:19+00:00",
   "message": "Downloaded snapshot ready.",
-  "products": [],
+  "products": [
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Mozzarella+di+bufala+campana+dop",
+      "barcode": "5400101225091",
+      "name": "Carrefour Mozzarella di bufala campana dop",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 1,
+      "sourceUrl": "https://world.openfoodfacts.org/product/5400101225091"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=MERCADONA+Mozzarella+Di+Bufala+Campana",
+      "barcode": "8480000512017",
+      "name": "MERCADONA Mozzarella Di Bufala Campana",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8480000512017"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Milbona+Mozzarella+Di+Buffala+Campana+Dop",
+      "barcode": "20128746",
+      "name": "Milbona Mozzarella Di Buffala Campana Dop",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/20128746"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Zanelli+Mozzarella+di+Bufala+Campana+AOP+%2823%25+MG%29",
+      "barcode": "8002710301356",
+      "name": "Zanelli Mozzarella di Bufala Campana AOP (23% MG)",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002710301356"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Casa+Azzurra+Mozzarella+Di+Latte+Di+Bufala",
+      "barcode": "3760056260014",
+      "name": "Casa Azzurra Mozzarella Di Latte Di Bufala",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3760056260014"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Mandara+Mozzarella+di+latte+di+bufala",
+      "barcode": "8010749101144",
+      "name": "Mandara Mozzarella di latte di bufala",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8010749101144"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=fattorie+garofalo+Mozzarella+bufala",
+      "barcode": "8016784901145",
+      "name": "fattorie garofalo Mozzarella bufala",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "Green-Score C for environmental impact.",
+        "Listed worldwide on Open Food Facts (4 unique scans)."
+      ],
+      "rank": 7,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8016784901145"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Intermarch%C3%A9+Mozzarella+Di+Bufala+Aop+Lp+125g",
+      "barcode": "3250391053322",
+      "name": "Intermarché Mozzarella Di Bufala Aop Lp 125g",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 8,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3250391053322"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Galbani+Mozzarella+di+latte+di+Bufala+Mini",
+      "barcode": "8000430133172",
+      "name": "Galbani Mozzarella di latte di Bufala Mini",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 9,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8000430133172"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Sainsbury%27s+Mozzarella+Di+Bufala+Campana+DOP",
+      "barcode": "01274189",
+      "name": "Sainsbury's Mozzarella Di Bufala Campana DOP",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/01274189"
+    }
+  ],
   "refreshRequested": false,
   "sourceSignals": [
-    "official consumer source"
+    "open product database",
+    "Open Food Facts",
+    "Il Salvagente",
+    "Il Fatto Alimentare"
   ],
   "stale": false,
-  "status": "missing",
+  "status": "ready",
   "success": true,
-  "trustedSourceSummary": null,
-  "videoSource": null,
-  "videoUrl": null
+  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+  "videoSource": "Open Food Facts: mozzarella di bufala",
+  "videoUrl": "https://world.openfoodfacts.org/category/buffalo-mozzarella"
 }
