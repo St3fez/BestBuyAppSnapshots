@@ -1,47 +1,47 @@
 {
   "success": true,
-  "generatedAt": "2026-12-01T23:58:42+00:00",
+  "generatedAt": "2026-12-03T05:03:46+00:00",
   "categoriesRequested": [
-    "verdure surgelate",
-    "maionese",
-    "ketchup",
-    "senape",
-    "salsa barbecue",
-    "besciamella",
-    "birra",
-    "succo di arancia",
-    "succhi di frutta",
-    "te freddo",
-    "bevanda vegetale",
-    "capsule caffe",
-    "detersivo bucato",
-    "ammorbidente",
-    "detersivo piatti",
-    "detersivo lavastoviglie",
-    "pastiglie lavastoviglie",
-    "sgrassatore",
-    "igienizzante",
-    "detergente pavimenti",
-    "detergente bagno",
-    "candeggina",
-    "carta igienica",
-    "carta da cucina",
-    "fazzoletti",
-    "pannolini",
-    "salviette",
-    "assorbenti",
-    "shampoo",
-    "balsamo"
+    "pasta",
+    "pasta integrale",
+    "riso",
+    "riso basmati",
+    "farro",
+    "orzo",
+    "docciaschiuma",
+    "sapone liquido",
+    "dentifricio",
+    "collutorio",
+    "deodorante",
+    "crema viso",
+    "crema corpo",
+    "creme solari",
+    "rasoi",
+    "lamette",
+    "crocchette cane",
+    "crocchette gatto",
+    "friggitrice ad aria",
+    "forno a microonde",
+    "aspirapolvere",
+    "robot aspirapolvere",
+    "ferro da stiro",
+    "bollitore",
+    "tostapane",
+    "macchina caffe",
+    "phon",
+    "frigorifero",
+    "lavatrice",
+    "lavastoviglie"
   ],
   "categoriesTotal": 144,
-  "carriedForward": 89,
+  "carriedForward": 113,
   "attempts": {
-    "pasta": "2026-11-28T14:08:41+00:00",
-    "pasta integrale": "2026-11-28T14:09:11+00:00",
-    "riso": "2026-11-28T14:09:27+00:00",
-    "riso basmati": "2026-11-28T14:09:57+00:00",
-    "farro": "2026-11-28T14:10:07+00:00",
-    "orzo": "2026-11-28T14:10:32+00:00",
+    "pasta": "2026-12-03T04:55:20+00:00",
+    "pasta integrale": "2026-12-03T04:55:45+00:00",
+    "riso": "2026-12-03T04:55:55+00:00",
+    "riso basmati": "2026-12-03T04:56:15+00:00",
+    "farro": "2026-12-03T04:56:26+00:00",
+    "orzo": "2026-12-03T04:56:46+00:00",
     "cous cous": "2026-11-28T14:11:22+00:00",
     "quinoa": "2026-11-28T14:11:32+00:00",
     "polenta": "2026-11-28T14:12:02+00:00",
@@ -155,127 +155,151 @@
     "salviette": "2026-12-01T23:57:07+00:00",
     "assorbenti": "2026-12-01T23:57:32+00:00",
     "shampoo": "2026-12-01T23:58:17+00:00",
-    "balsamo": "2026-12-01T23:58:27+00:00"
+    "balsamo": "2026-12-01T23:58:27+00:00",
+    "docciaschiuma": "2026-12-03T04:57:11+00:00",
+    "sapone liquido": "2026-12-03T04:57:21+00:00",
+    "dentifricio": "2026-12-03T04:57:31+00:00",
+    "collutorio": "2026-12-03T04:57:41+00:00",
+    "deodorante": "2026-12-03T04:57:51+00:00",
+    "crema viso": "2026-12-03T04:58:01+00:00",
+    "crema corpo": "2026-12-03T04:58:11+00:00",
+    "creme solari": "2026-12-03T04:58:21+00:00",
+    "rasoi": "2026-12-03T04:58:31+00:00",
+    "lamette": "2026-12-03T04:58:41+00:00",
+    "crocchette cane": "2026-12-03T04:58:51+00:00",
+    "crocchette gatto": "2026-12-03T04:59:01+00:00",
+    "friggitrice ad aria": "2026-12-03T04:59:06+00:00",
+    "forno a microonde": "2026-12-03T04:59:26+00:00",
+    "aspirapolvere": "2026-12-03T04:59:51+00:00",
+    "robot aspirapolvere": "2026-12-03T05:00:11+00:00",
+    "ferro da stiro": "2026-12-03T05:00:26+00:00",
+    "bollitore": "2026-12-03T05:00:41+00:00",
+    "tostapane": "2026-12-03T05:01:01+00:00",
+    "macchina caffe": "2026-12-03T05:01:36+00:00",
+    "phon": "2026-12-03T05:01:51+00:00",
+    "frigorifero": "2026-12-03T05:02:31+00:00",
+    "lavatrice": "2026-12-03T05:03:06+00:00",
+    "lavastoviglie": "2026-12-03T05:03:26+00:00"
   },
   "results": [
     {
-      "category": "verdure surgelate",
+      "category": "pasta",
       "status": "ready"
     },
     {
-      "category": "maionese",
+      "category": "pasta integrale",
       "status": "ready"
     },
     {
-      "category": "ketchup",
+      "category": "riso",
       "status": "ready"
     },
     {
-      "category": "senape",
+      "category": "riso basmati",
       "status": "ready"
     },
     {
-      "category": "salsa barbecue",
+      "category": "farro",
       "status": "ready"
     },
     {
-      "category": "besciamella",
+      "category": "orzo",
       "status": "ready"
     },
     {
-      "category": "birra",
+      "category": "docciaschiuma",
       "status": "ready"
     },
     {
-      "category": "succo di arancia",
+      "category": "sapone liquido",
       "status": "ready"
     },
     {
-      "category": "succhi di frutta",
+      "category": "dentifricio",
       "status": "ready"
     },
     {
-      "category": "te freddo",
+      "category": "collutorio",
       "status": "ready"
     },
     {
-      "category": "bevanda vegetale",
+      "category": "deodorante",
       "status": "ready"
     },
     {
-      "category": "capsule caffe",
+      "category": "crema viso",
       "status": "ready"
     },
     {
-      "category": "detersivo bucato",
+      "category": "crema corpo",
       "status": "ready"
     },
     {
-      "category": "ammorbidente",
+      "category": "creme solari",
       "status": "ready"
     },
     {
-      "category": "detersivo piatti",
+      "category": "rasoi",
       "status": "ready"
     },
     {
-      "category": "detersivo lavastoviglie",
+      "category": "lamette",
       "status": "ready"
     },
     {
-      "category": "pastiglie lavastoviglie",
+      "category": "crocchette cane",
       "status": "ready"
     },
     {
-      "category": "sgrassatore",
+      "category": "crocchette gatto",
       "status": "ready"
     },
     {
-      "category": "igienizzante",
+      "category": "friggitrice ad aria",
       "status": "ready"
     },
     {
-      "category": "detergente pavimenti",
+      "category": "forno a microonde",
       "status": "ready"
     },
     {
-      "category": "detergente bagno",
+      "category": "aspirapolvere",
       "status": "ready"
     },
     {
-      "category": "candeggina",
+      "category": "robot aspirapolvere",
       "status": "ready"
     },
     {
-      "category": "carta igienica",
+      "category": "ferro da stiro",
       "status": "ready"
     },
     {
-      "category": "carta da cucina",
+      "category": "bollitore",
       "status": "ready"
     },
     {
-      "category": "fazzoletti",
+      "category": "tostapane",
       "status": "ready"
     },
     {
-      "category": "pannolini",
+      "category": "macchina caffe",
       "status": "ready"
     },
     {
-      "category": "salviette",
+      "category": "phon",
       "status": "ready"
     },
     {
-      "category": "assorbenti",
+      "category": "frigorifero",
       "status": "ready"
     },
     {
-      "category": "shampoo",
+      "category": "lavatrice",
       "status": "ready"
     },
     {
-      "category": "balsamo",
+      "category": "lavastoviglie",
       "status": "ready"
     }
   ]
