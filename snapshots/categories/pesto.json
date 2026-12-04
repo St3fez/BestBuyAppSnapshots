@@ -5,7 +5,7 @@
   "displayQuery": "pesto",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-11-28T14:14:13+00:00",
+  "lastUpdatedAt": "2026-12-04T05:56:10+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -140,6 +140,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/10090048"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=dmBio+Pesto+Rosso",
+      "barcode": "4067796068511",
+      "name": "dmBio Pesto Rosso",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4067796068511"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Baresa+Pesto+alla+Siciliana",
       "barcode": "20469900",
       "name": "Baresa Pesto alla Siciliana",
@@ -148,7 +160,7 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 12,
+      "rank": 13,
       "sourceUrl": "https://world.openfoodfacts.org/product/20469900"
     },
     {
@@ -160,7 +172,7 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 13,
+      "rank": 14,
       "sourceUrl": "https://world.openfoodfacts.org/product/3760113766121"
     },
     {
@@ -172,7 +184,7 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 14,
+      "rank": 15,
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489441304"
     },
     {
@@ -184,31 +196,8 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 15,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8032649301509"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Polli+Pesto+pomodori+secchi+e+formaggio",
-      "barcode": "8001310004216",
-      "name": "Polli Pesto pomodori secchi e formaggio",
-      "pros": [
-        "Green-Score D for environmental impact.",
-        "Listed in Italy on Open Food Facts (10 unique scans)."
-      ],
       "rank": 16,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001310004216"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Polli+Pesto+alla+calabrese",
-      "barcode": "8001310003592",
-      "name": "Polli Pesto alla calabrese",
-      "pros": [
-        "Nutri-Score E on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score C for environmental impact."
-      ],
-      "rank": 17,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001310003592"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8032649301509"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Star+Peperoni+%26+Noci+pesto",
@@ -219,20 +208,8 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 18,
+      "rank": 17,
       "sourceUrl": "https://world.openfoodfacts.org/product/80024040"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Pesto+Giovanni+Rana",
-      "barcode": "80948735",
-      "name": "Pesto Giovanni Rana",
-      "pros": [
-        "Nutri-Score E on Open Food Facts.",
-        "Green-Score D for environmental impact.",
-        "Widely scanned in Italy on Open Food Facts (20 unique scans)."
-      ],
-      "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/80948735"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Biffi+Pesto+100%25vegetale",
@@ -243,8 +220,32 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 20,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/8009320037774"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Baresa+Pesto+alla+Genovese",
+      "barcode": "20069490",
+      "name": "Baresa Pesto alla Genovese",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 19,
+      "sourceUrl": "https://world.openfoodfacts.org/product/20069490"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Mutti+Pesto+rosso+di+pomodoro",
+      "barcode": "8005110001550",
+      "name": "Mutti Pesto rosso di pomodoro",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 20,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8005110001550"
     }
   ],
   "refreshRequested": false,

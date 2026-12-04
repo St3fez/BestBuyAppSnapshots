@@ -5,7 +5,7 @@
   "displayQuery": "caffe",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-11-28T14:21:01+00:00",
+  "lastUpdatedAt": "2026-12-04T06:02:10+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -21,18 +21,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8003753900490"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Nestl%C3%A9+Nescaf%C3%A9+per+latte+caffe",
-      "barcode": "80002239",
-      "name": "Nestlé Nescafé per latte",
-      "pros": [
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (14 unique scans).",
-        "Package size: 100 g."
-      ],
-      "rank": 2,
-      "sourceUrl": "https://world.openfoodfacts.org/product/80002239"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Nescafe%27+Classic+caffe",
       "barcode": "80000822",
       "name": "Nescafe' Classic",
@@ -41,8 +29,20 @@
         "Listed in Italy on Open Food Facts (14 unique scans).",
         "Package size: 100 g."
       ],
-      "rank": 3,
+      "rank": 2,
       "sourceUrl": "https://world.openfoodfacts.org/product/80000822"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Nestl%C3%A9+Nescaf%C3%A9+per+latte+caffe",
+      "barcode": "80002239",
+      "name": "Nestlé Nescafé per latte",
+      "pros": [
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Listed in Italy on Open Food Facts (14 unique scans).",
+        "Package size: 100 g."
+      ],
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/80002239"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Carrefour+Classic+caffe",
@@ -57,16 +57,16 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8431876006438"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Pellini+Caff%C3%A8",
-      "barcode": "8001685093228",
-      "name": "Pellini Caffè",
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Decaffeinato",
+      "barcode": "3560070277315",
+      "name": "Carrefour Decaffeinato",
       "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "Widely scanned in Italy on Open Food Facts (21 unique scans).",
-        "Package size: 250."
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Listed in Italy on Open Food Facts (13 unique scans).",
+        "Package size: 100 g."
       ],
       "rank": 5,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001685093228"
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560070277315"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Dm+Caff%C3%A8+solubile+decaffeinato",
@@ -81,18 +81,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/4066447075540"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Carrefour+Decaffeinato",
-      "barcode": "3560070277315",
-      "name": "Carrefour Decaffeinato",
-      "pros": [
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (13 unique scans).",
-        "Package size: 100 g."
-      ],
-      "rank": 7,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3560070277315"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Illy+Tostato+classico+caff%C3%A8+macinato+ideale+per+moka",
       "barcode": "8003753915050",
       "name": "Illy Tostato classico caffè macinato ideale per moka",
@@ -101,20 +89,8 @@
         "Green-Score F for environmental impact.",
         "Widely scanned in Italy on Open Food Facts (30 unique scans)."
       ],
-      "rank": 8,
+      "rank": 7,
       "sourceUrl": "https://world.openfoodfacts.org/product/8003753915050"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Caff%C3%A8+Hag+Caff%C3%A8",
-      "barcode": "8711000483817",
-      "name": "Caffè Hag Caffè",
-      "pros": [
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (7 unique scans).",
-        "Package size: 250g."
-      ],
-      "rank": 9,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8711000483817"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Gimoka+Gran+gusto+caffe",
@@ -125,8 +101,31 @@
         "Green-Score F for environmental impact.",
         "Listed in Italy on Open Food Facts (18 unique scans)."
       ],
-      "rank": 10,
+      "rank": 8,
       "sourceUrl": "https://world.openfoodfacts.org/product/8003012000015"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Caff%C3%A8+Vergnano+Caf%C3%A9",
+      "barcode": "8001800001534",
+      "name": "Caffè Vergnano Café",
+      "pros": [
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Listed in Italy on Open Food Facts (4 unique scans).",
+        "Package size: 250g."
+      ],
+      "rank": 9,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001800001534"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Segafredo+zanetti+caffe",
+      "barcode": "8003410247654",
+      "name": "Segafredo zanetti",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "Listed in Italy on Open Food Facts (6 unique scans)."
+      ],
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003410247654"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Lavazza+Qualit%C3%A0+Nespresso+caffe",
@@ -153,16 +152,16 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/40056449"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Dm+Caff%C3%A8+Caff%C3%A8+Crema%2C+in+grani",
-      "barcode": "4058172684159",
-      "name": "Dm Caffè Caffè Crema, in grani",
+      "amazonLink": "https://amazon.com/s?k=Espresso+Italia+Caff%C3%A8+classico",
+      "barcode": "8003012011035",
+      "name": "Espresso Italia Caffè classico",
       "pros": [
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Green-Score F for environmental impact.",
-        "Listed in Italy on Open Food Facts (11 unique scans)."
+        "Nutri-Score B on Open Food Facts.",
+        "Listed in Italy on Open Food Facts (5 unique scans).",
+        "Package size: 250g."
       ],
       "rank": 13,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4058172684159"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003012011035"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Lavazza+Crema+e+gusto+classico+in+grani+caffe",
@@ -177,6 +176,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8000070038974"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Pellini+Espresso+superiore+n%C2%B042+tradizionale+caffe",
+      "barcode": "8001685122379",
+      "name": "Pellini Espresso superiore n°42 tradizionale",
+      "pros": [
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score E for environmental impact.",
+        "Listed in Italy on Open Food Facts (6 unique scans)."
+      ],
+      "rank": 15,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001685122379"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Grand%27M%C3%A8re+Familial+caffe",
       "barcode": "8711000892091",
       "name": "Grand'Mère Familial",
@@ -185,20 +196,8 @@
         "Green-Score F for environmental impact.",
         "Widely scanned in Italy on Open Food Facts (47 unique scans)."
       ],
-      "rank": 15,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8711000892091"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Nestl%C3%A9+%CE%9B%CE%BF%CF%85%CE%BC%CE%AF%CE%B4%CE%B7%CF%82+%CE%A0%CE%B1%CF%81%CE%B1%CE%B4%CE%BF%CF%83%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+caffe",
-      "barcode": "5201219040107",
-      "name": "Nestlé Λουμίδης Παραδοσιακός",
-      "pros": [
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Green-Score F for environmental impact.",
-        "Widely scanned in Italy on Open Food Facts (37 unique scans)."
-      ],
       "rank": 16,
-      "sourceUrl": "https://world.openfoodfacts.org/product/5201219040107"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8711000892091"
     },
     {
       "amazonLink": "https://amazon.com/s?k=L%27Or+Absolu+caffe",
@@ -225,15 +224,16 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489639145"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Primia+Caff%C3%A8+solubile",
-      "barcode": "8030582019581",
-      "name": "Primia Caffè solubile",
+      "amazonLink": "https://amazon.com/s?k=Pellini+Caff%C3%A8",
+      "barcode": "8001685093228",
+      "name": "Pellini Caffè",
       "pros": [
-        "Listed in Italy on Open Food Facts (7 unique scans).",
-        "Package size: 100 grams."
+        "Green-Score F for environmental impact.",
+        "Widely scanned in Italy on Open Food Facts (21 unique scans).",
+        "Package size: 250."
       ],
       "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8030582019581"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001685093228"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Kimbo+Aroma+italiano+caffe",
