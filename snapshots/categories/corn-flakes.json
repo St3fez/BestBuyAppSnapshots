@@ -5,7 +5,7 @@
   "displayQuery": "corn flakes",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-11-29T14:16:56+00:00",
+  "lastUpdatedAt": "2026-12-05T14:20:50+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -69,6 +69,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8003100896209"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Lameri+Corn+Flakes+Bio",
+      "barcode": "8002816806441",
+      "name": "Lameri Corn Flakes Bio",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (7 unique scans)."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002816806441"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Conad+Corn+Flakes+Senza+glutine",
       "barcode": "8003170044029",
       "name": "Conad Corn Flakes Senza glutine",
@@ -77,7 +89,7 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 6,
+      "rank": 7,
       "sourceUrl": "https://world.openfoodfacts.org/product/8003170044029"
     },
     {
@@ -89,7 +101,7 @@
         "Green-Score D for environmental impact.",
         "Listed in Italy on Open Food Facts (6 unique scans)."
       ],
-      "rank": 7,
+      "rank": 8,
       "sourceUrl": "https://world.openfoodfacts.org/product/8002330001490"
     },
     {
@@ -101,7 +113,7 @@
         "Green-Score D for environmental impact.",
         "Listed in Italy on Open Food Facts (5 unique scans)."
       ],
-      "rank": 8,
+      "rank": 9,
       "sourceUrl": "https://world.openfoodfacts.org/product/8018699026326"
     },
     {
@@ -113,7 +125,7 @@
         "NOVA group 3: processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 9,
+      "rank": 10,
       "sourceUrl": "https://world.openfoodfacts.org/product/8001120448774"
     },
     {
@@ -125,32 +137,8 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 10,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8003170007918"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Carrefour+Snow+Flakes+corn+flakes",
-      "barcode": "3560070800322",
-      "name": "Carrefour Snow Flakes",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score C for environmental impact."
-      ],
       "rank": 11,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3560070800322"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Lameri+Corn+Flakes+Bio",
-      "barcode": "8002816806441",
-      "name": "Lameri Corn Flakes Bio",
-      "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "Green-Score B for environmental impact.",
-        "Listed in Italy on Open Food Facts (7 unique scans)."
-      ],
-      "rank": 12,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002816806441"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003170007918"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Coop+Corn+Flakes",
@@ -161,7 +149,7 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 13,
+      "rank": 12,
       "sourceUrl": "https://world.openfoodfacts.org/product/8001120595065"
     },
     {
@@ -173,7 +161,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 14,
+      "rank": 13,
       "sourceUrl": "https://world.openfoodfacts.org/product/8002590048426"
     },
     {
@@ -185,7 +173,7 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 15,
+      "rank": 14,
       "sourceUrl": "https://world.openfoodfacts.org/product/8030582002743"
     },
     {
@@ -197,7 +185,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 16,
+      "rank": 15,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560071267582"
     },
     {
@@ -209,7 +197,7 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 17,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/8410188012092"
     },
     {
@@ -221,7 +209,7 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 18,
+      "rank": 17,
       "sourceUrl": "https://world.openfoodfacts.org/product/8001863200134"
     },
     {
@@ -233,8 +221,20 @@
         "Green-Score D for environmental impact.",
         "Listed in Italy on Open Food Facts (6 unique scans)."
       ],
-      "rank": 19,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/8002816806472"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Fiocchi+di+mais+corn+flakes",
+      "barcode": "3560071168674",
+      "name": "Carrefour Fiocchi di mais",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 19,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071168674"
     },
     {
       "amazonLink": "https://amazon.com/s?k=KELLOGG+S+PRODUITS+ALIMENT+SAS+CORN+FLAKES",
@@ -252,13 +252,12 @@
   "refreshRequested": false,
   "sourceSignals": [
     "open product database",
-    "Open Food Facts",
-    "Il Salvagente"
+    "Open Food Facts"
   ],
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
+  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
   "videoSource": "Open Food Facts: corn flakes",
   "videoUrl": "https://world.openfoodfacts.org/category/corn-flakes"
 }

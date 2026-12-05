@@ -5,7 +5,7 @@
   "displayQuery": "piadina",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-11-29T14:18:01+00:00",
+  "lastUpdatedAt": "2026-12-05T14:21:51+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -15,10 +15,22 @@
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 4: ultra-processed food.",
-        "Widely scanned worldwide on Open Food Facts (65 unique scans)."
+        "Widely scanned in Italy on Open Food Facts (65 unique scans)."
       ],
       "rank": 1,
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489978213"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=LIDL+High+Protein+Wraps+piadina",
+      "barcode": "4056489983507",
+      "name": "LIDL High Protein Wraps",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Widely scanned in Italy on Open Food Facts (235 unique scans)."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489983507"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Conad+Piadina+integrale",
@@ -27,22 +39,10 @@
       "pros": [
         "Nutri-Score C on Open Food Facts.",
         "Green-Score A for environmental impact.",
-        "Listed worldwide on Open Food Facts (10 unique scans)."
-      ],
-      "rank": 2,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8003170069558"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Mulino+Bianco+Piadelle+classiche+piadina",
-      "barcode": "8076809530859",
-      "name": "Mulino Bianco Piadelle classiche",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score A for environmental impact."
+        "Listed in Italy on Open Food Facts (10 unique scans)."
       ],
       "rank": 3,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8076809530859"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003170069558"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Esselunga+Piadina+con+farro",
@@ -57,6 +57,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8002330133795"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Mulino+Bianco+Piadelle+classiche+piadina",
+      "barcode": "8076809530859",
+      "name": "Mulino Bianco Piadelle classiche",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809530859"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Mulino+Bianco+piadina",
       "barcode": "8076809532372",
       "name": "Mulino Bianco piadina",
@@ -65,7 +77,7 @@
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 5,
+      "rank": 6,
       "sourceUrl": "https://world.openfoodfacts.org/product/8076809532372"
     },
     {
@@ -74,10 +86,10 @@
       "name": "Casa Della Piada CRM Piadina Kamut",
       "pros": [
         "Nutri-Score C on Open Food Facts.",
-        "Listed worldwide on Open Food Facts (12 unique scans).",
+        "Listed in Italy on Open Food Facts (12 unique scans).",
         "Package size: 225g."
       ],
-      "rank": 6,
+      "rank": 7,
       "sourceUrl": "https://world.openfoodfacts.org/product/8007780501484"
     },
     {
@@ -87,9 +99,9 @@
       "pros": [
         "Nutri-Score D on Open Food Facts.",
         "NOVA group 3: processed food.",
-        "Widely scanned worldwide on Open Food Facts (75 unique scans)."
+        "Widely scanned in Italy on Open Food Facts (75 unique scans)."
       ],
-      "rank": 7,
+      "rank": 8,
       "sourceUrl": "https://world.openfoodfacts.org/product/20072483"
     },
     {
@@ -98,23 +110,11 @@
       "name": "Esselunga Piadine Integrali",
       "pros": [
         "Nutri-Score C on Open Food Facts.",
-        "Listed worldwide on Open Food Facts (4 unique scans).",
+        "Listed in Italy on Open Food Facts (4 unique scans).",
         "Package size: 300 g."
       ],
-      "rank": 8,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002330031848"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Roberto+Granpiada+con+olio+extravergine+d%27oliva+piadina",
-      "barcode": "8003490044785",
-      "name": "Roberto Granpiada con olio extravergine d'oliva",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score A for environmental impact."
-      ],
       "rank": 9,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8003490044785"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002330031848"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Lidl+BIO+PIADINA",
@@ -123,7 +123,7 @@
       "pros": [
         "Nutri-Score C on Open Food Facts.",
         "NOVA group 3: processed food.",
-        "Listed worldwide on Open Food Facts (2 unique scans)."
+        "Listed in Italy on Open Food Facts (2 unique scans)."
       ],
       "rank": 10,
       "sourceUrl": "https://world.openfoodfacts.org/product/20159252"
@@ -135,10 +135,45 @@
       "pros": [
         "Nutri-Score C on Open Food Facts.",
         "NOVA group 3: processed food.",
-        "Listed worldwide on Open Food Facts (2 unique scans)."
+        "Listed in Italy on Open Food Facts (2 unique scans)."
       ],
       "rank": 11,
       "sourceUrl": "https://world.openfoodfacts.org/product/8012666052530"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=C.R.M.+La+sfogliata+piadina",
+      "barcode": "8007780001106",
+      "name": "C.R.M. La sfogliata",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8007780001106"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Conad+Piada+Rolling+piadina",
+      "barcode": "8003170096035",
+      "name": "Conad Piada Rolling",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "Listed in Italy on Open Food Facts (3 unique scans)."
+      ],
+      "rank": 13,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003170096035"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Roberto+Granpiada+con+olio+extravergine+d%27oliva+piadina",
+      "barcode": "8003490044785",
+      "name": "Roberto Granpiada con olio extravergine d'oliva",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003490044785"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Valsoia+Sfogliatissima+all%27olio+extravergine+di+oliva+piadina",
@@ -149,7 +184,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 12,
+      "rank": 15,
       "sourceUrl": "https://world.openfoodfacts.org/product/8003840001093"
     },
     {
@@ -161,7 +196,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 13,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/8001120597274"
     },
     {
@@ -173,43 +208,8 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 14,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8003840001130"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Lidl+Piadina+romagnola+alla+Riminese",
-      "barcode": "4056489098270",
-      "name": "Lidl Piadina romagnola alla Riminese",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "Listed worldwide on Open Food Facts (1 unique scans)."
-      ],
-      "rank": 15,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4056489098270"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Vivi+verde+Bio+bella+piada+integrale+piadina",
-      "barcode": "8001120895417",
-      "name": "Vivi verde Bio bella piada integrale",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Listed worldwide on Open Food Facts (10 unique scans)."
-      ],
-      "rank": 16,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001120895417"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Piadina+integrale+Tre+Mulini",
-      "barcode": "8017596114938",
-      "name": "Piadina integrale Tre Mulini",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Listed worldwide on Open Food Facts (10 unique scans)."
-      ],
       "rank": 17,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8017596114938"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003840001130"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Despar+piadina+integrale",
@@ -218,22 +218,10 @@
       "pros": [
         "Nutri-Score D on Open Food Facts.",
         "Green-Score B for environmental impact.",
-        "Listed worldwide on Open Food Facts (3 unique scans)."
+        "Listed in Italy on Open Food Facts (3 unique scans)."
       ],
       "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/8001300501947"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Conad+Sfogliata+tradizionale+piadina",
-      "barcode": "8003170047488",
-      "name": "Conad Sfogliata tradizionale",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Listed worldwide on Open Food Facts (6 unique scans)."
-      ],
-      "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8003170047488"
     },
     {
       "amazonLink": "https://amazon.com/s?k=RiccionePiadina+Piadina+con+olio+extravergine+d%27oliva",
@@ -244,8 +232,20 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 20,
+      "rank": 19,
       "sourceUrl": "https://world.openfoodfacts.org/product/8020926000214"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Vivi+verde+Bio+bella+piada+integrale+piadina",
+      "barcode": "8001120895417",
+      "name": "Vivi verde Bio bella piada integrale",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Listed in Italy on Open Food Facts (10 unique scans)."
+      ],
+      "rank": 20,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001120895417"
     }
   ],
   "refreshRequested": false,
@@ -256,7 +256,7 @@
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
+  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
   "videoSource": "Open Food Facts: piadina",
   "videoUrl": "https://world.openfoodfacts.org/category/piadina"
 }

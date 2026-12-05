@@ -5,7 +5,7 @@
   "displayQuery": "cereali",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-11-29T14:16:22+00:00",
+  "lastUpdatedAt": "2026-12-05T14:20:20+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -93,18 +93,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/3229820129488"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Carrefour+BIO+Croccante+Semplici+cereali",
-      "barcode": "3560070792368",
-      "name": "Carrefour BIO Croccante Semplici",
-      "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score A for environmental impact."
-      ],
-      "rank": 8,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3560070792368"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Weetabix+cereali",
       "barcode": "5010029000092",
       "name": "Weetabix",
@@ -113,7 +101,7 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 9,
+      "rank": 8,
       "sourceUrl": "https://world.openfoodfacts.org/product/5010029000092"
     },
     {
@@ -125,7 +113,7 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 10,
+      "rank": 9,
       "sourceUrl": "https://world.openfoodfacts.org/product/5010477348630"
     },
     {
@@ -137,7 +125,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 11,
+      "rank": 10,
       "sourceUrl": "https://world.openfoodfacts.org/product/20003234"
     },
     {
@@ -149,8 +137,20 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 12,
+      "rank": 11,
       "sourceUrl": "https://world.openfoodfacts.org/product/3387390331974"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+BIO+Croccante+Semplici+cereali",
+      "barcode": "3560070792368",
+      "name": "Carrefour BIO Croccante Semplici",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560070792368"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Carrefour+BIO+Croccante+Frutti+rossi+cereali",
@@ -189,18 +189,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/5010029201246"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+Croccante+Avena+Cioccolato+cereali",
-      "barcode": "3560071417208",
-      "name": "CARREFOUR FRANCE Croccante Avena Cioccolato",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score B for environmental impact."
-      ],
-      "rank": 16,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3560071417208"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=LIDL+High+Protein+Crunchy+Muesli+Roasted+Peanuts+cereali",
       "barcode": "4056489936176",
       "name": "LIDL High Protein Crunchy Muesli Roasted Peanuts",
@@ -209,7 +197,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 17,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489936176"
     },
     {
@@ -221,7 +209,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 18,
+      "rank": 17,
       "sourceUrl": "https://world.openfoodfacts.org/product/8710100126402"
     },
     {
@@ -233,8 +221,20 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 19,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/5059319021157"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+Fibra+5+frutti+essiccati+cereali",
+      "barcode": "3560071015725",
+      "name": "CARREFOUR FRANCE Fibra 5 frutti essiccati",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 19,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071015725"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Quaker+cruesly+m%C3%A9lange+de+noix+cereali",

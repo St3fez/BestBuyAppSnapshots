@@ -1,22 +1,120 @@
 {
   "cached": true,
   "categoryKey": "grissini",
-  "channelTitle": null,
+  "channelTitle": "Open Food Facts",
   "displayQuery": "grissini",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-11-29T14:15:50+00:00",
+  "lastUpdatedAt": "2026-12-05T14:19:44+00:00",
   "message": "Downloaded snapshot ready.",
-  "products": [],
+  "products": [
+    {
+      "amazonLink": "https://amazon.com/s?k=Mulino+Bianco+Fiori+d%27acqua+grissini",
+      "barcode": "8076809520003",
+      "name": "Mulino Bianco Fiori d'acqua",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 1,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809520003"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Mulino+Bianco+Granetti+integrali+grissini",
+      "barcode": "8076809527033",
+      "name": "Mulino Bianco Granetti integrali",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809527033"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Lidl+grissini+integrali+con+sesamo",
+      "barcode": "20848255",
+      "name": "Lidl grissini integrali con sesamo",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/20848255"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Grissini+Sesamo+All%27olio+extra+vergine+di+oliva+8g%2A",
+      "barcode": "3560070420179",
+      "name": "Carrefour Grissini Sesamo All'olio extra vergine di oliva 8g*",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560070420179"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+Grissini+con+olio+extra+vergine+d%27oliva+10g%2A",
+      "barcode": "3560070420148",
+      "name": "CARREFOUR FRANCE Grissini con olio extra vergine d'oliva 10g*",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560070420148"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Crosta+Mollica+Classic+Torinesi+Breadsticks+grissini",
+      "barcode": "5060198640261",
+      "name": "Crosta Mollica Classic Torinesi Breadsticks",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/5060198640261"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Panealba+Spaccatini+corti+Olio+di+Oliva+%28Gressins+%C3%A0+l%E2%80%99huile+d%E2%80%99olive%29+grissini",
+      "barcode": "8002333007888",
+      "name": "Panealba Spaccatini corti Olio di Oliva (Gressins à l’huile d’olive)",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 7,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002333007888"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Mulino+Bianco+Sgranocchi+gr+210+grissini",
+      "barcode": "8076809579629",
+      "name": "Mulino Bianco Sgranocchi gr 210",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 8,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809579629"
+    }
+  ],
   "refreshRequested": false,
   "sourceSignals": [
-    "official consumer source",
+    "open product database",
+    "Open Food Facts",
     "Codacons"
   ],
   "stale": false,
-  "status": "missing",
+  "status": "ready",
   "success": true,
-  "trustedSourceSummary": null,
-  "videoSource": null,
-  "videoUrl": null
+  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Codacons) but did not contain an explicit product list for this category.",
+  "videoSource": "Open Food Facts: grissini",
+  "videoUrl": "https://world.openfoodfacts.org/category/breadsticks"
 }
