@@ -1,21 +1,143 @@
 {
   "cached": true,
   "categoryKey": "latte-di-avena",
-  "channelTitle": null,
+  "channelTitle": "Open Food Facts",
   "displayQuery": "latte di avena",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-11-30T16:54:50+00:00",
+  "lastUpdatedAt": "2026-12-06T14:22:18+00:00",
   "message": "Downloaded snapshot ready.",
-  "products": [],
+  "products": [
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+BIO+Avena+latte+di+avena",
+      "barcode": "3245413451804",
+      "name": "Carrefour BIO Avena",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 1,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3245413451804"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Auchan+Bio+Avoine+Bio+latte+di+avena",
+      "barcode": "3596710354238",
+      "name": "Auchan Bio Avoine Bio",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3596710354238"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=The+Bridge+avena+drink+Natural+latte+di+avena",
+      "barcode": "8019428000105",
+      "name": "The Bridge avena drink Natural",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8019428000105"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Danone+Belux+nv+Avena+latte+di+avena",
+      "barcode": "5411188124689",
+      "name": "Danone Belux nv Avena",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/5411188124689"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=alpro+Avena+latte+di+avena",
+      "barcode": "5411188115366",
+      "name": "alpro Avena",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/5411188115366"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Isola+Bio+Avena+latte+di+avena",
+      "barcode": "8023678161363",
+      "name": "Isola Bio Avena",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8023678161363"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=LIQUATS+VEGETALS+S.A.+Leche+Avena+Barista+latte+di+avena",
+      "barcode": "8423352106947",
+      "name": "LIQUATS VEGETALS S.A. Leche Avena Barista",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Widely scanned worldwide on Open Food Facts (63 unique scans)."
+      ],
+      "rank": 7,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8423352106947"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=alpro+C%27est+bon+%C3%A7a+latte+di+avena",
+      "barcode": "5411188136552",
+      "name": "alpro C'est bon ça",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 8,
+      "sourceUrl": "https://world.openfoodfacts.org/product/5411188136552"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+AVENA+con+CACAO+latte+di+avena",
+      "barcode": "3560071417536",
+      "name": "Carrefour AVENA con CACAO",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 9,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071417536"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=MERCADONA+Leche+Avena+Choco+latte+di+avena",
+      "barcode": "8402001014369",
+      "name": "MERCADONA Leche Avena Choco",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8402001014369"
+    }
+  ],
   "refreshRequested": false,
   "sourceSignals": [
-    "official consumer source"
+    "open product database",
+    "Open Food Facts"
   ],
   "stale": false,
-  "status": "missing",
+  "status": "ready",
   "success": true,
-  "trustedSourceSummary": null,
-  "videoSource": null,
-  "videoUrl": null
+  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+  "videoSource": "Open Food Facts: latte di avena",
+  "videoUrl": "https://world.openfoodfacts.org/category/oat-based-drinks"
 }

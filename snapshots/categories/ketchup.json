@@ -1,37 +1,265 @@
 {
   "cached": true,
   "categoryKey": "ketchup",
-  "channelTitle": "Jake's Tech Lab",
+  "channelTitle": "Open Food Facts",
   "displayQuery": "ketchup",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-01T23:48:31+00:00",
+  "lastUpdatedAt": "2026-12-06T14:28:00+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
-      "amazonLink": "https://amazon.com/s?k=Heinz+ketchup",
-      "name": "Heinz",
+      "amazonLink": "https://amazon.com/s?k=Mutti+Ketchup+classico",
+      "barcode": "8005110004674",
+      "name": "Mutti Ketchup classico",
       "pros": [
-        "Subject of an in-depth taste"
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score A for environmental impact."
       ],
-      "prosEn": [
-        "Subject of an in-depth taste"
+      "rank": 1,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8005110004674"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Heinz+Ketchup+Zero",
+      "barcode": "8001040201718",
+      "name": "Heinz Ketchup Zero",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score B for environmental impact."
       ],
-      "prosIt": [
-        "Oggetto di un assaggio approfondito"
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001040201718"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Heinz+Tomato+ketchup",
+      "barcode": "8715700421353",
+      "name": "Heinz Tomato ketchup",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
       ],
-      "rank": 1
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8715700421353"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Kania+Hot+Ketchup",
+      "barcode": "4056489617198",
+      "name": "Kania Hot Ketchup",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score A for environmental impact.",
+        "Listed in Italy on Open Food Facts (15 unique scans)."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489617198"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=LIDL+Tomato+Ketchup",
+      "barcode": "4056489470847",
+      "name": "LIDL Tomato Ketchup",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489470847"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Develey+Italia+srl+Tomato+Ketchup",
+      "barcode": "4006824009300",
+      "name": "Develey Italia srl Tomato Ketchup",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4006824009300"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Unilever+Ketchup",
+      "barcode": "8720182386021",
+      "name": "Unilever Ketchup",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 7,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8720182386021"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=IN%27s+KETCHUP",
+      "barcode": "8058269190521",
+      "name": "IN's KETCHUP",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 8,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8058269190521"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Conad+Ketchup",
+      "barcode": "8003170024960",
+      "name": "Conad Ketchup",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (5 unique scans)."
+      ],
+      "rank": 9,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003170024960"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Calv%C3%A9+Ketchup+-50%25+zuccheri",
+      "barcode": "8720182391452",
+      "name": "Calvé Ketchup -50% zuccheri",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (5 unique scans)."
+      ],
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8720182391452"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Calv%C3%A9+Ketchup+piccante",
+      "barcode": "8720182386045",
+      "name": "Calvé Ketchup piccante",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 11,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8720182386045"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Develey+KETCHUP",
+      "barcode": "4006824006309",
+      "name": "Develey KETCHUP",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4006824006309"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Thomy+Ketchup",
+      "barcode": "42402787",
+      "name": "Thomy Ketchup",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 13,
+      "sourceUrl": "https://world.openfoodfacts.org/product/42402787"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Piacersi+Conad+Ketchup",
+      "barcode": "8003170100527",
+      "name": "Piacersi Conad Ketchup",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003170100527"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Olympia+Ketchup",
+      "barcode": "5941466000737",
+      "name": "Olympia Ketchup",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (3 unique scans)."
+      ],
+      "rank": 15,
+      "sourceUrl": "https://world.openfoodfacts.org/product/5941466000737"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Mautner+ketchup",
+      "barcode": "9011900145297",
+      "name": "Mautner ketchup",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (3 unique scans)."
+      ],
+      "rank": 16,
+      "sourceUrl": "https://world.openfoodfacts.org/product/9011900145297"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Oluf+lorentzen+as+Mutti+ketchup+di+pomodoro",
+      "barcode": "8005110180002",
+      "name": "Oluf lorentzen as Mutti ketchup di pomodoro",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (1 unique scans)."
+      ],
+      "rank": 17,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8005110180002"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Coop+Ketchup",
+      "barcode": "8001120720856",
+      "name": "Coop Ketchup",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 18,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001120720856"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Cirio+Salsa+Rubra+Il+ketchup+all%E2%80%99italiana",
+      "barcode": "80160281",
+      "name": "Cirio Salsa Rubra Il ketchup all’italiana",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 19,
+      "sourceUrl": "https://world.openfoodfacts.org/product/80160281"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Eurospin+Ketchup",
+      "barcode": "8017596019790",
+      "name": "Eurospin Ketchup",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 20,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596019790"
     }
   ],
   "refreshRequested": false,
   "sourceSignals": [
+    "open product database",
+    "Open Food Facts",
     "U.Di.Con.",
     "UNC"
   ],
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "YouTube review analysis supported by official consumer sources: U.Di.Con., UNC. Transcript was unavailable, so the recommendations were extracted from the video title, channel, and description.",
-  "videoSource": "Heinz vs Hunt’s Comparison 2026 | Best Ketchup Brand Taste Test & Review",
-  "videoUrl": "https://www.youtube.com/watch?v=SkrxTrj9tDs"
+  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (U.Di.Con., UNC) but did not contain an explicit product list for this category.",
+  "videoSource": "Open Food Facts: ketchup",
+  "videoUrl": "https://world.openfoodfacts.org/category/ketchup"
 }
