@@ -5,7 +5,7 @@
   "displayQuery": "pasta integrale",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-03T04:55:54+00:00",
+  "lastUpdatedAt": "2026-12-07T16:55:54+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -21,6 +21,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8076809529433"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Barilla+Integrale+spaghetti+n.5+pasta+integrale",
+      "barcode": "8076809529419",
+      "name": "Barilla Integrale spaghetti n.5",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809529419"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=La+Molisana+SpA+Fusilli+No.+28+Le+Integrali+pasta+integrale",
       "barcode": "8004690612804",
       "name": "La Molisana SpA Fusilli No. 28 Le Integrali",
@@ -29,7 +41,7 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 2,
+      "rank": 3,
       "sourceUrl": "https://world.openfoodfacts.org/product/8004690612804"
     },
     {
@@ -41,7 +53,7 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 3,
+      "rank": 4,
       "sourceUrl": "https://world.openfoodfacts.org/product/8007290335081"
     },
     {
@@ -53,8 +65,20 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 4,
+      "rank": 5,
       "sourceUrl": "https://world.openfoodfacts.org/product/8004690611500"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Combino+Volkoren+Spaghetti+Bio+pasta+integrale",
+      "barcode": "20995744",
+      "name": "Combino Volkoren Spaghetti Bio",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Widely scanned worldwide on Open Food Facts (100 unique scans)."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/20995744"
     },
     {
       "amazonLink": "https://amazon.com/s?k=La+Molisana+Penne+rigate+n%C2%BA+20+pasta+integrale",
@@ -63,9 +87,9 @@
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
-        "Widely scanned in Italy on Open Food Facts (42 unique scans)."
+        "Widely scanned worldwide on Open Food Facts (42 unique scans)."
       ],
-      "rank": 5,
+      "rank": 7,
       "sourceUrl": "https://world.openfoodfacts.org/product/8004690612002"
     },
     {
@@ -75,22 +99,10 @@
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
-        "Widely scanned in Italy on Open Food Facts (22 unique scans)."
+        "Widely scanned worldwide on Open Food Facts (22 unique scans)."
       ],
-      "rank": 6,
+      "rank": 8,
       "sourceUrl": "https://world.openfoodfacts.org/product/8007290335067"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Rummo+Fusilli+n+48+pasta+integrale",
-      "barcode": "8008343709484",
-      "name": "Rummo Fusilli n 48",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Widely scanned in Italy on Open Food Facts (20 unique scans)."
-      ],
-      "rank": 7,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8008343709484"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Rummo+Fusilli+n%C2%B048+Integrale+pasta+integrale",
@@ -99,22 +111,10 @@
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (18 unique scans)."
-      ],
-      "rank": 8,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8008343700481"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Barilla+mezze+penne+rigate+integrali+pasta+integrale",
-      "barcode": "8076809575508",
-      "name": "Barilla mezze penne rigate integrali",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (18 unique scans)."
+        "Listed worldwide on Open Food Facts (18 unique scans)."
       ],
       "rank": 9,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8076809575508"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8008343700481"
     },
     {
       "amazonLink": "https://amazon.com/s?k=La+Molisana+SpA+Mezzi+Rigatoni+32+Integrali+pasta+integrale",
@@ -123,34 +123,22 @@
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (17 unique scans)."
+        "Listed worldwide on Open Food Facts (17 unique scans)."
       ],
       "rank": 10,
       "sourceUrl": "https://world.openfoodfacts.org/product/8004690613191"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Conad+Penne+rigate+integrale+pasta+integrale",
-      "barcode": "8003170068858",
-      "name": "Conad Penne rigate integrale",
+      "amazonLink": "https://amazon.com/s?k=dmBio+Pasta%2C+spaghetti+integrali%2C+N.3+pasta+integrale",
+      "barcode": "4067796096323",
+      "name": "dmBio Pasta, spaghetti integrali, N.3",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
-        "Green-Score B for environmental impact."
+        "Listed worldwide on Open Food Facts (12 unique scans)."
       ],
       "rank": 11,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8003170068858"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Eurospin+Spaghetti+Integrali+pasta+integrale",
-      "barcode": "8017596112170",
-      "name": "Eurospin Spaghetti Integrali",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (10 unique scans)."
-      ],
-      "rank": 12,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8017596112170"
+      "sourceUrl": "https://world.openfoodfacts.org/product/4067796096323"
     },
     {
       "amazonLink": "https://amazon.com/s?k=De+Cecco+Integrale+fusilli+n%C2%B034+pasta+integrale",
@@ -159,94 +147,106 @@
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (9 unique scans)."
+        "Listed worldwide on Open Food Facts (9 unique scans)."
       ],
-      "rank": 13,
+      "rank": 12,
       "sourceUrl": "https://world.openfoodfacts.org/product/8001250310347"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Delverde+Buitoni+Integrale+pasta+integrale",
-      "barcode": "8000270019711",
-      "name": "Delverde Buitoni Integrale",
+      "amazonLink": "https://amazon.com/s?k=Rummo+Bio+Integrale+Penne+Rigate+n%C2%B0+66+pasta+integrale",
+      "barcode": "8008343700665",
+      "name": "Rummo Bio Integrale Penne Rigate n° 66",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (8 unique scans)."
+        "Widely scanned worldwide on Open Food Facts (22 unique scans).",
+        "Package size: 500g."
       ],
-      "rank": 14,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8000270019711"
+      "rank": 13,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8008343700665"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Misura+Spaghetti+pasta+integrale",
-      "barcode": "8002590066932",
-      "name": "Misura Spaghetti pasta integrale",
+      "amazonLink": "https://amazon.com/s?k=Garofalo+Casarecce+integrali+pasta+integrale",
+      "barcode": "8000139910739",
+      "name": "Garofalo Casarecce integrali",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "Listed worldwide on Open Food Facts (12 unique scans).",
+        "Package size: 500g."
+      ],
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8000139910739"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Barilla+Fusilli+integrale+pasta+integrale",
+      "barcode": "8076809529457",
+      "name": "Barilla Fusilli integrale",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score B for environmental impact."
       ],
       "rank": 15,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002590066932"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809529457"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Divella+Spaghetti+Ristorante+8+pasta+integrale",
-      "barcode": "8005121052084",
-      "name": "Divella Spaghetti Ristorante 8",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (6 unique scans)."
-      ],
-      "rank": 16,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8005121052084"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=De+Cecco+Linguine+n%C2%B07+integrali+pasta+integrale",
-      "barcode": "8001250310071",
-      "name": "De Cecco Linguine n°7 integrali",
+      "amazonLink": "https://amazon.com/s?k=La+Molisana+Spaghetto+quadrato.+-+Integrale+pasta+integrale",
+      "barcode": "8004690611517",
+      "name": "La Molisana Spaghetto quadrato. - Integrale",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 17,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001250310071"
+      "rank": 16,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8004690611517"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Barilla+G.+e+R.+Fratelli+SpA+Fusilli+integrali+n%C2%B0+141+pasta+integrale",
-      "barcode": "8076810791966",
-      "name": "Barilla G. e R. Fratelli SpA Fusilli integrali n° 141",
+      "amazonLink": "https://amazon.com/s?k=Fusilli+Bio+Integrale+Granoro+pasta+integrale",
+      "barcode": "8007290335043",
+      "name": "Fusilli Bio Integrale Granoro",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (2 unique scans)."
+        "Widely scanned worldwide on Open Food Facts (21 unique scans)."
+      ],
+      "rank": 17,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8007290335043"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Granoro+Elicoidali+Biologique+Int%C3%A9grale+pasta+integrale",
+      "barcode": "8007290335029",
+      "name": "Granoro Elicoidali Biologique Intégrale",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Widely scanned worldwide on Open Food Facts (21 unique scans)."
       ],
       "rank": 18,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8076810791966"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8007290335029"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Esselunga+Equilibrio+Spaghetti+integrali+pasta+integrale",
-      "barcode": "8002330020415",
-      "name": "Esselunga Equilibrio Spaghetti integrali",
+      "amazonLink": "https://amazon.com/s?k=Integrale+Spaghetti+Barilla+pasta+integrale",
+      "barcode": "8076809575553",
+      "name": "Integrale Spaghetti Barilla",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (2 unique scans)."
+        "Listed worldwide on Open Food Facts (12 unique scans)."
       ],
       "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002330020415"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809575553"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Esselunga+Fusilli+integrali+pasta+integrale",
-      "barcode": "8002330020439",
-      "name": "Esselunga Fusilli integrali",
+      "amazonLink": "https://amazon.com/s?k=La+Molisana+Farfalle+rigate+n%C2%B066+pasta+integrale",
+      "barcode": "8004690616604",
+      "name": "La Molisana Farfalle rigate n°66",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (2 unique scans)."
+        "NOVA group 4: ultra-processed food.",
+        "Widely scanned worldwide on Open Food Facts (25 unique scans)."
       ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002330020439"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8004690616604"
     }
   ],
   "refreshRequested": false,
@@ -257,7 +257,7 @@
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
   "videoSource": "Open Food Facts: pasta integrale",
   "videoUrl": "https://world.openfoodfacts.org/category/whole-durum-wheat-pasta"
 }

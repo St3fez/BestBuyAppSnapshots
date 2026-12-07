@@ -1,40 +1,83 @@
 {
   "cached": true,
   "categoryKey": "te-freddo",
-  "channelTitle": "BeeKrafstik",
+  "channelTitle": "Open Food Facts",
   "displayQuery": "te freddo",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-01T23:51:13+00:00",
+  "lastUpdatedAt": "2026-12-07T16:58:01+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
-      "amazonLink": "https://amazon.com/s?k=Square+Glass+Pitcher+te+freddo",
-      "name": "Square Glass Pitcher",
+      "amazonLink": "https://amazon.com/s?k=Marque+Rep%C3%A8re+Fresh+tea+pesca+te+freddo",
+      "barcode": "3564700332634",
+      "name": "Marque Repère Fresh tea pesca",
       "pros": [
-        "Perfect for Iced Tea",
-        "Comes in a 2-pack",
-        "Includes lid and handle"
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score A+ for environmental impact."
       ],
-      "prosEn": [
-        "Perfect for Iced Tea",
-        "Comes in a 2-pack",
-        "Includes lid and handle"
+      "rank": 1,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3564700332634"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Arizona+Originale+t%C3%A8+verde+con+miele+te+freddo",
+      "barcode": "0613008730734",
+      "name": "Arizona Originale tè verde con miele",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score B for environmental impact."
       ],
-      "prosIt": [
-        "Perfetto per il tè freddo",
-        "Disponibile in confezione da 2-pack",
-        "Include coperchio e manico"
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/0613008730734"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Lipton+Ice+tea+te+freddo",
+      "barcode": "3168930170549",
+      "name": "Lipton Ice tea",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score A for environmental impact."
       ],
-      "rank": 1
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3168930170549"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=CLUB-MATE+te+freddo",
+      "barcode": "4029764001807",
+      "name": "CLUB-MATE",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Widely scanned worldwide on Open Food Facts (78 unique scans)."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4029764001807"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=San+Benedetto+Th%C3%A8+alla+Pesca+te+freddo",
+      "barcode": "80165491",
+      "name": "San Benedetto Thè alla Pesca",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/80165491"
     }
   ],
   "refreshRequested": false,
-  "sourceSignals": [],
+  "sourceSignals": [
+    "open product database",
+    "Open Food Facts"
+  ],
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Transcript was unavailable, so the recommendations were extracted from the video title, channel, and description.",
-  "videoSource": "New Glass Pitchers, Perfect for Iced Tea",
-  "videoUrl": "https://www.youtube.com/watch?v=gCIXDJfCJ-g"
+  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+  "videoSource": "Open Food Facts: te freddo",
+  "videoUrl": "https://world.openfoodfacts.org/category/iced-teas"
 }
