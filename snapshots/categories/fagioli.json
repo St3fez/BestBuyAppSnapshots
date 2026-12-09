@@ -5,9 +5,33 @@
   "displayQuery": "fagioli",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-04T05:57:53+00:00",
+  "lastUpdatedAt": "2026-12-09T18:56:37+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
+    {
+      "amazonLink": "https://amazon.com/s?k=Freshona+Red+kidney+beans+fagioli",
+      "barcode": "4056489467595",
+      "name": "Freshona Red kidney beans",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 1,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489467595"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Le+Stagioni+d%27Italia+Borlotti+fagioli",
+      "barcode": "8056324084501",
+      "name": "Le Stagioni d'Italia Borlotti",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8056324084501"
+    },
     {
       "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+Fagioli+rossi",
       "barcode": "3560070439140",
@@ -17,8 +41,56 @@
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 1,
+      "rank": 3,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560070439140"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Eurospin+Fagioli+borlotti",
+      "barcode": "8017596000620",
+      "name": "Eurospin Fagioli borlotti",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Listed in Italy on Open Food Facts (1 unique scans)."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596000620"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=il+nutrimento+Azuki+Rossi+al+Naturale+fagioli",
+      "barcode": "8024749600453",
+      "name": "il nutrimento Azuki Rossi al Naturale",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8024749600453"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Delizie+Sole+Fagioli+Borlotti",
+      "barcode": "8017596014818",
+      "name": "Delizie Sole Fagioli Borlotti",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596014818"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Bio+Gusti+kidney+Bohnen+fagioli",
+      "barcode": "8018699022656",
+      "name": "Bio Gusti kidney Bohnen",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 7,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8018699022656"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Freshona+Fagioli+Red+Kidney",
@@ -29,20 +101,152 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 2,
+      "rank": 8,
       "sourceUrl": "https://world.openfoodfacts.org/product/20166090"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Freshona+Fagioli+Bianchi+Di+Spagna",
-      "barcode": "20166069",
-      "name": "Freshona Fagioli Bianchi Di Spagna",
+      "amazonLink": "https://amazon.com/s?k=Esselunga+Fagioli+cannellini",
+      "barcode": "8002330106003",
+      "name": "Esselunga Fagioli cannellini",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 9,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002330106003"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Delizie+dal+sole+Fagioli+red+kidney",
+      "barcode": "8017596075284",
+      "name": "Delizie dal sole Fagioli red kidney",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596075284"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Feger+Fagioli+cannellini+lessati",
+      "barcode": "8019730009483",
+      "name": "Feger Fagioli cannellini lessati",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 11,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8019730009483"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Eurospin+Fagioli+cannelini",
+      "barcode": "8017596014795",
+      "name": "Eurospin Fagioli cannelini",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Listed in Italy on Open Food Facts (11 unique scans)."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596014795"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Bonduelle+restauration+Fagioli+rossi+in+doypack",
+      "barcode": "3083681178883",
+      "name": "Bonduelle restauration Fagioli rossi in doypack",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 13,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3083681178883"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Vital+Nature+Bio+fagioli+neri",
+      "barcode": "8009852061100",
+      "name": "Vital Nature Bio fagioli neri",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Listed in Italy on Open Food Facts (1 unique scans)."
+      ],
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8009852061100"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Conserve+Italia+Fagioli+Corona",
+      "barcode": "8001440001413",
+      "name": "Conserve Italia Fagioli Corona",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Listed in Italy on Open Food Facts (5 unique scans)."
+      ],
+      "rank": 15,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001440001413"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Alce+nero+Fagiolini+cannellini+legumi+lessati",
+      "barcode": "8009004908451",
+      "name": "Alce nero Fagiolini cannellini legumi lessati",
       "pros": [
         "Nutri-Score B on Open Food Facts.",
         "NOVA group 3: processed food.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 3,
-      "sourceUrl": "https://world.openfoodfacts.org/product/20166069"
+      "rank": 16,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8009004908451"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Alce+nero+Borlotti+Bohnen+fagioli",
+      "barcode": "8009004809536",
+      "name": "Alce nero Borlotti Bohnen",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 17,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8009004809536"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=El+Tequito+Black+beans+in+brine+fagioli",
+      "barcode": "20703769",
+      "name": "El Tequito Black beans in brine",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 18,
+      "sourceUrl": "https://world.openfoodfacts.org/product/20703769"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Campo+Largo+Bohnen+getrocknet+fagioli",
+      "barcode": "20923921",
+      "name": "Campo Largo Bohnen getrocknet",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "Listed in Italy on Open Food Facts (6 unique scans).",
+        "Package size: 1pcs."
+      ],
+      "rank": 19,
+      "sourceUrl": "https://world.openfoodfacts.org/product/20923921"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Conad+Fagioli+borlotti",
+      "barcode": "8003160050726",
+      "name": "Conad Fagioli borlotti",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 20,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003160050726"
     }
   ],
   "refreshRequested": false,
@@ -54,7 +258,7 @@
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
+  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
   "videoSource": "Open Food Facts: fagioli",
   "videoUrl": "https://world.openfoodfacts.org/category/common-beans"
 }
