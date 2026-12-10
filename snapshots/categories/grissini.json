@@ -5,7 +5,7 @@
   "displayQuery": "grissini",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-05T14:19:44+00:00",
+  "lastUpdatedAt": "2026-12-10T20:49:49+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -33,16 +33,40 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8076809527033"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Lidl+grissini+integrali+con+sesamo",
-      "barcode": "20848255",
-      "name": "Lidl grissini integrali con sesamo",
+      "amazonLink": "https://amazon.com/s?k=Panealba+Spaccatini+Corti+grissini",
+      "barcode": "8002333009240",
+      "name": "Panealba Spaccatini Corti",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002333009240"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=VELARTE+Pipas+grissini",
+      "barcode": "8410998001552",
+      "name": "VELARTE Pipas",
       "pros": [
         "Nutri-Score C on Open Food Facts.",
         "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8410998001552"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Panealba+GRISS+D%E2%80%99OR+SENZA+SALE+grissini",
+      "barcode": "8002333010062",
+      "name": "Panealba GRISS D’OR SENZA SALE",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 3: processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 3,
-      "sourceUrl": "https://world.openfoodfacts.org/product/20848255"
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002333010062"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Carrefour+Grissini+Sesamo+All%27olio+extra+vergine+di+oliva+8g%2A",
@@ -53,8 +77,32 @@
         "NOVA group 3: processed food.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 4,
+      "rank": 6,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560070420179"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=SAPORI+%26+IDEE+CONAD+Grissini+Integrali",
+      "barcode": "8003170104686",
+      "name": "SAPORI & IDEE CONAD Grissini Integrali",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 7,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003170104686"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Certossa+grissini+torinesi",
+      "barcode": "20305260",
+      "name": "Certossa grissini torinesi",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "Green-Score A+ for environmental impact.",
+        "Listed in Italy on Open Food Facts (4 unique scans)."
+      ],
+      "rank": 8,
+      "sourceUrl": "https://world.openfoodfacts.org/product/20305260"
     },
     {
       "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+Grissini+con+olio+extra+vergine+d%27oliva+10g%2A",
@@ -65,44 +113,140 @@
         "NOVA group 3: processed food.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 5,
+      "rank": 9,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560070420148"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Crosta+Mollica+Classic+Torinesi+Breadsticks+grissini",
-      "barcode": "5060198640261",
-      "name": "Crosta Mollica Classic Torinesi Breadsticks",
+      "amazonLink": "https://amazon.com/s?k=Hosta+Amore+di+Pane+Classico+grissini",
+      "barcode": "8005803010357",
+      "name": "Hosta Amore di Pane Classico",
       "pros": [
         "Nutri-Score D on Open Food Facts.",
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 6,
-      "sourceUrl": "https://world.openfoodfacts.org/product/5060198640261"
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8005803010357"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Panealba+Spaccatini+corti+Olio+di+Oliva+%28Gressins+%C3%A0+l%E2%80%99huile+d%E2%80%99olive%29+grissini",
-      "barcode": "8002333007888",
-      "name": "Panealba Spaccatini corti Olio di Oliva (Gressins à l’huile d’olive)",
+      "amazonLink": "https://amazon.com/s?k=Da+RE+SpA+i+Bibanesi+grissini",
+      "barcode": "8009086101009",
+      "name": "Da RE SpA i Bibanesi",
       "pros": [
         "Nutri-Score D on Open Food Facts.",
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 7,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002333007888"
+      "rank": 11,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8009086101009"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Mulino+Bianco+Sgranocchi+gr+210+grissini",
-      "barcode": "8076809579629",
-      "name": "Mulino Bianco Sgranocchi gr 210",
+      "amazonLink": "https://amazon.com/s?k=Amor+di+Pane+Grissini+tipo+%26quot%3B0%26quot%3B+con+olio+extra+vergine+di+oliva+e+sesamo",
+      "barcode": "8005803010661",
+      "name": "Amor di Pane Grissini tipo &quot;0&quot; con olio extra vergine di oliva e sesamo",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8005803010661"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Valledoro+Gressins+Torenesi+grissini",
+      "barcode": "8009280002164",
+      "name": "Valledoro Gressins Torenesi",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 13,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8009280002164"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Barilla+Pangri+mulino+bianco+grissini",
+      "barcode": "8076809502443",
+      "name": "Barilla Pangri mulino bianco",
       "pros": [
         "Nutri-Score D on Open Food Facts.",
         "NOVA group 3: processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 8,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8076809579629"
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809502443"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Sapori+%26+Piaceri+stiracche+grissini",
+      "barcode": "8029404012367",
+      "name": "Sapori & Piaceri stiracche",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 15,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8029404012367"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Eurospin+Grissini+al+sesamo+20%25",
+      "barcode": "8017596010506",
+      "name": "Eurospin Grissini al sesamo 20%",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 16,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596010506"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Eurospin+Grissini+torinesi",
+      "barcode": "8017596018212",
+      "name": "Eurospin Grissini torinesi",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 17,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596018212"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Barilla+Friabili+grissini+classici",
+      "barcode": "8076809529709",
+      "name": "Barilla Friabili grissini classici",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 18,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809529709"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=De+Mori+Grissini+alle+olive+stirati+a+mano",
+      "barcode": "8032610380038",
+      "name": "De Mori Grissini alle olive stirati a mano",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 19,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8032610380038"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Tre+Mulini+Eurospin+Grissini+Croccanti+Ai+Cereali",
+      "barcode": "8017596123947",
+      "name": "Tre Mulini Eurospin Grissini Croccanti Ai Cereali",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (4 unique scans)."
+      ],
+      "rank": 20,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596123947"
     }
   ],
   "refreshRequested": false,
@@ -114,7 +258,7 @@
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Codacons) but did not contain an explicit product list for this category.",
+  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Codacons) but did not contain an explicit product list for this category.",
   "videoSource": "Open Food Facts: grissini",
   "videoUrl": "https://world.openfoodfacts.org/category/breadsticks"
 }
