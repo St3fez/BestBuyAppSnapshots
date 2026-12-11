@@ -1,166 +1,11 @@
 {
   "categories": [
     {
-      "categoryKey": "yogurt-greco",
-      "displayQuery": "yogurt greco",
+      "categoryKey": "besciamella",
+      "displayQuery": "besciamella",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:57:00+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Il Salvagente",
-        "Il Fatto Alimentare"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: yogurt greco"
-    },
-    {
-      "categoryKey": "latte-di-avena",
-      "displayQuery": "latte di avena",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:56:45+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
-      "videoSource": "Open Food Facts: latte di avena"
-    },
-    {
-      "categoryKey": "latte-di-soia",
-      "displayQuery": "latte di soia",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:56:34+00:00",
-      "productCount": 9,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
-      "videoSource": "Open Food Facts: latte di soia"
-    },
-    {
-      "categoryKey": "latte-alta-digeribilita",
-      "displayQuery": "latte alta digeribilita",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:56:19+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
-      "videoSource": "Open Food Facts: latte alta digeribilita"
-    },
-    {
-      "categoryKey": "latte-uht",
-      "displayQuery": "latte uht",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:55:55+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
-      "videoSource": "Open Food Facts: latte uht"
-    },
-    {
-      "categoryKey": "frutta-secca",
-      "displayQuery": "frutta secca",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:55:44+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
-      "videoSource": "Open Food Facts: frutta secca"
-    },
-    {
-      "categoryKey": "popcorn",
-      "displayQuery": "popcorn",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:55:31+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Il Fatto Alimentare"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: popcorn"
-    },
-    {
-      "categoryKey": "patatine",
-      "displayQuery": "patatine",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:55:23+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Il Salvagente"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: patatine"
-    },
-    {
-      "categoryKey": "cioccolato-al-latte",
-      "displayQuery": "cioccolato al latte",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:55:07+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
-      "videoSource": "Open Food Facts: cioccolato al latte"
-    },
-    {
-      "categoryKey": "cioccolato-fondente",
-      "displayQuery": "cioccolato fondente",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:54:54+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Il Fatto Alimentare"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: cioccolato fondente"
-    },
-    {
-      "categoryKey": "crema-spalmabile",
-      "displayQuery": "crema spalmabile",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:54:39+00:00",
+      "lastUpdatedAt": "2026-12-11T22:02:59+00:00",
       "productCount": 20,
       "sourceSignals": [
         "open product database",
@@ -168,14 +13,29 @@
       ],
       "status": "ready",
       "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: crema al cioccolato"
+      "videoSource": "Open Food Facts: besciamella"
     },
     {
-      "categoryKey": "confettura",
-      "displayQuery": "confettura",
+      "categoryKey": "salsa-barbecue",
+      "displayQuery": "salsa barbecue",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:54:02+00:00",
+      "lastUpdatedAt": "2026-12-11T22:02:50+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+      "videoSource": "Open Food Facts: salsa barbecue"
+    },
+    {
+      "categoryKey": "senape",
+      "displayQuery": "senape",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T22:02:36+00:00",
       "productCount": 20,
       "sourceSignals": [
         "open product database",
@@ -183,178 +43,47 @@
       ],
       "status": "ready",
       "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: confettura"
+      "videoSource": "Open Food Facts: senape"
     },
     {
-      "categoryKey": "marmellata",
-      "displayQuery": "marmellata",
+      "categoryKey": "ketchup",
+      "displayQuery": "ketchup",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:53:51+00:00",
+      "lastUpdatedAt": "2026-12-11T22:02:22+00:00",
       "productCount": 20,
       "sourceSignals": [
         "open product database",
         "Open Food Facts",
         "U.Di.Con.",
-        "Il Salvagente"
+        "UNC"
       ],
       "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (U.Di.Con., Il Salvagente) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: marmellata"
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (U.Di.Con., UNC) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: ketchup"
     },
     {
-      "categoryKey": "miele",
-      "displayQuery": "miele",
-      "hasProducts": true,
+      "categoryKey": "maionese",
+      "displayQuery": "maionese",
+      "hasProducts": false,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:53:24+00:00",
-      "productCount": 20,
+      "lastUpdatedAt": "2026-12-11T22:02:10+00:00",
+      "productCount": 0,
       "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Il Salvagente",
+        "official consumer source",
         "U.Di.Con.",
-        "Il Fatto Alimentare",
-        "Codacons"
+        "UNC"
       ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, U.Di.Con., Il Fatto Alimentare, Codacons) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: miele"
+      "status": "missing",
+      "trustedSourceSummary": "AI analysis did not return valid recommendations.",
+      "videoSource": "Ue, addio alle bustine monouso al ristorante: dal 2026 cambiano le nostre abitudini"
     },
     {
-      "categoryKey": "colomba",
-      "displayQuery": "colomba",
+      "categoryKey": "verdure-surgelate",
+      "displayQuery": "verdure surgelate",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:53:00+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "UNC",
-        "Codacons",
-        "Il Fatto Alimentare"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (UNC, Codacons, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: colomba"
-    },
-    {
-      "categoryKey": "panettone",
-      "displayQuery": "panettone",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:52:47+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Il Fatto Alimentare",
-        "Codacons"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare, Codacons) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: panettone"
-    },
-    {
-      "categoryKey": "piadina",
-      "displayQuery": "piadina",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:52:17+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: piadina"
-    },
-    {
-      "categoryKey": "pancarre",
-      "displayQuery": "pancarre",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:52:08+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Il Salvagente"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: pancarre"
-    },
-    {
-      "categoryKey": "pane",
-      "displayQuery": "pane",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:51:52+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Codacons"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Codacons) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: pane"
-    },
-    {
-      "categoryKey": "merendine",
-      "displayQuery": "merendine",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:51:42+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Codacons"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Codacons) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: merendine"
-    },
-    {
-      "categoryKey": "plumcake",
-      "displayQuery": "plumcake",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:51:18+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: plumcake"
-    },
-    {
-      "categoryKey": "corn-flakes",
-      "displayQuery": "corn flakes",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:51:05+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: corn flakes"
-    },
-    {
-      "categoryKey": "muesli",
-      "displayQuery": "muesli",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:50:45+00:00",
+      "lastUpdatedAt": "2026-12-11T22:01:41+00:00",
       "productCount": 20,
       "sourceSignals": [
         "open product database",
@@ -363,32 +92,45 @@
       ],
       "status": "ready",
       "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: muesli"
+      "videoSource": "Open Food Facts: verdure surgelate"
     },
     {
-      "categoryKey": "cereali",
-      "displayQuery": "cereali",
+      "categoryKey": "bastoncini-di-pesce",
+      "displayQuery": "bastoncini di pesce",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:50:35+00:00",
+      "lastUpdatedAt": "2026-12-11T22:01:27+00:00",
       "productCount": 20,
       "sourceSignals": [
         "open product database",
         "Open Food Facts",
-        "U.Di.Con.",
-        "Codacons",
         "Il Salvagente"
       ],
       "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (U.Di.Con., Codacons, Il Salvagente) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: cereali"
+      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: bastoncini di pesce"
     },
     {
-      "categoryKey": "taralli",
-      "displayQuery": "taralli",
+      "categoryKey": "hamburger-vegetali",
+      "displayQuery": "hamburger vegetali",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:50:03+00:00",
+      "lastUpdatedAt": "2026-12-11T22:01:12+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+      "videoSource": "Open Food Facts: hamburger vegetali"
+    },
+    {
+      "categoryKey": "gelato",
+      "displayQuery": "gelato",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T22:01:04+00:00",
       "productCount": 20,
       "sourceSignals": [
         "open product database",
@@ -396,48 +138,63 @@
       ],
       "status": "ready",
       "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: taralli"
+      "videoSource": "Open Food Facts: gelato"
     },
     {
-      "categoryKey": "grissini",
-      "displayQuery": "grissini",
+      "categoryKey": "pizza-surgelata",
+      "displayQuery": "pizza surgelata",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:49:49+00:00",
+      "lastUpdatedAt": "2026-12-11T22:00:33+00:00",
       "productCount": 20,
       "sourceSignals": [
         "open product database",
         "Open Food Facts",
-        "Codacons"
+        "Il Salvagente"
       ],
       "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Codacons) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: grissini"
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: pizza surgelata"
     },
     {
-      "categoryKey": "cracker",
-      "displayQuery": "cracker",
+      "categoryKey": "salmone-affumicato",
+      "displayQuery": "salmone affumicato",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:49:25+00:00",
-      "productCount": 20,
+      "lastUpdatedAt": "2026-12-11T22:00:22+00:00",
+      "productCount": 6,
       "sourceSignals": [
         "open product database",
         "Open Food Facts",
         "Il Salvagente",
-        "Il Fatto Alimentare",
-        "Codacons"
+        "Il Fatto Alimentare"
       ],
       "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare, Codacons) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: cracker"
+      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: salmone affumicato"
     },
     {
-      "categoryKey": "frollini",
-      "displayQuery": "frollini",
+      "categoryKey": "wurstel",
+      "displayQuery": "wurstel",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:49:11+00:00",
+      "lastUpdatedAt": "2026-12-11T22:00:07+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Il Fatto Alimentare"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: wurstel"
+    },
+    {
+      "categoryKey": "bresaola",
+      "displayQuery": "bresaola",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:59:50+00:00",
       "productCount": 20,
       "sourceSignals": [
         "open product database",
@@ -447,14 +204,14 @@
       ],
       "status": "ready",
       "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: frollini"
+      "videoSource": "Open Food Facts: bresaola"
     },
     {
-      "categoryKey": "biscotti",
-      "displayQuery": "biscotti",
+      "categoryKey": "prosciutto-crudo",
+      "displayQuery": "prosciutto crudo",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-10T20:48:51+00:00",
+      "lastUpdatedAt": "2026-12-11T21:59:35+00:00",
       "productCount": 4,
       "sourceSignals": [
         "open product database",
@@ -462,8 +219,244 @@
         "Il Fatto Alimentare"
       ],
       "status": "ready",
-      "trustedSourceSummary": "The first product is the winner named by Il Fatto Alimentare, linked to its article. Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: biscotti"
+      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: prosciutto crudo"
+    },
+    {
+      "categoryKey": "prosciutto-cotto",
+      "displayQuery": "prosciutto cotto",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:59:18+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Il Salvagente",
+        "Il Fatto Alimentare"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: prosciutto cotto"
+    },
+    {
+      "categoryKey": "uova",
+      "displayQuery": "uova",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:59:01+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Codacons"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Codacons) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: uova"
+    },
+    {
+      "categoryKey": "formaggio-spalmabile",
+      "displayQuery": "formaggio spalmabile",
+      "hasProducts": false,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:58:36+00:00",
+      "productCount": 0,
+      "sourceSignals": [
+        "official consumer source"
+      ],
+      "status": "missing",
+      "trustedSourceSummary": "AI analysis did not return valid recommendations.",
+      "videoSource": "Formaggio spalmabile del supermercato? Questa alternativa fatta in casa è più buona e nutriente."
+    },
+    {
+      "categoryKey": "parmigiano-reggiano",
+      "displayQuery": "parmigiano reggiano",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:58:18+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Il Fatto Alimentare"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: parmigiano reggiano"
+    },
+    {
+      "categoryKey": "grana-padano",
+      "displayQuery": "grana padano",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:58:07+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+      "videoSource": "Open Food Facts: grana padano"
+    },
+    {
+      "categoryKey": "stracchino",
+      "displayQuery": "stracchino",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:57:55+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: stracchino"
+    },
+    {
+      "categoryKey": "ricotta",
+      "displayQuery": "ricotta",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:57:43+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: ricotta"
+    },
+    {
+      "categoryKey": "mozzarella",
+      "displayQuery": "mozzarella",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:57:22+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Il Salvagente",
+        "Il Fatto Alimentare"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: mozzarella di bufala"
+    },
+    {
+      "categoryKey": "burro",
+      "displayQuery": "burro",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:57:04+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Il Salvagente",
+        "Codacons",
+        "U.Di.Con.",
+        "Assoutenti APS"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Codacons, U.Di.Con., Assoutenti APS) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: burro"
+    },
+    {
+      "categoryKey": "orzo",
+      "displayQuery": "orzo",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:56:49+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: orzo"
+    },
+    {
+      "categoryKey": "farro",
+      "displayQuery": "farro",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:56:22+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: farro"
+    },
+    {
+      "categoryKey": "riso-basmati",
+      "displayQuery": "riso basmati",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:56:09+00:00",
+      "productCount": 10,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+      "videoSource": "Open Food Facts: riso basmati"
+    },
+    {
+      "categoryKey": "riso",
+      "displayQuery": "riso",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:55:57+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Il Salvagente"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: riso"
+    },
+    {
+      "categoryKey": "pasta-integrale",
+      "displayQuery": "pasta integrale",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:55:39+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+      "videoSource": "Open Food Facts: pasta integrale"
+    },
+    {
+      "categoryKey": "pasta",
+      "displayQuery": "pasta",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-11T21:55:24+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Assoutenti APS"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Assoutenti APS) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: pasta"
     },
     {
       "categoryKey": "aceto",
@@ -574,37 +567,6 @@
       "videoSource": "Open Beauty Facts: balsamo"
     },
     {
-      "categoryKey": "bastoncini-di-pesce",
-      "displayQuery": "bastoncini di pesce",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:27:13+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Il Salvagente"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: bastoncini di pesce"
-    },
-    {
-      "categoryKey": "besciamella",
-      "displayQuery": "besciamella",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:28:36+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: besciamella"
-    },
-    {
       "categoryKey": "bevanda-vegetale",
       "displayQuery": "bevanda vegetale",
       "hasProducts": true,
@@ -636,6 +598,22 @@
       "videoSource": "Open Food Facts: birra"
     },
     {
+      "categoryKey": "biscotti",
+      "displayQuery": "biscotti",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:48:51+00:00",
+      "productCount": 4,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Il Fatto Alimentare"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "The first product is the winner named by Il Fatto Alimentare, linked to its article. Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: biscotti"
+    },
+    {
       "categoryKey": "bollitore",
       "displayQuery": "bollitore",
       "hasProducts": false,
@@ -648,23 +626,6 @@
       "status": "missing",
       "trustedSourceSummary": null,
       "videoSource": null
-    },
-    {
-      "categoryKey": "bresaola",
-      "displayQuery": "bresaola",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:25:36+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Il Salvagente",
-        "Il Fatto Alimentare"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: bresaola"
     },
     {
       "categoryKey": "brodo",
@@ -681,25 +642,6 @@
       "status": "ready",
       "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
       "videoSource": "Open Food Facts: brodo"
-    },
-    {
-      "categoryKey": "burro",
-      "displayQuery": "burro",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:22:54+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Il Salvagente",
-        "Codacons",
-        "U.Di.Con.",
-        "Assoutenti APS"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Codacons, U.Di.Con., Assoutenti APS) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: burro"
     },
     {
       "categoryKey": "caffe",
@@ -789,6 +731,55 @@
       "videoSource": "Open Food Facts: ceci"
     },
     {
+      "categoryKey": "cereali",
+      "displayQuery": "cereali",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:50:35+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "U.Di.Con.",
+        "Codacons",
+        "Il Salvagente"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (U.Di.Con., Codacons, Il Salvagente) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: cereali"
+    },
+    {
+      "categoryKey": "cioccolato-al-latte",
+      "displayQuery": "cioccolato al latte",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:55:07+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+      "videoSource": "Open Food Facts: cioccolato al latte"
+    },
+    {
+      "categoryKey": "cioccolato-fondente",
+      "displayQuery": "cioccolato fondente",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:54:54+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Il Fatto Alimentare"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: cioccolato fondente"
+    },
+    {
       "categoryKey": "collutorio",
       "displayQuery": "collutorio",
       "hasProducts": true,
@@ -802,6 +793,54 @@
       "status": "ready",
       "trustedSourceSummary": "Products sold in Italy were ranked by popularity on Open Beauty Facts. This open database does not provide quality scores, so treat these as widely used options rather than tested winners. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
       "videoSource": "Open Beauty Facts: collutorio"
+    },
+    {
+      "categoryKey": "colomba",
+      "displayQuery": "colomba",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:53:00+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "UNC",
+        "Codacons",
+        "Il Fatto Alimentare"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (UNC, Codacons, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: colomba"
+    },
+    {
+      "categoryKey": "confettura",
+      "displayQuery": "confettura",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:54:02+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: confettura"
+    },
+    {
+      "categoryKey": "corn-flakes",
+      "displayQuery": "corn flakes",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:51:05+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: corn flakes"
     },
     {
       "categoryKey": "cous-cous",
@@ -818,6 +857,24 @@
       "videoSource": null
     },
     {
+      "categoryKey": "cracker",
+      "displayQuery": "cracker",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:49:25+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Il Salvagente",
+        "Il Fatto Alimentare",
+        "Codacons"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare, Codacons) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: cracker"
+    },
+    {
       "categoryKey": "crema-corpo",
       "displayQuery": "crema corpo",
       "hasProducts": true,
@@ -831,6 +888,21 @@
       "status": "ready",
       "trustedSourceSummary": "Products sold in Italy were ranked by popularity on Open Beauty Facts. This open database does not provide quality scores, so treat these as widely used options rather than tested winners.",
       "videoSource": "Open Beauty Facts: crema corpo"
+    },
+    {
+      "categoryKey": "crema-spalmabile",
+      "displayQuery": "crema spalmabile",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:54:39+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: crema al cioccolato"
     },
     {
       "categoryKey": "crema-viso",
@@ -1073,21 +1145,6 @@
       "videoSource": "Open Food Facts: farina"
     },
     {
-      "categoryKey": "farro",
-      "displayQuery": "farro",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-07T16:56:41+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: farro"
-    },
-    {
       "categoryKey": "fazzoletti",
       "displayQuery": "fazzoletti",
       "hasProducts": true,
@@ -1128,21 +1185,6 @@
       "status": "ready",
       "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare) but did not contain an explicit product list for this category.",
       "videoSource": "Open Food Facts: fette biscottate"
-    },
-    {
-      "categoryKey": "formaggio-spalmabile",
-      "displayQuery": "formaggio spalmabile",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:24:18+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
-      "videoSource": "Open Food Facts: formaggio spalmabile"
     },
     {
       "categoryKey": "forno-a-microonde",
@@ -1190,19 +1232,36 @@
       "videoSource": "Migliori Frigoriferi Side by Side e Multidoor 2026 | Quale Vale Davvero?"
     },
     {
-      "categoryKey": "gelato",
-      "displayQuery": "gelato",
+      "categoryKey": "frollini",
+      "displayQuery": "frollini",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:26:52+00:00",
+      "lastUpdatedAt": "2026-12-10T20:49:11+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Il Salvagente",
+        "Il Fatto Alimentare"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: frollini"
+    },
+    {
+      "categoryKey": "frutta-secca",
+      "displayQuery": "frutta secca",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:55:44+00:00",
       "productCount": 20,
       "sourceSignals": [
         "open product database",
         "Open Food Facts"
       ],
       "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: gelato"
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+      "videoSource": "Open Food Facts: frutta secca"
     },
     {
       "categoryKey": "gnocchi",
@@ -1221,34 +1280,20 @@
       "videoSource": "Open Food Facts: gnocchi"
     },
     {
-      "categoryKey": "grana-padano",
-      "displayQuery": "grana padano",
+      "categoryKey": "grissini",
+      "displayQuery": "grissini",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:23:53+00:00",
+      "lastUpdatedAt": "2026-12-10T20:49:49+00:00",
       "productCount": 20,
       "sourceSignals": [
         "open product database",
-        "Open Food Facts"
+        "Open Food Facts",
+        "Codacons"
       ],
       "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
-      "videoSource": "Open Food Facts: grana padano"
-    },
-    {
-      "categoryKey": "hamburger-vegetali",
-      "displayQuery": "hamburger vegetali",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:27:00+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
-      "videoSource": "Open Food Facts: hamburger vegetali"
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Codacons) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: grissini"
     },
     {
       "categoryKey": "igienizzante",
@@ -1263,23 +1308,6 @@
       "status": "missing",
       "trustedSourceSummary": null,
       "videoSource": null
-    },
-    {
-      "categoryKey": "ketchup",
-      "displayQuery": "ketchup",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:28:00+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "U.Di.Con.",
-        "UNC"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (U.Di.Con., UNC) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: ketchup"
     },
     {
       "categoryKey": "lamette",
@@ -1312,6 +1340,66 @@
       "status": "ready",
       "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Codacons) but did not contain an explicit product list for this category.",
       "videoSource": "Open Food Facts: latte"
+    },
+    {
+      "categoryKey": "latte-alta-digeribilita",
+      "displayQuery": "latte alta digeribilita",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:56:19+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+      "videoSource": "Open Food Facts: latte alta digeribilita"
+    },
+    {
+      "categoryKey": "latte-di-avena",
+      "displayQuery": "latte di avena",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:56:45+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+      "videoSource": "Open Food Facts: latte di avena"
+    },
+    {
+      "categoryKey": "latte-di-soia",
+      "displayQuery": "latte di soia",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:56:34+00:00",
+      "productCount": 9,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+      "videoSource": "Open Food Facts: latte di soia"
+    },
+    {
+      "categoryKey": "latte-uht",
+      "displayQuery": "latte uht",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:55:55+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+      "videoSource": "Open Food Facts: latte uht"
     },
     {
       "categoryKey": "lavastoviglie",
@@ -1406,23 +1494,6 @@
       "videoSource": null
     },
     {
-      "categoryKey": "maionese",
-      "displayQuery": "maionese",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:27:43+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "U.Di.Con.",
-        "UNC"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (U.Di.Con., UNC) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: maionese"
-    },
-    {
       "categoryKey": "mais-in-scatola",
       "displayQuery": "mais in scatola",
       "hasProducts": true,
@@ -1438,21 +1509,56 @@
       "videoSource": "Open Food Facts: mais in scatola"
     },
     {
-      "categoryKey": "mozzarella",
-      "displayQuery": "mozzarella",
+      "categoryKey": "marmellata",
+      "displayQuery": "marmellata",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:23:17+00:00",
+      "lastUpdatedAt": "2026-12-10T20:53:51+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "U.Di.Con.",
+        "Il Salvagente"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (U.Di.Con., Il Salvagente) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: marmellata"
+    },
+    {
+      "categoryKey": "merendine",
+      "displayQuery": "merendine",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:51:42+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Codacons"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Codacons) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: merendine"
+    },
+    {
+      "categoryKey": "miele",
+      "displayQuery": "miele",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:53:24+00:00",
       "productCount": 20,
       "sourceSignals": [
         "open product database",
         "Open Food Facts",
         "Il Salvagente",
-        "Il Fatto Alimentare"
+        "U.Di.Con.",
+        "Il Fatto Alimentare",
+        "Codacons"
       ],
       "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: mozzarella di bufala"
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, U.Di.Con., Il Fatto Alimentare, Codacons) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: miele"
     },
     {
       "categoryKey": "mozzarella-di-bufala",
@@ -1467,6 +1573,22 @@
       "status": "missing",
       "trustedSourceSummary": null,
       "videoSource": null
+    },
+    {
+      "categoryKey": "muesli",
+      "displayQuery": "muesli",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:50:45+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Il Salvagente"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: muesli"
     },
     {
       "categoryKey": "olio",
@@ -1505,19 +1627,20 @@
       "videoSource": "Open Food Facts: olio extravergine"
     },
     {
-      "categoryKey": "orzo",
-      "displayQuery": "orzo",
+      "categoryKey": "pancarre",
+      "displayQuery": "pancarre",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-07T16:57:11+00:00",
+      "lastUpdatedAt": "2026-12-10T20:52:08+00:00",
       "productCount": 20,
       "sourceSignals": [
         "open product database",
-        "Open Food Facts"
+        "Open Food Facts",
+        "Il Salvagente"
       ],
       "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: orzo"
+      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: pancarre"
     },
     {
       "categoryKey": "pandoro",
@@ -1536,6 +1659,39 @@
       "videoSource": "Open Food Facts: pandoro"
     },
     {
+      "categoryKey": "pane",
+      "displayQuery": "pane",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:51:52+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Codacons"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Codacons) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: pane"
+    },
+    {
+      "categoryKey": "panettone",
+      "displayQuery": "panettone",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:52:47+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Il Fatto Alimentare",
+        "Codacons"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare, Codacons) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: panettone"
+    },
+    {
       "categoryKey": "pannolini",
       "displayQuery": "pannolini",
       "hasProducts": false,
@@ -1548,22 +1704,6 @@
       "status": "missing",
       "trustedSourceSummary": null,
       "videoSource": null
-    },
-    {
-      "categoryKey": "parmigiano-reggiano",
-      "displayQuery": "parmigiano reggiano",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:24:09+00:00",
-      "productCount": 18,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Il Fatto Alimentare"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: parmigiano reggiano"
     },
     {
       "categoryKey": "passata",
@@ -1600,37 +1740,6 @@
       "videoSource": null
     },
     {
-      "categoryKey": "pasta",
-      "displayQuery": "pasta",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-07T16:55:44+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Assoutenti APS"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Assoutenti APS) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: pasta"
-    },
-    {
-      "categoryKey": "pasta-integrale",
-      "displayQuery": "pasta integrale",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-07T16:55:54+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
-      "videoSource": "Open Food Facts: pasta integrale"
-    },
-    {
       "categoryKey": "pastiglie-lavastoviglie",
       "displayQuery": "pastiglie lavastoviglie",
       "hasProducts": false,
@@ -1643,6 +1752,22 @@
       "status": "missing",
       "trustedSourceSummary": null,
       "videoSource": null
+    },
+    {
+      "categoryKey": "patatine",
+      "displayQuery": "patatine",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:55:23+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Il Salvagente"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: patatine"
     },
     {
       "categoryKey": "pesto",
@@ -1674,19 +1799,34 @@
       "videoSource": null
     },
     {
-      "categoryKey": "pizza-surgelata",
-      "displayQuery": "pizza surgelata",
-      "hasProducts": false,
-      "isFresh": false,
-      "lastUpdatedAt": "2026-12-06T14:26:19+00:00",
-      "productCount": 0,
+      "categoryKey": "piadina",
+      "displayQuery": "piadina",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:52:17+00:00",
+      "productCount": 20,
       "sourceSignals": [
-        "official consumer source",
-        "Il Salvagente"
+        "open product database",
+        "Open Food Facts"
       ],
-      "status": "missing",
-      "trustedSourceSummary": null,
-      "videoSource": null
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: piadina"
+    },
+    {
+      "categoryKey": "plumcake",
+      "displayQuery": "plumcake",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:51:18+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: plumcake"
     },
     {
       "categoryKey": "polenta",
@@ -1719,36 +1859,20 @@
       "videoSource": "Open Food Facts: pomodori pelati"
     },
     {
-      "categoryKey": "prosciutto-cotto",
-      "displayQuery": "prosciutto cotto",
+      "categoryKey": "popcorn",
+      "displayQuery": "popcorn",
       "hasProducts": true,
       "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:24:53+00:00",
+      "lastUpdatedAt": "2026-12-10T20:55:31+00:00",
       "productCount": 20,
       "sourceSignals": [
         "open product database",
         "Open Food Facts",
-        "Il Salvagente",
         "Il Fatto Alimentare"
       ],
       "status": "ready",
-      "trustedSourceSummary": "The first product is the winner named by Il Salvagente, linked to its article. Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: prosciutto cotto"
-    },
-    {
-      "categoryKey": "prosciutto-crudo",
-      "displayQuery": "prosciutto crudo",
-      "hasProducts": false,
-      "isFresh": false,
-      "lastUpdatedAt": "2026-12-06T14:25:16+00:00",
-      "productCount": 0,
-      "sourceSignals": [
-        "official consumer source",
-        "Il Fatto Alimentare"
-      ],
-      "status": "missing",
-      "trustedSourceSummary": null,
-      "videoSource": null
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: popcorn"
     },
     {
       "categoryKey": "quinoa",
@@ -1779,51 +1903,6 @@
       "status": "ready",
       "trustedSourceSummary": "Fresh official consumer updates were combined with the latest archived comparison pages from 2025-2026. Organizations used: Il Salvagente. Dieci rasoi alla prova di K‑Tipp e della trasmissione svizzera Kassensturz, valutando performance e costi di ricambio.",
       "videoSource": "Il test: c’è bisogno di spendere un patrimonio per una buona rasatura?"
-    },
-    {
-      "categoryKey": "ricotta",
-      "displayQuery": "ricotta",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:23:31+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: ricotta"
-    },
-    {
-      "categoryKey": "riso",
-      "displayQuery": "riso",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-07T16:56:13+00:00",
-      "productCount": 6,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: riso"
-    },
-    {
-      "categoryKey": "riso-basmati",
-      "displayQuery": "riso basmati",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-07T16:56:22+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
-      "videoSource": "Open Food Facts: riso basmati"
     },
     {
       "categoryKey": "robot-aspirapolvere",
@@ -1874,38 +1953,6 @@
       "videoSource": "Open Food Facts: sale iodato"
     },
     {
-      "categoryKey": "salmone-affumicato",
-      "displayQuery": "salmone affumicato",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:26:01+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Il Salvagente",
-        "Il Fatto Alimentare"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: salmone affumicato"
-    },
-    {
-      "categoryKey": "salsa-barbecue",
-      "displayQuery": "salsa barbecue",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:28:24+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
-      "videoSource": "Open Food Facts: salsa barbecue"
-    },
-    {
       "categoryKey": "salviette",
       "displayQuery": "salviette",
       "hasProducts": false,
@@ -1951,21 +1998,6 @@
       "status": "ready",
       "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Assoutenti APS) but did not contain an explicit product list for this category.",
       "videoSource": "Open Food Facts: semola"
-    },
-    {
-      "categoryKey": "senape",
-      "displayQuery": "senape",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:28:13+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: senape"
     },
     {
       "categoryKey": "sgombro-in-scatola",
@@ -2015,21 +2047,6 @@
       "videoSource": "Open Beauty Facts: shampoo"
     },
     {
-      "categoryKey": "stracchino",
-      "displayQuery": "stracchino",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:23:44+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: stracchino"
-    },
-    {
       "categoryKey": "succhi-di-frutta",
       "displayQuery": "succhi di frutta",
       "hasProducts": true,
@@ -2075,6 +2092,21 @@
       "status": "ready",
       "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
       "videoSource": "Open Food Facts: sugo pronto"
+    },
+    {
+      "categoryKey": "taralli",
+      "displayQuery": "taralli",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:50:03+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: taralli"
     },
     {
       "categoryKey": "te-freddo",
@@ -2141,54 +2173,6 @@
       "videoSource": "TOP 5 Migliori Tostapane 2026: Quale Scegliere? (Imetec, Smeg o Orizzontale?) 🍞"
     },
     {
-      "categoryKey": "uova",
-      "displayQuery": "uova",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:24:40+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Codacons"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Codacons) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: uova"
-    },
-    {
-      "categoryKey": "verdure-surgelate",
-      "displayQuery": "verdure surgelate",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:27:25+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Il Salvagente"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: verdure surgelate"
-    },
-    {
-      "categoryKey": "wurstel",
-      "displayQuery": "wurstel",
-      "hasProducts": true,
-      "isFresh": true,
-      "lastUpdatedAt": "2026-12-06T14:25:50+00:00",
-      "productCount": 20,
-      "sourceSignals": [
-        "open product database",
-        "Open Food Facts",
-        "Il Fatto Alimentare"
-      ],
-      "status": "ready",
-      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare) but did not contain an explicit product list for this category.",
-      "videoSource": "Open Food Facts: wurstel"
-    },
-    {
       "categoryKey": "yogurt",
       "displayQuery": "yogurt",
       "hasProducts": true,
@@ -2204,6 +2188,23 @@
       "status": "ready",
       "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Codacons) but did not contain an explicit product list for this category.",
       "videoSource": "Open Food Facts: yogurt"
+    },
+    {
+      "categoryKey": "yogurt-greco",
+      "displayQuery": "yogurt greco",
+      "hasProducts": true,
+      "isFresh": true,
+      "lastUpdatedAt": "2026-12-10T20:57:00+00:00",
+      "productCount": 20,
+      "sourceSignals": [
+        "open product database",
+        "Open Food Facts",
+        "Il Salvagente",
+        "Il Fatto Alimentare"
+      ],
+      "status": "ready",
+      "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+      "videoSource": "Open Food Facts: yogurt greco"
     },
     {
       "categoryKey": "zucchero",
@@ -2223,6 +2224,6 @@
       "videoSource": "Open Food Facts: zucchero"
     }
   ],
-  "generatedAt": "2026-12-10T20:57:04+00:00",
+  "generatedAt": "2026-12-11T22:03:00+00:00",
   "success": true
 }

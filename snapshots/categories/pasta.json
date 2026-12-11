@@ -5,7 +5,7 @@
   "displayQuery": "pasta",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-07T16:55:44+00:00",
+  "lastUpdatedAt": "2026-12-11T21:55:24+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -105,6 +105,30 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8004690611500"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Garofalo+Penne+Ziti+Rigate+pasta",
+      "barcode": "8000139007071",
+      "name": "Garofalo Penne Ziti Rigate",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 9,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8000139007071"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=La+Molisana+Penne+rigate+N%C2%B020+pasta",
+      "barcode": "8004690052044",
+      "name": "La Molisana Penne rigate N°20",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8004690052044"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Rummo+Spaghetti+grossi+-+No.+5+pasta",
       "barcode": "8008343200059",
       "name": "Rummo Spaghetti grossi - No. 5",
@@ -113,32 +137,8 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Widely scanned in Italy on Open Food Facts (75 unique scans)."
       ],
-      "rank": 9,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8008343200059"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=La+Molisana+Fusilli+n.28+pasta",
-      "barcode": "8004690052846",
-      "name": "La Molisana Fusilli n.28",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Widely scanned in Italy on Open Food Facts (48 unique scans)."
-      ],
-      "rank": 10,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8004690052846"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Carrefour+Spaghetti+pasta",
-      "barcode": "3560070328970",
-      "name": "Carrefour Spaghetti",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Green-Score B for environmental impact."
-      ],
       "rank": 11,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3560070328970"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8008343200059"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Carrefour+Lasagne+pasta",
@@ -153,28 +153,16 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/3245412738289"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+Penne+rigate+pasta",
-      "barcode": "3560070555390",
-      "name": "CARREFOUR FRANCE Penne rigate",
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Fusilli+pasta",
+      "barcode": "3245412886171",
+      "name": "Carrefour Fusilli",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
-        "Widely scanned in Italy on Open Food Facts (22 unique scans)."
+        "Widely scanned in Italy on Open Food Facts (34 unique scans)."
       ],
       "rank": 13,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3560070555390"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Garofalo+Mafalda+Corta+N%C2%B079+pasta",
-      "barcode": "8000139002106",
-      "name": "Garofalo Mafalda Corta N°79",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (19 unique scans)."
-      ],
-      "rank": 14,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8000139002106"
+      "sourceUrl": "https://world.openfoodfacts.org/product/3245412886171"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Combino+Fusilli+Integrali+pasta",
@@ -185,7 +173,7 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 15,
+      "rank": 14,
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489632078"
     },
     {
@@ -197,7 +185,7 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Widely scanned in Italy on Open Food Facts (80 unique scans)."
       ],
-      "rank": 16,
+      "rank": 15,
       "sourceUrl": "https://world.openfoodfacts.org/product/4002359660894"
     },
     {
@@ -209,7 +197,7 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Widely scanned in Italy on Open Food Facts (26 unique scans)."
       ],
-      "rank": 17,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489632061"
     },
     {
@@ -221,7 +209,7 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Widely scanned in Italy on Open Food Facts (145 unique scans)."
       ],
-      "rank": 18,
+      "rank": 17,
       "sourceUrl": "https://world.openfoodfacts.org/product/4002359650178"
     },
     {
@@ -233,20 +221,32 @@
         "Green-Score A for environmental impact.",
         "Widely scanned in Italy on Open Food Facts (27 unique scans)."
       ],
-      "rank": 19,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/20115005"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Go+Tan+vermicelli+di+riso+pasta",
-      "barcode": "8710605092011",
-      "name": "Go Tan vermicelli di riso",
+      "amazonLink": "https://amazon.com/s?k=Nongshim+Shin+Ramyun+Noodle+Soup+pasta",
+      "barcode": "8801043150620",
+      "name": "Nongshim Shin Ramyun Noodle Soup",
       "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "Widely scanned in Italy on Open Food Facts (22 unique scans).",
-        "Package size: 250 g."
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score F for environmental impact.",
+        "Widely scanned in Italy on Open Food Facts (89 unique scans)."
+      ],
+      "rank": 19,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8801043150620"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Nongshim+kimchi+ramyun+zuppa+di+spaghetti+pasta",
+      "barcode": "8801043157742",
+      "name": "Nongshim kimchi ramyun zuppa di spaghetti",
+      "pros": [
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score F for environmental impact.",
+        "Widely scanned in Italy on Open Food Facts (54 unique scans)."
       ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8710605092011"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8801043157742"
     }
   ],
   "refreshRequested": false,

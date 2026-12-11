@@ -5,7 +5,7 @@
   "displayQuery": "salsa barbecue",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-06T14:28:24+00:00",
+  "lastUpdatedAt": "2026-12-11T22:02:50+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -32,18 +32,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/80954378"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Heinz+BBQ+Sauce+salsa+barbecue",
-      "barcode": "0013000535014",
-      "name": "Heinz BBQ Sauce",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "Green-Score B for environmental impact.",
-        "Listed in Italy on Open Food Facts."
-      ],
-      "rank": 3,
-      "sourceUrl": "https://world.openfoodfacts.org/product/0013000535014"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Carrefour+Salsa+Barbecue",
       "barcode": "3560070572717",
       "name": "Carrefour Salsa Barbecue",
@@ -52,7 +40,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 4,
+      "rank": 3,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560070572717"
     },
     {
@@ -64,7 +52,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 5,
+      "rank": 4,
       "sourceUrl": "https://world.openfoodfacts.org/product/50157730"
     },
     {
@@ -76,8 +64,20 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 6,
+      "rank": 5,
       "sourceUrl": "https://world.openfoodfacts.org/product/0810020932393"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Eurospin+Salsa+barbecue",
+      "barcode": "8017596123589",
+      "name": "Eurospin Salsa barbecue",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596123589"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Calv%C3%A9+Salsa+barbecue",
@@ -92,6 +92,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8712100396397"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Callowfit+Smoky+bbq+salsa+barbecue",
+      "barcode": "4260523113519",
+      "name": "Callowfit Smoky bbq",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (1 unique scans)."
+      ],
+      "rank": 8,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4260523113519"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Orco+Salsa+barbecue+classica",
       "barcode": "8003770011490",
       "name": "Orco Salsa barbecue classica",
@@ -100,20 +112,20 @@
         "Green-Score B for environmental impact.",
         "Listed in Italy on Open Food Facts (1 unique scans)."
       ],
-      "rank": 8,
+      "rank": 9,
       "sourceUrl": "https://world.openfoodfacts.org/product/8003770011490"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Eurospin+Salsa+barbecue",
-      "barcode": "8017596107169",
-      "name": "Eurospin Salsa barbecue",
+      "amazonLink": "https://amazon.com/s?k=MD+Salsa+barbecue",
+      "barcode": "8019730043333",
+      "name": "MD Salsa barbecue",
       "pros": [
         "Nutri-Score D on Open Food Facts.",
         "Green-Score B for environmental impact.",
         "Listed in Italy on Open Food Facts (1 unique scans)."
       ],
-      "rank": 9,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8017596107169"
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8019730043333"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Cos%C3%AC+Com%27%C3%A8+Salsa+Barbecue",
@@ -124,8 +136,20 @@
         "Green-Score B for environmental impact.",
         "Listed in Italy on Open Food Facts (1 unique scans)."
       ],
-      "rank": 10,
+      "rank": 11,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017995202366"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Contorno+Salsa+Barbecue",
+      "barcode": "8000133000306",
+      "name": "Contorno Salsa Barbecue",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (1 unique scans)."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8000133000306"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Salsa+Barbecue+Men%C3%B9",
@@ -136,7 +160,7 @@
         "Green-Score A for environmental impact.",
         "Listed in Italy on Open Food Facts (1 unique scans)."
       ],
-      "rank": 11,
+      "rank": 13,
       "sourceUrl": "https://world.openfoodfacts.org/product/8002960546460"
     },
     {
@@ -148,7 +172,7 @@
         "Green-Score B for environmental impact.",
         "Listed in Italy on Open Food Facts."
       ],
-      "rank": 12,
+      "rank": 14,
       "sourceUrl": "https://world.openfoodfacts.org/product/8015312775869"
     },
     {
@@ -160,20 +184,8 @@
         "Green-Score B for environmental impact.",
         "Listed in Italy on Open Food Facts (3 unique scans)."
       ],
-      "rank": 13,
+      "rank": 15,
       "sourceUrl": "https://world.openfoodfacts.org/product/8009320043218"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Develey+Salsa+Barbecue",
-      "barcode": "4006824996891",
-      "name": "Develey Salsa Barbecue",
-      "pros": [
-        "Nutri-Score E on Open Food Facts.",
-        "Green-Score B for environmental impact.",
-        "Listed in Italy on Open Food Facts (2 unique scans)."
-      ],
-      "rank": 14,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4006824996891"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Consilia+Barbecue+salsa+barbecue",
@@ -184,20 +196,20 @@
         "Green-Score B for environmental impact.",
         "Listed in Italy on Open Food Facts (2 unique scans)."
       ],
-      "rank": 15,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/8000965190374"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Delizie+del+sole+Salsa+barbecue",
-      "barcode": "24100380",
-      "name": "Delizie del sole Salsa barbecue",
+      "amazonLink": "https://amazon.com/s?k=Develey+Salsa+Barbecue",
+      "barcode": "4006824996891",
+      "name": "Develey Salsa Barbecue",
       "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score B for environmental impact."
+        "Nutri-Score E on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
       ],
-      "rank": 16,
-      "sourceUrl": "https://world.openfoodfacts.org/product/24100380"
+      "rank": 17,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4006824996891"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Remia+BBQ+SAUCE+salsa+barbecue",
@@ -208,44 +220,32 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 17,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/8710448564003"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Big+Jeff+Bbq+sauce+salsa+barbecue",
-      "barcode": "5407003035261",
-      "name": "Big Jeff Bbq sauce",
+      "amazonLink": "https://amazon.com/s?k=Delizie+del+sole+Salsa+barbecue",
+      "barcode": "24100380",
+      "name": "Delizie del sole Salsa barbecue",
       "pros": [
         "Nutri-Score D on Open Food Facts.",
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 18,
-      "sourceUrl": "https://world.openfoodfacts.org/product/5407003035261"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Unes+Bbq+sauce+salsa+barbecue",
-      "barcode": "8000633033378",
-      "name": "Unes Bbq sauce",
-      "pros": [
-        "Nutri-Score E on Open Food Facts.",
-        "Green-Score B for environmental impact.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
       "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8000633033378"
+      "sourceUrl": "https://world.openfoodfacts.org/product/24100380"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Biffi+Salsa+barbeque+salsa+barbecue",
-      "barcode": "8009320039822",
-      "name": "Biffi Salsa barbeque",
+      "amazonLink": "https://amazon.com/s?k=Heinz+Salsa+Spicy+BBQ+salsa+barbecue",
+      "barcode": "8001040201633",
+      "name": "Heinz Salsa Spicy BBQ",
       "pros": [
-        "Nutri-Score E on Open Food Facts.",
-        "Green-Score B for environmental impact.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score B for environmental impact."
       ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8009320039822"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001040201633"
     }
   ],
   "refreshRequested": false,

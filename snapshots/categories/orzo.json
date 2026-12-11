@@ -5,7 +5,7 @@
   "displayQuery": "orzo",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-07T16:57:11+00:00",
+  "lastUpdatedAt": "2026-12-11T21:56:49+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -45,6 +45,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8001120747273"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Colfiorito+Orzo",
+      "barcode": "8011515958528",
+      "name": "Colfiorito Orzo",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Listed in Italy on Open Food Facts (1 unique scans)."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8011515958528"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Probios+Orzo+perlato+italiano",
       "barcode": "8018699014071",
       "name": "Probios Orzo perlato italiano",
@@ -53,20 +65,8 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Listed in Italy on Open Food Facts (1 unique scans)."
       ],
-      "rank": 4,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8018699014071"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Pedon+C%E2%80%99%C3%A8+di+buono+l%27orzo+italiano",
-      "barcode": "8008703600024",
-      "name": "Pedon C’è di buono l'orzo italiano",
-      "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (2 unique scans)."
-      ],
       "rank": 5,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8008703600024"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8018699014071"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Primia+Orzo+Perlato",
@@ -81,6 +81,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8030582702629"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Pedon+C%E2%80%99%C3%A8+di+buono+l%27orzo+italiano",
+      "barcode": "8008703600024",
+      "name": "Pedon C’è di buono l'orzo italiano",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 7,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8008703600024"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Delizie+dal+Sole+Gerste+orzo",
       "barcode": "8017596106148",
       "name": "Delizie dal Sole Gerste",
@@ -89,32 +101,8 @@
         "Green-Score A for environmental impact.",
         "Listed in Italy on Open Food Facts (1 unique scans)."
       ],
-      "rank": 7,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8017596106148"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Despar+Orzo+perlato",
-      "barcode": "8001300437185",
-      "name": "Despar Orzo perlato",
-      "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
       "rank": 8,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001300437185"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Esselunga+Orzo+perlato",
-      "barcode": "8002330051822",
-      "name": "Esselunga Orzo perlato",
-      "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
-      "rank": 9,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002330051822"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596106148"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Campo+Largo+Orzo",
@@ -125,20 +113,43 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Listed in Italy on Open Food Facts (1 unique scans)."
       ],
-      "rank": 10,
+      "rank": 9,
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489419785"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Colfiorito+Orzo",
-      "barcode": "8011515958528",
-      "name": "Colfiorito Orzo",
+      "amazonLink": "https://amazon.com/s?k=Despar+Orzo+perlato",
+      "barcode": "8001300437369",
+      "name": "Despar Orzo perlato",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Listed in Italy on Open Food Facts (1 unique scans)."
+      ],
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001300437369"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Esselunga+Orzo+perlato",
+      "barcode": "8002330051822",
+      "name": "Esselunga Orzo perlato",
       "pros": [
         "Nutri-Score B on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
         "Listed in Italy on Open Food Facts (1 unique scans)."
       ],
       "rank": 11,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8011515958528"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002330051822"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Del+Colle+Orzo+perlato",
+      "barcode": "8023016903082",
+      "name": "Del Colle Orzo perlato",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8023016903082"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Coop+Orzo+e+legumi",
@@ -149,19 +160,8 @@
         "Listed in Italy on Open Food Facts (2 unique scans).",
         "Package size: 250 g."
       ],
-      "rank": 12,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001120714442"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Del+Colle+Orzo+perlato",
-      "barcode": "8023016903082",
-      "name": "Del Colle Orzo perlato",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "Listed in Italy on Open Food Facts (2 unique scans)."
-      ],
       "rank": 13,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8023016903082"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001120714442"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Conad+Orzo+Biologico",
@@ -200,18 +200,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596030931"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Delizie+del+Sole+Orzo+perlato",
-      "barcode": "8017596002648",
-      "name": "Delizie del Sole Orzo perlato",
-      "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "Listed in Italy on Open Food Facts (2 unique scans).",
-        "Package size: 500g."
-      ],
-      "rank": 17,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8017596002648"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=3+Morri+Orzo+3+mori",
       "barcode": "8006235000503",
       "name": "3 Morri Orzo 3 mori",
@@ -220,32 +208,43 @@
         "Listed in Italy on Open Food Facts (2 unique scans).",
         "Package size: 500 g."
       ],
-      "rank": 18,
+      "rank": 17,
       "sourceUrl": "https://world.openfoodfacts.org/product/8006235000503"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Zorzi+Orzo+perlato",
-      "barcode": "8051566317851",
-      "name": "Zorzi Orzo perlato",
+      "amazonLink": "https://amazon.com/s?k=Delizie+del+Sole+Orzo+perlato",
+      "barcode": "8017596002648",
+      "name": "Delizie del Sole Orzo perlato",
       "pros": [
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (1 unique scans).",
+        "Nutri-Score B on Open Food Facts.",
+        "Listed in Italy on Open Food Facts (2 unique scans).",
+        "Package size: 500g."
+      ],
+      "rank": 18,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596002648"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Todis+Orzo+perlato",
+      "barcode": "8025916106938",
+      "name": "Todis Orzo perlato",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "Listed in Italy on Open Food Facts.",
         "Package size: 500 g."
       ],
       "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8051566317851"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8025916106938"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Bartolini+Orzo+umbro+perlato",
-      "barcode": "8002448870520",
-      "name": "Bartolini Orzo umbro perlato",
+      "amazonLink": "https://amazon.com/s?k=Spar+Orzo+perlato",
+      "barcode": "8001300659716",
+      "name": "Spar Orzo perlato",
       "pros": [
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (1 unique scans).",
-        "Package size: 500 g."
+        "Nutri-Score A on Open Food Facts.",
+        "Listed in Italy on Open Food Facts."
       ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002448870520"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001300659716"
     }
   ],
   "refreshRequested": false,

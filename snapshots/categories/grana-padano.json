@@ -5,7 +5,7 @@
   "displayQuery": "grana padano",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-06T14:23:53+00:00",
+  "lastUpdatedAt": "2026-12-11T21:58:07+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -128,6 +128,17 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489524632"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=GranTerre+Grana+padano+dop",
+      "barcode": "8003518101995",
+      "name": "GranTerre Grana padano dop",
+      "pros": [
+        "Green-Score D for environmental impact.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 11,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003518101995"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Grana+Padano+Esselunga",
       "barcode": "8002330011550",
       "name": "Grana Padano Esselunga",
@@ -136,7 +147,7 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 11,
+      "rank": 12,
       "sourceUrl": "https://world.openfoodfacts.org/product/8002330011550"
     },
     {
@@ -148,7 +159,7 @@
         "Green-Score D for environmental impact.",
         "Listed in Italy on Open Food Facts (9 unique scans)."
       ],
-      "rank": 12,
+      "rank": 13,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596051998"
     },
     {
@@ -160,7 +171,7 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 13,
+      "rank": 14,
       "sourceUrl": "https://world.openfoodfacts.org/product/20443948"
     },
     {
@@ -172,8 +183,20 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 14,
+      "rank": 15,
       "sourceUrl": "https://world.openfoodfacts.org/product/8027842001738"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Grana+padano+DOP+grattuggiato",
+      "barcode": "8012666059515",
+      "name": "Carrefour Grana padano DOP grattuggiato",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 16,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8012666059515"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Pascoli+Italiani+Grana+Padano+DOP",
@@ -184,7 +207,7 @@
         "Green-Score D for environmental impact.",
         "Listed in Italy on Open Food Facts (6 unique scans)."
       ],
-      "rank": 15,
+      "rank": 17,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596075123"
     },
     {
@@ -196,7 +219,7 @@
         "Green-Score D for environmental impact.",
         "Listed in Italy on Open Food Facts (6 unique scans)."
       ],
-      "rank": 16,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596126320"
     },
     {
@@ -208,20 +231,8 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 17,
+      "rank": 19,
       "sourceUrl": "https://world.openfoodfacts.org/product/8001230050171"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Smart+Esselunga+Grana+Padano+Dop+grattugiato+Esselunga",
-      "barcode": "8002330010355",
-      "name": "Smart Esselunga Grana Padano Dop grattugiato Esselunga",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "Green-Score D for environmental impact.",
-        "Listed in Italy on Open Food Facts (5 unique scans)."
-      ],
-      "rank": 18,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002330010355"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Antichi+maestri+Grana+padano+DOP",
@@ -232,20 +243,8 @@
         "Green-Score D for environmental impact.",
         "Listed in Italy on Open Food Facts (5 unique scans)."
       ],
-      "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4056489722403"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Consilia+Grana+Padano+Dop+grattuggiato",
-      "barcode": "8000965012676",
-      "name": "Consilia Grana Padano Dop grattuggiato",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score D for environmental impact."
-      ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8000965012676"
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489722403"
     }
   ],
   "refreshRequested": false,

@@ -5,7 +5,7 @@
   "displayQuery": "riso",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-07T16:56:13+00:00",
+  "lastUpdatedAt": "2026-12-11T21:55:57+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -33,63 +33,232 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/3560071254179"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Carrefour+Riso+BASMATI+BIO",
-      "barcode": "3560070393619",
-      "name": "Carrefour Riso BASMATI BIO",
+      "amazonLink": "https://amazon.com/s?k=Riso+Gallo+Nero+venere",
+      "barcode": "8001420002782",
+      "name": "Riso Gallo Nero venere",
       "pros": [
         "Nutri-Score B on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score C for environmental impact."
       ],
       "rank": 3,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3560070393619"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001420002782"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Carrefour+Riso+BASMATI",
-      "barcode": "3560071272555",
-      "name": "Carrefour Riso BASMATI",
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Extra+Riso+thai",
+      "barcode": "3560070393589",
+      "name": "Carrefour Extra Riso thai",
       "pros": [
         "Nutri-Score B on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score C for environmental impact."
       ],
       "rank": 4,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3560071272555"
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560070393589"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Carrefour+Basmati+riso",
-      "barcode": "3560070837984",
-      "name": "Carrefour Basmati",
+      "amazonLink": "https://amazon.com/s?k=Riso+Scotti+Riso+integrale",
+      "barcode": "8001860190513",
+      "name": "Riso Scotti Riso integrale",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001860190513"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+Riso+a+grani+lunghi",
+      "barcode": "3560070822294",
+      "name": "CARREFOUR FRANCE Riso a grani lunghi",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560070822294"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Riso+Flora",
+      "barcode": "8017759647938",
+      "name": "Riso Flora",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 7,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017759647938"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+Thai+riso",
+      "barcode": "3270190124153",
+      "name": "CARREFOUR FRANCE Thai",
       "pros": [
         "Nutri-Score B on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 5,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3560070837984"
+      "rank": 8,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3270190124153"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Carrefour+Riso",
-      "barcode": "3245411573669",
-      "name": "Carrefour Riso",
+      "amazonLink": "https://amazon.com/s?k=Scotti+Oro+classico+riso",
+      "barcode": "8001860920110",
+      "name": "Scotti Oro classico",
       "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score A+ for environmental impact."
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score C for environmental impact."
       ],
-      "rank": 6,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3245411573669"
+      "rank": 9,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001860920110"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Cascina+Belvedere+Riz+Noir+riso",
+      "barcode": "8032542743215",
+      "name": "Cascina Belvedere Riz Noir",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8032542743215"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Classic%27+Riso+a+grani+lunghi",
+      "barcode": "3560071016548",
+      "name": "Classic' Riso a grani lunghi",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 11,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071016548"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Riso+Scotti+Riso+carnaroli",
+      "barcode": "8001860010019",
+      "name": "Riso Scotti Riso carnaroli",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001860010019"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Curtiriso+Riso+Carnaroli",
+      "barcode": "8017759011708",
+      "name": "Curtiriso Riso Carnaroli",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 13,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017759011708"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Ben%27s+Original+Riso+a+Chicco+Lungo+Parboiled+in+Sacchetto+Cuoci+e+Scola",
+      "barcode": "5410673007193",
+      "name": "Ben's Original Riso a Chicco Lungo Parboiled in Sacchetto Cuoci e Scola",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/5410673007193"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Extra+Thai+riso",
+      "barcode": "3270190195986",
+      "name": "Carrefour Extra Thai",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 15,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3270190195986"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Curtiriso+Riso+Basmati",
+      "barcode": "8017759070330",
+      "name": "Curtiriso Riso Basmati",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 16,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017759070330"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Khushboo+Basmati+riso",
+      "barcode": "0746935622275",
+      "name": "Khushboo Basmati",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 17,
+      "sourceUrl": "https://world.openfoodfacts.org/product/0746935622275"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Riso+Gallo+S.p.A.+Risotto+Tradition",
+      "barcode": "8001420003406",
+      "name": "Riso Gallo S.p.A. Risotto Tradition",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 18,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001420003406"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Riso+Gallo+Riso+basmati",
+      "barcode": "8001420010848",
+      "name": "Riso Gallo Riso basmati",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score E for environmental impact."
+      ],
+      "rank": 19,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001420010848"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Taureau+Ail%C3%A9+Riz+pour+Risotto+Cr%C3%A9meux+%26+Savoureux",
+      "barcode": "3760341070847",
+      "name": "Taureau Ailé Riz pour Risotto Crémeux & Savoureux",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 20,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3760341070847"
     }
   ],
   "refreshRequested": false,
   "sourceSignals": [
     "open product database",
-    "Open Food Facts"
+    "Open Food Facts",
+    "Il Salvagente"
   ],
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
+  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
   "videoSource": "Open Food Facts: riso",
   "videoUrl": "https://world.openfoodfacts.org/category/rices"
 }

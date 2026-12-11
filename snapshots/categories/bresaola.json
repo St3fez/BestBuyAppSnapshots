@@ -5,7 +5,7 @@
   "displayQuery": "bresaola",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-06T14:25:36+00:00",
+  "lastUpdatedAt": "2026-12-11T21:59:50+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -57,18 +57,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8004147006880"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Menatti+Carpa+Carpaccio+di+bresaola",
-      "barcode": "8021256080990",
-      "name": "Menatti Carpa Carpaccio di bresaola",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "Green-Score F for environmental impact.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
-      "rank": 5,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8021256080990"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Fresche+Fette+Bresaola+della+Valtellina+IGP",
       "barcode": "8017596052940",
       "name": "Fresche Fette Bresaola della Valtellina IGP",
@@ -77,7 +65,7 @@
         "Green-Score F for environmental impact.",
         "Listed in Italy on Open Food Facts (7 unique scans)."
       ],
-      "rank": 6,
+      "rank": 5,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596052940"
     },
     {
@@ -89,8 +77,20 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score F for environmental impact."
       ],
-      "rank": 7,
+      "rank": 6,
       "sourceUrl": "https://world.openfoodfacts.org/product/8001120703705"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Panzeri+Bresaola+della+valtellina",
+      "barcode": "8020999000333",
+      "name": "Panzeri Bresaola della valtellina",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "Green-Score F for environmental impact.",
+        "Listed in Italy on Open Food Facts (5 unique scans)."
+      ],
+      "rank": 7,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8020999000333"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Piacersi+CONAD+Bresaola+di+tacchino",
@@ -117,18 +117,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/80529200"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Coop+Bresaola+di+tacchino",
-      "barcode": "8001120684035",
-      "name": "Coop Bresaola di tacchino",
-      "pros": [
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score F for environmental impact.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
-      "rank": 10,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001120684035"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Lidl+Bresaola+punta+d%E2%80%99anca",
       "barcode": "4056489419365",
       "name": "Lidl Bresaola punta d’anca",
@@ -137,7 +125,7 @@
         "Green-Score F for environmental impact.",
         "Listed in Italy on Open Food Facts (3 unique scans)."
       ],
-      "rank": 11,
+      "rank": 10,
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489419365"
     },
     {
@@ -149,20 +137,80 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score F for environmental impact."
       ],
-      "rank": 12,
+      "rank": 11,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596005649"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Cipressi+in+Chianti+Bresaola+nostrale",
-      "barcode": "8032891541203",
-      "name": "Cipressi in Chianti Bresaola nostrale",
+      "amazonLink": "https://amazon.com/s?k=Beretta+Bresaola+della+Valtellina+I.G.P.",
+      "barcode": "8007660489413",
+      "name": "Beretta Bresaola della Valtellina I.G.P.",
       "pros": [
         "Nutri-Score E on Open Food Facts.",
         "NOVA group 3: processed food.",
         "Green-Score F for environmental impact."
       ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8007660489413"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Breasaola+affettata+bresaola",
+      "barcode": "8012666063178",
+      "name": "Carrefour Breasaola affettata",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score F for environmental impact."
+      ],
       "rank": 13,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8032891541203"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8012666063178"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Del+Zoppo+Bresaola+della+Valtellina",
+      "barcode": "8010995000086",
+      "name": "Del Zoppo Bresaola della Valtellina",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "Green-Score F for environmental impact.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8010995000086"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Pozzoli+Bresaola+della+Valtellina",
+      "barcode": "8020687967368",
+      "name": "Pozzoli Bresaola della Valtellina",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "Green-Score F for environmental impact.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 15,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8020687967368"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Galbani+Bresaola",
+      "barcode": "8000430919769",
+      "name": "Galbani Bresaola",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "Green-Score F for environmental impact.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 16,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8000430919769"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Bresaola+Rosa+dell%27Angelo",
+      "barcode": "2712742006452",
+      "name": "Bresaola Rosa dell'Angelo",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "Green-Score F for environmental impact.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 17,
+      "sourceUrl": "https://world.openfoodfacts.org/product/2712742006452"
     },
     {
       "amazonLink": "https://amazon.com/s?k=AIA+AEQUILIBRIUM+Bresaola+di+Tacchino",
@@ -173,32 +221,8 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score F for environmental impact."
       ],
-      "rank": 14,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/8008110043735"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Coop+Bresaola",
-      "barcode": "8001120710932",
-      "name": "Coop Bresaola",
-      "pros": [
-        "Nutri-Score E on Open Food Facts.",
-        "Green-Score F for environmental impact.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
-      "rank": 15,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001120710932"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=PANZERI+Bresaola+della+valtellina",
-      "barcode": "8020999000920",
-      "name": "PANZERI Bresaola della valtellina",
-      "pros": [
-        "Nutri-Score E on Open Food Facts.",
-        "Green-Score F for environmental impact.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
-      "rank": 16,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8020999000920"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Pedrazzoli+Bresaola+Bio+Italia",
@@ -209,20 +233,8 @@
         "NOVA group 3: processed food.",
         "Green-Score E for environmental impact."
       ],
-      "rank": 17,
+      "rank": 19,
       "sourceUrl": "https://world.openfoodfacts.org/product/8020819000307"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Rigamonti+Carpaccio+di+bresaola",
-      "barcode": "8004147000994",
-      "name": "Rigamonti Carpaccio di bresaola",
-      "pros": [
-        "Nutri-Score E on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score F for environmental impact."
-      ],
-      "rank": 18,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8004147000994"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Amo+essere+Bresaola+Punta+d%27Anca+Riserva",
@@ -233,20 +245,8 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score F for environmental impact."
       ],
-      "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8017596126924"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=CONAD+Bresaola",
-      "barcode": "8003170035171",
-      "name": "CONAD Bresaola",
-      "pros": [
-        "Nutri-Score E on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score F for environmental impact."
-      ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8003170035171"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596126924"
     }
   ],
   "refreshRequested": false,

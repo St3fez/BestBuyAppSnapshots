@@ -5,7 +5,7 @@
   "displayQuery": "stracchino",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-06T14:23:44+00:00",
+  "lastUpdatedAt": "2026-12-11T21:57:55+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -21,18 +21,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8002670007886"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Granarolo+Stracchino+Benessere+ad+alto+contento+di+proteine",
-      "barcode": "8002670007893",
-      "name": "Granarolo Stracchino Benessere ad alto contento di proteine",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score D for environmental impact."
-      ],
-      "rank": 2,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002670007893"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Pascoli+Italiani+Stracchino+light",
       "barcode": "8017596123688",
       "name": "Pascoli Italiani Stracchino light",
@@ -41,8 +29,20 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 3,
+      "rank": 2,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596123688"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Granarolo+Stracchino+Benessere+ad+alto+contento+di+proteine",
+      "barcode": "8002670007893",
+      "name": "Granarolo Stracchino Benessere ad alto contento di proteine",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002670007893"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Merivio+Stracchino",
@@ -57,6 +57,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/20530969"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Latteria+Stracchino+light",
+      "barcode": "4335619144729",
+      "name": "Latteria Stracchino light",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4335619144729"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Conad+piacersi+crescenza+light+stracchino",
       "barcode": "8003170046535",
       "name": "Conad piacersi crescenza light",
@@ -65,7 +77,7 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 5,
+      "rank": 6,
       "sourceUrl": "https://world.openfoodfacts.org/product/8003170046535"
     },
     {
@@ -77,32 +89,8 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 6,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8007222502215"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Conad+Crescenza+stracchino",
-      "barcode": "8003170028951",
-      "name": "Conad Crescenza",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score C for environmental impact."
-      ],
       "rank": 7,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8003170028951"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Coop+Crescenza+biologica+stracchino",
-      "barcode": "8001120988843",
-      "name": "Coop Crescenza biologica",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score C for environmental impact."
-      ],
-      "rank": 8,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001120988843"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8007222502215"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Arrigoni+Crescenza+biologica+stracchino",
@@ -113,7 +101,7 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 9,
+      "rank": 8,
       "sourceUrl": "https://world.openfoodfacts.org/product/8000299004187"
     },
     {
@@ -125,8 +113,20 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 10,
+      "rank": 9,
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489419259"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Busta+Stracchino+della+nonna",
+      "barcode": "8001589000650",
+      "name": "Busta Stracchino della nonna",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "Green-Score D for environmental impact.",
+        "Listed in Italy on Open Food Facts (3 unique scans)."
+      ],
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001589000650"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Eurospin+Stracchino+senza+lattosio",
@@ -141,6 +141,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596077677"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Latteria+Stracchino",
+      "barcode": "4335619146686",
+      "name": "Latteria Stracchino",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "Green-Score D for environmental impact.",
+        "Listed in Italy on Open Food Facts (11 unique scans)."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4335619146686"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Galbani+Certosino+crescenza+italiana+piccolo+stracchino",
       "barcode": "8000430030136",
       "name": "Galbani Certosino crescenza italiana piccolo",
@@ -149,20 +161,8 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 12,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8000430030136"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Vallelata+Stracchino+cremoso",
-      "barcode": "8000430030327",
-      "name": "Vallelata Stracchino cremoso",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score C for environmental impact."
-      ],
       "rank": 13,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8000430030327"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8000430030136"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Pettinicchio+Stracchino+cuore+tenero",
@@ -177,6 +177,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8003955304782"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Vallelata+Stracchino+cremoso",
+      "barcode": "8000430030327",
+      "name": "Vallelata Stracchino cremoso",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 15,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8000430030327"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Vivo+Meglio+Stracchino+Light",
       "barcode": "8019730097862",
       "name": "Vivo Meglio Stracchino Light",
@@ -185,8 +197,32 @@
         "Green-Score D for environmental impact.",
         "Listed in Italy on Open Food Facts (2 unique scans)."
       ],
-      "rank": 15,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/8019730097862"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=PRIMIA+Stracchino+light",
+      "barcode": "8030582013886",
+      "name": "PRIMIA Stracchino light",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "Green-Score D for environmental impact.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 17,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8030582013886"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Centrale+del+latte+d%27Italia+Stracchino",
+      "barcode": "8007439097368",
+      "name": "Centrale del latte d'Italia Stracchino",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "Green-Score D for environmental impact.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 18,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8007439097368"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Stracchino+Nonno+Nanni",
@@ -197,32 +233,8 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 16,
+      "rank": 19,
       "sourceUrl": "https://world.openfoodfacts.org/product/8007222502543"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Esselunga+Crescenza+stracchino",
-      "barcode": "8002330123932",
-      "name": "Esselunga Crescenza",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score D for environmental impact."
-      ],
-      "rank": 17,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002330123932"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Stracchino+papetti",
-      "barcode": "8021658000015",
-      "name": "Stracchino papetti",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score D for environmental impact."
-      ],
-      "rank": 18,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8021658000015"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Vita+Well+Stracchino",
@@ -233,20 +245,8 @@
         "Listed in Italy on Open Food Facts (3 unique scans).",
         "Package size: 165 g."
       ],
-      "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002670253733"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Eurospin+Crescenza+stracchino",
-      "barcode": "8017596104311",
-      "name": "Eurospin Crescenza",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score C for environmental impact."
-      ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8017596104311"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002670253733"
     }
   ],
   "refreshRequested": false,
