@@ -1,21 +1,54 @@
 {
   "cached": true,
   "categoryKey": "detergente-pavimenti",
-  "channelTitle": null,
+  "channelTitle": "Poderak",
   "displayQuery": "detergente pavimenti",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-07T17:01:25+00:00",
+  "lastUpdatedAt": "2026-12-12T20:46:06+00:00",
   "message": "Downloaded snapshot ready.",
-  "products": [],
-  "refreshRequested": false,
-  "sourceSignals": [
-    "official consumer source"
+  "products": [
+    {
+      "amazonLink": "https://amazon.com/s?k=Tineco+Floor+One+S9+Master+detergente+pavimenti",
+      "name": "Tineco Floor One S9 Master",
+      "pros": [
+        "Compared in the video",
+        "High-performance floor cleaner model"
+      ],
+      "prosEn": [
+        "Compared in the video",
+        "High-performance floor cleaner model"
+      ],
+      "prosIt": [
+        "Confrontato nel video",
+        "Modello di pulitore per pavimenti ad alte prestazioni"
+      ],
+      "rank": 1
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Tineco+S9+Artist+Steam+Pro+detergente+pavimenti",
+      "name": "Tineco S9 Artist Steam Pro",
+      "pros": [
+        "Compared in the video",
+        "Steam-based floor cleaner model"
+      ],
+      "prosEn": [
+        "Compared in the video",
+        "Steam-based floor cleaner model"
+      ],
+      "prosIt": [
+        "Confrontato nel video",
+        "Modello di pulitore per pavimenti a vapore"
+      ],
+      "rank": 2
+    }
   ],
+  "refreshRequested": false,
+  "sourceSignals": [],
   "stale": false,
-  "status": "missing",
+  "status": "ready",
   "success": true,
-  "trustedSourceSummary": null,
-  "videoSource": null,
-  "videoUrl": null
+  "trustedSourceSummary": "Transcript was unavailable, so the recommendations were extracted from the video title, channel, and description.",
+  "videoSource": "LAVAPAVIMENTI a VAPORE o ACQUA CALDA? Confronto Tineco S9 Master e S9 Artist Steam Pro",
+  "videoUrl": "https://www.youtube.com/watch?v=DuQq0oWlcfw"
 }
