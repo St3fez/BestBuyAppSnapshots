@@ -5,7 +5,7 @@
   "displayQuery": "panettone",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-10T20:52:47+00:00",
+  "lastUpdatedAt": "2026-12-16T01:09:46+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -151,18 +151,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8003100893444"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Giovanni+Cova+%26+C.+Pan+de+foni+panettone",
-      "barcode": "8001043073824",
-      "name": "Giovanni Cova & C. Pan de foni",
-      "pros": [
-        "Nutri-Score E on Open Food Facts.",
-        "Green-Score C for environmental impact.",
-        "Listed in Italy on Open Food Facts (2 unique scans)."
-      ],
-      "rank": 13,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001043073824"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Vergani+Panettone+Mignon+Classico",
       "barcode": "8002114018454",
       "name": "Vergani Panettone Mignon Classico",
@@ -171,7 +159,7 @@
         "Green-Score C for environmental impact.",
         "Listed in Italy on Open Food Facts (2 unique scans)."
       ],
-      "rank": 14,
+      "rank": 13,
       "sourceUrl": "https://world.openfoodfacts.org/product/8002114018454"
     },
     {
@@ -183,7 +171,7 @@
         "Green-Score C for environmental impact.",
         "Listed in Italy on Open Food Facts (2 unique scans)."
       ],
-      "rank": 15,
+      "rank": 14,
       "sourceUrl": "https://world.openfoodfacts.org/product/8000520812031"
     },
     {
@@ -195,7 +183,7 @@
         "Green-Score B for environmental impact.",
         "Listed in Italy on Open Food Facts (1 unique scans)."
       ],
-      "rank": 16,
+      "rank": 15,
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489042556"
     },
     {
@@ -207,7 +195,7 @@
         "Green-Score C for environmental impact.",
         "Listed in Italy on Open Food Facts (1 unique scans)."
       ],
-      "rank": 17,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/8002330001285"
     },
     {
@@ -219,7 +207,7 @@
         "Green-Score C for environmental impact.",
         "Listed in Italy on Open Food Facts (1 unique scans)."
       ],
-      "rank": 18,
+      "rank": 17,
       "sourceUrl": "https://world.openfoodfacts.org/product/8002114014708"
     },
     {
@@ -231,7 +219,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 19,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/8008696028485"
     },
     {
@@ -243,21 +231,33 @@
         "Green-Score C for environmental impact.",
         "Listed in Italy on Open Food Facts (5 unique scans)."
       ],
-      "rank": 20,
+      "rank": 19,
       "sourceUrl": "https://world.openfoodfacts.org/product/8004205030093"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Bauli+Panettone+classico",
+      "barcode": "8001720425847",
+      "name": "Bauli Panettone classico",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 20,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001720425847"
     }
   ],
   "refreshRequested": false,
   "sourceSignals": [
     "open product database",
     "Open Food Facts",
-    "Il Fatto Alimentare",
-    "Codacons"
+    "Codacons",
+    "Il Fatto Alimentare"
   ],
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare, Codacons) but did not contain an explicit product list for this category.",
+  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Codacons, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
   "videoSource": "Open Food Facts: panettone",
   "videoUrl": "https://world.openfoodfacts.org/category/panettone"
 }
