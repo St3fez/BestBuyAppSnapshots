@@ -5,9 +5,21 @@
   "displayQuery": "quinoa",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-12T20:41:43+00:00",
+  "lastUpdatedAt": "2026-12-16T15:56:58+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Quinoa+%26+Bulgur",
+      "barcode": "3560071527686",
+      "name": "Carrefour Quinoa & Bulgur",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 1,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071527686"
+    },
     {
       "amazonLink": "https://amazon.com/s?k=Carrefour+Tris+di+quinoa+Bianca%2C+Rossa+e+Nera",
       "barcode": "3560071262334",
@@ -17,20 +29,8 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 1,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3560071262334"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Carrefour+Quinoa+%26+Bulgur",
-      "barcode": "3560071527686",
-      "name": "Carrefour Quinoa & Bulgur",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Green-Score D for environmental impact."
-      ],
       "rank": 2,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3560071527686"
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071262334"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Conad+Quinoa+Biologica",
@@ -129,6 +129,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8008703002644"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Campo+Largo+Cereali+e+quinoa",
+      "barcode": "4056489419761",
+      "name": "Campo Largo Cereali e quinoa",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score E for environmental impact."
+      ],
+      "rank": 11,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489419761"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Primia+Semi+di+Quinoa",
       "barcode": "8030582015255",
       "name": "Primia Semi di Quinoa",
@@ -137,7 +149,7 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score E for environmental impact."
       ],
-      "rank": 11,
+      "rank": 12,
       "sourceUrl": "https://world.openfoodfacts.org/product/8030582015255"
     },
     {
@@ -149,8 +161,32 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 12,
+      "rank": 13,
       "sourceUrl": "https://world.openfoodfacts.org/product/8003170055476"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+Mix+Quinoa%2C+zucchine%2C+carote",
+      "barcode": "3560071117207",
+      "name": "CARREFOUR FRANCE Mix Quinoa, zucchine, carote",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071117207"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Naturadiva+Boulgour+et+quinoa",
+      "barcode": "8058774732162",
+      "name": "Naturadiva Boulgour et quinoa",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "Green-Score A for environmental impact.",
+        "Listed in Italy on Open Food Facts (1 unique scans)."
+      ],
+      "rank": 15,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8058774732162"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Colfiorito+Quinoa",
@@ -161,7 +197,7 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score E for environmental impact."
       ],
-      "rank": 13,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/8011515946617"
     },
     {
@@ -173,20 +209,8 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score E for environmental impact."
       ],
-      "rank": 14,
+      "rank": 17,
       "sourceUrl": "https://world.openfoodfacts.org/product/8002130207474"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Campo+Largo+Cereali+e+quinoa",
-      "barcode": "4056489419761",
-      "name": "Campo Largo Cereali e quinoa",
-      "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Green-Score E for environmental impact."
-      ],
-      "rank": 15,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4056489419761"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Amo+Essere+Bio+Quinoa",
@@ -197,56 +221,32 @@
         "Green-Score D for environmental impact.",
         "Listed in Italy on Open Food Facts (3 unique scans)."
       ],
-      "rank": 16,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596031136"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Garofalo+Quinoa+biologica",
-      "barcode": "8000139928956",
-      "name": "Garofalo Quinoa biologica",
+      "amazonLink": "https://amazon.com/s?k=Organic+foods+Quinoa",
+      "barcode": "8002225651052",
+      "name": "Organic foods Quinoa",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
-        "Green-Score D for environmental impact.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
-      "rank": 17,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8000139928956"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+Mix+Quinoa%2C+zucchine%2C+carote",
-      "barcode": "3560071117207",
-      "name": "CARREFOUR FRANCE Mix Quinoa, zucchine, carote",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score D for environmental impact."
-      ],
-      "rank": 18,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3560071117207"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Migross+Quinoa",
-      "barcode": "8058269580049",
-      "name": "Migross Quinoa",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "Green-Score E for environmental impact.",
+        "Green-Score C for environmental impact.",
         "Listed in Italy on Open Food Facts (1 unique scans)."
       ],
       "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8058269580049"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002225651052"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Dec%C3%B2+Quinoa+Bianca",
-      "barcode": "8033256107768",
-      "name": "Decò Quinoa Bianca",
+      "amazonLink": "https://amazon.com/s?k=IN%27s+Semi+di+quinoa",
+      "barcode": "8058269190293",
+      "name": "IN's Semi di quinoa",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "Green-Score E for environmental impact.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
+        "Listed in Italy on Open Food Facts (3 unique scans)."
       ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8033256107768"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8058269190293"
     }
   ],
   "refreshRequested": false,
