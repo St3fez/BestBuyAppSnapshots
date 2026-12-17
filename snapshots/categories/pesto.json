@@ -5,7 +5,7 @@
   "displayQuery": "pesto",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-13T19:54:05+00:00",
+  "lastUpdatedAt": "2026-12-17T11:39:25+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -20,40 +20,52 @@
       "rank": 1
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Barilla+Pesto+Rustico+Mediterraneo",
-      "barcode": "8076809576581",
-      "name": "Barilla Pesto Rustico Mediterraneo",
+      "amazonLink": "https://amazon.com/s?k=Barilla+G.+e+R.+Fratelli+SpA+pesto+rustico",
+      "barcode": "8076809576574",
+      "name": "Barilla G. e R. Fratelli SpA pesto rustico",
       "pros": [
         "Nutri-Score C on Open Food Facts.",
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
       "rank": 2,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8076809576581"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809576574"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Bio+Gustiamo+Pesto+Rosso",
-      "barcode": "8029689025847",
-      "name": "Bio Gustiamo Pesto Rosso",
+      "amazonLink": "https://amazon.com/s?k=Italiamo+Pesto+alla+Trapanese",
+      "barcode": "20469894",
+      "name": "Italiamo Pesto alla Trapanese",
       "pros": [
         "Nutri-Score C on Open Food Facts.",
         "NOVA group 3: processed food.",
-        "Green-Score B for environmental impact."
+        "Green-Score C for environmental impact."
       ],
       "rank": 3,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8029689025847"
+      "sourceUrl": "https://world.openfoodfacts.org/product/20469894"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Vemondo+Pesto+vegano+al+basilico",
-      "barcode": "4056489441281",
-      "name": "Vemondo Pesto vegano al basilico",
+      "amazonLink": "https://amazon.com/s?k=Specially+Selected+Pesto+Alla+Genovese",
+      "barcode": "4088600054513",
+      "name": "Specially Selected Pesto Alla Genovese",
       "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score D for environmental impact."
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score C for environmental impact."
       ],
       "rank": 4,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4056489441281"
+      "sourceUrl": "https://world.openfoodfacts.org/product/4088600054513"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Deluxe+Pesto+Rosso",
+      "barcode": "20425562",
+      "name": "Deluxe Pesto Rosso",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score D for environmental impact.",
+        "Widely scanned worldwide on Open Food Facts (77 unique scans)."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/20425562"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Barilla+Pesto+rustico",
@@ -64,44 +76,8 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 5,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8076809576598"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=REWE+Bio+Pesto+Verde",
-      "barcode": "4337256473699",
-      "name": "REWE Bio Pesto Verde",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score C for environmental impact."
-      ],
       "rank": 6,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4337256473699"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Mutti+Pesto+verde+di+pomodoro",
-      "barcode": "8005110001574",
-      "name": "Mutti Pesto verde di pomodoro",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "Green-Score C for environmental impact.",
-        "Listed in Italy on Open Food Facts (14 unique scans)."
-      ],
-      "rank": 7,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8005110001574"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Deluxe+Pesto+con+rucola",
-      "barcode": "4056489204183",
-      "name": "Deluxe Pesto con rucola",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score D for environmental impact."
-      ],
-      "rank": 8,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4056489204183"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809576598"
     },
     {
       "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+PESTO+alla+Genovese",
@@ -112,7 +88,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 9,
+      "rank": 7,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560071420277"
     },
     {
@@ -124,127 +100,152 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 10,
+      "rank": 8,
       "sourceUrl": "https://world.openfoodfacts.org/product/3245413808196"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Alce+nero+Frollini+con+Muesli+pesto",
-      "barcode": "10090048",
-      "name": "Alce nero Frollini con Muesli",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "Green-Score F for environmental impact.",
-        "Widely scanned in Italy on Open Food Facts (28 unique scans)."
-      ],
-      "rank": 11,
-      "sourceUrl": "https://world.openfoodfacts.org/product/10090048"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Baresa+Pesto+alla+Siciliana",
-      "barcode": "20469900",
-      "name": "Baresa Pesto alla Siciliana",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score C for environmental impact."
-      ],
-      "rank": 12,
-      "sourceUrl": "https://world.openfoodfacts.org/product/20469900"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Tradizioni+d%27Italia+Pesto+con+basilico+Genovese+DOP",
-      "barcode": "3760113766121",
-      "name": "Tradizioni d'Italia Pesto con basilico Genovese DOP",
+      "amazonLink": "https://amazon.com/s?k=De+Cecco+PESTO+alla+GENOVESE",
+      "barcode": "8001250016522",
+      "name": "De Cecco PESTO alla GENOVESE",
       "pros": [
         "Nutri-Score E on Open Food Facts.",
         "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 9,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001250016522"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Barilla+Pesto+Basilico+Limone",
+      "barcode": "8076809582643",
+      "name": "Barilla Pesto Basilico Limone",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809582643"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=MERCADONA+Pesto+Fresco",
+      "barcode": "8402001022876",
+      "name": "MERCADONA Pesto Fresco",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 11,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8402001022876"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Panzani+Pesto+Basilico",
+      "barcode": "3038359001208",
+      "name": "Panzani Pesto Basilico",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3038359001208"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Baresa+Pesto+Alla+Genovese",
+      "barcode": "20425555",
+      "name": "Baresa Pesto Alla Genovese",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
         "Green-Score C for environmental impact."
       ],
       "rank": 13,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3760113766121"
+      "sourceUrl": "https://world.openfoodfacts.org/product/20425555"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Vemondo+Vegan+Pesto+alla+Calabrese",
-      "barcode": "4056489441304",
-      "name": "Vemondo Vegan Pesto alla Calabrese",
+      "amazonLink": "https://amazon.com/s?k=Rummo+SpA+Genovese+Pesto+Alla",
+      "barcode": "8008343279963",
+      "name": "Rummo SpA Genovese Pesto Alla",
       "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 3: processed food.",
+        "Nutri-Score E on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
         "Green-Score C for environmental impact."
       ],
       "rank": 14,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4056489441304"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8008343279963"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Il+pesto+di+Pra%27",
-      "barcode": "8032649301509",
-      "name": "Il pesto di Pra'",
+      "amazonLink": "https://amazon.com/s?k=Garofalo+Pesto+Verde+Al+Basilico+Genovese",
+      "barcode": "3700935390135",
+      "name": "Garofalo Pesto Verde Al Basilico Genovese",
       "pros": [
         "Nutri-Score E on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score C for environmental impact."
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
       ],
       "rank": 15,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8032649301509"
+      "sourceUrl": "https://world.openfoodfacts.org/product/3700935390135"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Polli+Pesto+pomodori+secchi+e+formaggio",
-      "barcode": "8001310004216",
-      "name": "Polli Pesto pomodori secchi e formaggio",
-      "pros": [
-        "Green-Score D for environmental impact.",
-        "Listed in Italy on Open Food Facts (10 unique scans)."
-      ],
-      "rank": 16,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001310004216"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Polli+Pesto+alla+calabrese",
-      "barcode": "8001310003592",
-      "name": "Polli Pesto alla calabrese",
+      "amazonLink": "https://amazon.com/s?k=Barilla+G.+e+R.+Fratelli+SpA+Pesto+alla+Genovese",
+      "barcode": "8076809579346",
+      "name": "Barilla G. e R. Fratelli SpA Pesto alla Genovese",
       "pros": [
         "Nutri-Score E on Open Food Facts.",
-        "NOVA group 3: processed food.",
+        "NOVA group 4: ultra-processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 17,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001310003592"
+      "rank": 16,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809579346"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Star+Peperoni+%26+Noci+pesto",
-      "barcode": "80024040",
-      "name": "Star Peperoni & Noci",
+      "amazonLink": "https://amazon.com/s?k=Tigullio+Gran+pesto+alla+Genovese",
+      "barcode": "80024101",
+      "name": "Tigullio Gran pesto alla Genovese",
       "pros": [
         "Nutri-Score E on Open Food Facts.",
-        "NOVA group 3: processed food.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 17,
+      "sourceUrl": "https://world.openfoodfacts.org/product/80024101"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Barilla+Pesto+alla+genovese",
+      "barcode": "8076809513753",
+      "name": "Barilla Pesto alla genovese",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
         "Green-Score D for environmental impact."
       ],
       "rank": 18,
-      "sourceUrl": "https://world.openfoodfacts.org/product/80024040"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809513753"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Pesto+Giovanni+Rana",
-      "barcode": "80948735",
-      "name": "Pesto Giovanni Rana",
+      "amazonLink": "https://amazon.com/s?k=Barilla+i+Pesti+con+Basilico+e+Rucola+pesto",
+      "barcode": "8076809545396",
+      "name": "Barilla i Pesti con Basilico e Rucola",
       "pros": [
         "Nutri-Score E on Open Food Facts.",
-        "Green-Score D for environmental impact.",
-        "Widely scanned in Italy on Open Food Facts (20 unique scans)."
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score C for environmental impact."
       ],
       "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/80948735"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809545396"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Biffi+Pesto+100%25vegetale",
-      "barcode": "8009320037774",
-      "name": "Biffi Pesto 100%vegetale",
+      "amazonLink": "https://amazon.com/s?k=Barilla+Pesto+Rosso",
+      "barcode": "8076809523547",
+      "name": "Barilla Pesto Rosso",
       "pros": [
         "Nutri-Score E on Open Food Facts.",
-        "NOVA group 3: processed food.",
+        "NOVA group 4: ultra-processed food.",
         "Green-Score D for environmental impact."
       ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8009320037774"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809523547"
     }
   ],
   "refreshRequested": false,
@@ -256,7 +257,7 @@
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "The first product is the winner named by Il Salvagente, linked to its article. Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
+  "trustedSourceSummary": "The first product is the winner named by Il Salvagente, linked to its article. Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
   "videoSource": "Open Food Facts: pesto",
   "videoUrl": "https://world.openfoodfacts.org/category/pestos"
 }
