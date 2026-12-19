@@ -1,34 +1,71 @@
 {
   "cached": true,
   "categoryKey": "biscotti",
-  "channelTitle": "Il Fatto Alimentare",
+  "channelTitle": "Open Food Facts",
   "displayQuery": "biscotti",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-14T22:33:31+00:00",
+  "lastUpdatedAt": "2026-12-19T10:48:22+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
-      "amazonLink": "https://amazon.com/s?k=Galbusera+Granola+e+frolla+biscotti",
+      "amazonLink": "https://amazon.com/s?k=Galbusera+biscotti",
       "citedBy": {
         "organization": "Il Fatto Alimentare",
         "title": "Biscotti con gocce di cioccolato: i migliori del Gambero Rosso. Olio di palma quasi scomparso",
         "url": "https://ilfattoalimentare.it/biscotti-gocce-cioccolato-gambero-rosso-olio-palma-scomparso.html"
       },
-      "name": "Galbusera Granola e frolla",
+      "name": "Galbusera",
       "pros": [],
       "rank": 1
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Ferrero+Technical+Services+Srl+Nutella+B-ready+biscotti",
+      "barcode": "8000500310427",
+      "name": "Ferrero Technical Services Srl Nutella B-ready",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8000500310427"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=LU+Granola+biscotti",
+      "barcode": "7622210601988",
+      "name": "LU Granola",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/7622210601988"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Barilla+Baiocchi+biscotti",
+      "barcode": "8076809573252",
+      "name": "Barilla Baiocchi",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809573252"
     }
   ],
   "refreshRequested": false,
   "sourceSignals": [
-    "official consumer source",
+    "open product database",
+    "Open Food Facts",
     "Il Fatto Alimentare"
   ],
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Fresh official consumer updates were combined with the latest archived comparison pages from 2025-2026. Organizations used: Il Fatto Alimentare. Una giuria di esperti ha valutato e confrontato diversi biscotti con gocce di cioccolato presenti nella grande distribuzione, stilando una classifica dei migliori prodotti.",
-  "videoSource": "Biscotti con gocce di cioccolato: i migliori del Gambero Rosso. Olio di palma quasi scomparso",
-  "videoUrl": "https://ilfattoalimentare.it/biscotti-gocce-cioccolato-gambero-rosso-olio-palma-scomparso.html"
+  "trustedSourceSummary": "The first product is the winner named by Il Fatto Alimentare, linked to its article. Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+  "videoSource": "Open Food Facts: biscotti",
+  "videoUrl": "https://world.openfoodfacts.org/category/biscuits"
 }

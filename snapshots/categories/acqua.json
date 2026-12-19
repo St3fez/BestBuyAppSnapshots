@@ -5,7 +5,7 @@
   "displayQuery": "acqua",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-14T22:36:12+00:00",
+  "lastUpdatedAt": "2026-12-19T10:50:36+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -201,18 +201,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8005200106561"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Valmora+Acqua+minerale+naturale+di+sorgente+alpina",
-      "barcode": "8010333004639",
-      "name": "Valmora Acqua minerale naturale di sorgente alpina",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Widely scanned in Italy on Open Food Facts (21 unique scans)."
-      ],
-      "rank": 17,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8010333004639"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Acqua+della+salute+Rocchetta+naturale",
       "barcode": "8009245001041",
       "name": "Acqua della salute Rocchetta naturale",
@@ -221,7 +209,7 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Listed in Italy on Open Food Facts (18 unique scans)."
       ],
-      "rank": 18,
+      "rank": 17,
       "sourceUrl": "https://world.openfoodfacts.org/product/8009245001041"
     },
     {
@@ -233,7 +221,7 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Listed in Italy on Open Food Facts (17 unique scans)."
       ],
-      "rank": 19,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/8006290802005"
     },
     {
@@ -245,8 +233,20 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Listed in Italy on Open Food Facts (17 unique scans)."
       ],
-      "rank": 20,
+      "rank": 19,
       "sourceUrl": "https://world.openfoodfacts.org/product/80331926"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Saguaro+Acqua+Minerale",
+      "barcode": "20002121",
+      "name": "Saguaro Acqua Minerale",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Listed in Italy on Open Food Facts (15 unique scans)."
+      ],
+      "rank": 20,
+      "sourceUrl": "https://world.openfoodfacts.org/product/20002121"
     }
   ],
   "refreshRequested": false,
