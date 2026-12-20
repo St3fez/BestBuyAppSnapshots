@@ -5,7 +5,7 @@
   "displayQuery": "cioccolato fondente",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-16T01:11:33+00:00",
+  "lastUpdatedAt": "2026-12-20T10:54:17+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -129,6 +129,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/3560070669981"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+S%C3%A9lection+90%25+cacao+fondente+cioccolato+fondente",
+      "barcode": "3560071005214",
+      "name": "Carrefour Sélection 90% cacao fondente",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score E for environmental impact."
+      ],
+      "rank": 11,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071005214"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Conad+Cioccolato+fondente+70%25+cacao+biologico",
       "barcode": "8003170054943",
       "name": "Conad Cioccolato fondente 70% cacao biologico",
@@ -137,7 +149,7 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 11,
+      "rank": 12,
       "sourceUrl": "https://world.openfoodfacts.org/product/8003170054943"
     },
     {
@@ -149,7 +161,7 @@
         "NOVA group 3: processed food.",
         "Green-Score E for environmental impact."
       ],
-      "rank": 12,
+      "rank": 13,
       "sourceUrl": "https://world.openfoodfacts.org/product/8006380215791"
     },
     {
@@ -161,7 +173,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score E for environmental impact."
       ],
-      "rank": 13,
+      "rank": 14,
       "sourceUrl": "https://world.openfoodfacts.org/product/8000300379402"
     },
     {
@@ -173,7 +185,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score E for environmental impact."
       ],
-      "rank": 14,
+      "rank": 15,
       "sourceUrl": "https://world.openfoodfacts.org/product/8000300379464"
     },
     {
@@ -185,7 +197,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 15,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/3270190127765"
     },
     {
@@ -197,7 +209,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 16,
+      "rank": 17,
       "sourceUrl": "https://world.openfoodfacts.org/product/20430733"
     },
     {
@@ -209,7 +221,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 17,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/7622400013935"
     },
     {
@@ -221,7 +233,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 18,
+      "rank": 19,
       "sourceUrl": "https://world.openfoodfacts.org/product/20005832"
     },
     {
@@ -233,32 +245,21 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4000417702005"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Dolciando+Cioccolato+Extra+Fondente+90%25",
-      "barcode": "8017596101297",
-      "name": "Dolciando Cioccolato Extra Fondente 90%",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score F for environmental impact."
-      ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8017596101297"
+      "sourceUrl": "https://world.openfoodfacts.org/product/4000417702005"
     }
   ],
   "refreshRequested": false,
   "sourceSignals": [
     "open product database",
     "Open Food Facts",
-    "Il Fatto Alimentare"
+    "Il Fatto Alimentare",
+    "Il Salvagente"
   ],
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Fatto Alimentare, Il Salvagente) but did not contain an explicit product list for this category.",
   "videoSource": "Open Food Facts: cioccolato fondente",
   "videoUrl": "https://world.openfoodfacts.org/category/dark-chocolates"
 }
