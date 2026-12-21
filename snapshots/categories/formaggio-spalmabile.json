@@ -1,21 +1,71 @@
 {
   "cached": true,
   "categoryKey": "formaggio-spalmabile",
-  "channelTitle": null,
+  "channelTitle": "Open Food Facts",
   "displayQuery": "formaggio spalmabile",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-16T16:00:55+00:00",
+  "lastUpdatedAt": "2026-12-21T12:59:04+00:00",
   "message": "Downloaded snapshot ready.",
-  "products": [],
+  "products": [
+    {
+      "amazonLink": "https://amazon.com/s?k=Rians+La+Faisselle+White+Cheese+dalla+campagna+formaggio+spalmabile",
+      "barcode": "3184670001363",
+      "name": "Rians La Faisselle White Cheese dalla campagna",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 1,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3184670001363"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Galbani+Mascarpone+formaggio+spalmabile",
+      "barcode": "8000430172010",
+      "name": "Galbani Mascarpone",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8000430172010"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Mondelez+Schweiz+GmbH+Queso+Crema+Philadelphia+Original+formaggio+spalmabile",
+      "barcode": "7622300441937",
+      "name": "Mondelez Schweiz GmbH Queso Crema Philadelphia Original",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/7622300441937"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Original+Philadelphia+formaggio+spalmabile",
+      "barcode": "4000339035229",
+      "name": "Original Philadelphia",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4000339035229"
+    }
+  ],
   "refreshRequested": false,
   "sourceSignals": [
-    "official consumer source"
+    "open product database",
+    "Open Food Facts"
   ],
   "stale": false,
-  "status": "missing",
+  "status": "ready",
   "success": true,
-  "trustedSourceSummary": null,
-  "videoSource": null,
-  "videoUrl": null
+  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+  "videoSource": "Open Food Facts: formaggio spalmabile",
+  "videoUrl": "https://world.openfoodfacts.org/category/cream-cheeses"
 }
