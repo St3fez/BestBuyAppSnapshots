@@ -1,25 +1,45 @@
 {
   "cached": true,
   "categoryKey": "lavatrice",
-  "channelTitle": null,
+  "channelTitle": "Il Top Quotidiano",
   "displayQuery": "lavatrice",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-18T11:26:37+00:00",
+  "lastUpdatedAt": "2026-12-23T12:27:37+00:00",
   "message": "Downloaded snapshot ready.",
-  "products": [],
+  "products": [
+    {
+      "amazonLink": "https://amazon.com/s?k=Bosch+Serie+6+WGG254Z0II+lavatrice",
+      "name": "Bosch Serie 6 WGG254Z0II",
+      "pros": [
+        "Popular model of 2026",
+        "Features steam technology and AI",
+        "Energy saving capabilities"
+      ],
+      "prosEn": [
+        "Popular model of 2026",
+        "Features steam technology and AI",
+        "Energy saving capabilities"
+      ],
+      "prosIt": [
+        "Modello popolare del 2026",
+        "Dotato di tecnologia a vapore e IA",
+        "Funzionalità di risparmio energetico"
+      ],
+      "rank": 1
+    }
+  ],
   "refreshRequested": false,
   "sourceSignals": [
-    "official consumer source",
-    "UNC",
     "Il Salvagente",
     "ADICONSUM APS",
+    "UNC",
     "Assoutenti APS"
   ],
   "stale": false,
-  "status": "missing",
+  "status": "ready",
   "success": true,
-  "trustedSourceSummary": null,
-  "videoSource": null,
-  "videoUrl": null
+  "trustedSourceSummary": "YouTube review analysis supported by official consumer sources: Il Salvagente, ADICONSUM APS, UNC, Assoutenti APS. Transcript was unavailable, so the recommendations were extracted from the video title, channel, and description.",
+  "videoSource": "Le 5 Lavatrici Più Popolari del 2026! Vapore, AI e Risparmio Energetico",
+  "videoUrl": "https://www.youtube.com/watch?v=Y8J-jT6-5Ag"
 }
