@@ -5,7 +5,7 @@
   "displayQuery": "yogurt",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-19T10:50:16+00:00",
+  "lastUpdatedAt": "2026-12-24T12:33:15+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -21,18 +21,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/5201054017111"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Sojasun+Bifidus+Bianco+Naturale+yogurt",
-      "barcode": "3273227581028",
-      "name": "Sojasun Bifidus Bianco Naturale",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Green-Score A+ for environmental impact."
-      ],
-      "rank": 2,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3273227581028"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Fage+Yogurt+greco+Total+0%25",
       "barcode": "5201054017616",
       "name": "Fage Yogurt greco Total 0%",
@@ -41,8 +29,20 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 3,
+      "rank": 2,
       "sourceUrl": "https://world.openfoodfacts.org/product/5201054017616"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Sojasun+Bifidus+Bianco+Naturale+yogurt",
+      "barcode": "3273227581028",
+      "name": "Sojasun Bifidus Bianco Naturale",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3273227581028"
     },
     {
       "amazonLink": "https://amazon.com/s?k=DELTA+Yogurt+greco+autentici",

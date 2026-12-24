@@ -5,7 +5,7 @@
   "displayQuery": "semola",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-19T10:47:31+00:00",
+  "lastUpdatedAt": "2026-12-24T12:29:55+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -252,13 +252,12 @@
   "refreshRequested": false,
   "sourceSignals": [
     "open product database",
-    "Open Food Facts",
-    "Assoutenti APS"
+    "Open Food Facts"
   ],
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Assoutenti APS) but did not contain an explicit product list for this category.",
+  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
   "videoSource": "Open Food Facts: semola",
   "videoUrl": "https://world.openfoodfacts.org/category/durum-wheat-semolinas"
 }
