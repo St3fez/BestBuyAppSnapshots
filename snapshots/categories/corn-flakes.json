@@ -5,20 +5,128 @@
   "displayQuery": "corn flakes",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-20T10:49:12+00:00",
+  "lastUpdatedAt": "2026-12-25T12:10:13+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
-      "amazonLink": "https://amazon.com/s?k=Crownfield+Corn+Flakes",
-      "barcode": "20159917",
-      "name": "Crownfield Corn Flakes",
+      "amazonLink": "https://amazon.com/s?k=Probios+Farro+Flakes+Integrali+corn+flakes",
+      "barcode": "8018699008759",
+      "name": "Probios Farro Flakes Integrali",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 1,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8018699008759"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=dmBio+Cornflakes+corn+flakes",
+      "barcode": "4058172307348",
+      "name": "dmBio Cornflakes",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4058172307348"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Esselunga+Well+flakes+senza+glutine+corn+flakes",
+      "barcode": "8002330001421",
+      "name": "Esselunga Well flakes senza glutine",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 1,
-      "sourceUrl": "https://world.openfoodfacts.org/product/20159917"
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002330001421"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Spar+Corn+flakes",
+      "barcode": "8001300803041",
+      "name": "Spar Corn flakes",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "Green-Score A for environmental impact.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001300803041"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Selex+Corn+flakes",
+      "barcode": "8003100896209",
+      "name": "Selex Corn flakes",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (4 unique scans)."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003100896209"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Lameri+Corn+Flakes+Bio",
+      "barcode": "8002816806441",
+      "name": "Lameri Corn Flakes Bio",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (7 unique scans)."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002816806441"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Conad+Corn+Flakes+Senza+glutine",
+      "barcode": "8003170044029",
+      "name": "Conad Corn Flakes Senza glutine",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 7,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003170044029"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Esselunga+Corn+flakes+senza+glutine",
+      "barcode": "8002330001490",
+      "name": "Esselunga Corn flakes senza glutine",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "Green-Score D for environmental impact.",
+        "Listed in Italy on Open Food Facts (6 unique scans)."
+      ],
+      "rank": 8,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002330001490"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Probios+Senza+zucchero+corn+flakes",
+      "barcode": "8018699026326",
+      "name": "Probios Senza zucchero corn flakes",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "Green-Score D for environmental impact.",
+        "Listed in Italy on Open Food Facts (5 unique scans)."
+      ],
+      "rank": 9,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8018699026326"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Coop+Corn+Flakes+Bio",
+      "barcode": "8001120448774",
+      "name": "Coop Corn Flakes Bio",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001120448774"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Conad+Corn+Flakes+Classici",
@@ -29,8 +137,44 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 2,
+      "rank": 11,
       "sourceUrl": "https://world.openfoodfacts.org/product/8003170007918"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Coop+Corn+Flakes",
+      "barcode": "8001120595065",
+      "name": "Coop Corn Flakes",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001120595065"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Misura+Dolcesenza+Corn+Flakes",
+      "barcode": "8002590048426",
+      "name": "Misura Dolcesenza Corn Flakes",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 13,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002590048426"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Primia+Cornflakes+fiocchi+di+mais+tostati+corn+flakes",
+      "barcode": "8030582002743",
+      "name": "Primia Cornflakes fiocchi di mais tostati",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8030582002743"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Carrefour+Corn+flakes",
@@ -41,7 +185,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 3,
+      "rank": 15,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560071267582"
     },
     {
@@ -53,8 +197,32 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 4,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/8410188012092"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Res+Novae+Corn+flakes+biologici",
+      "barcode": "8001863200134",
+      "name": "Res Novae Corn flakes biologici",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 17,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001863200134"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Lameri+Saraceno+flakes+corn+flakes",
+      "barcode": "8002816806472",
+      "name": "Lameri Saraceno flakes",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "Green-Score D for environmental impact.",
+        "Listed in Italy on Open Food Facts (6 unique scans)."
+      ],
+      "rank": 18,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002816806472"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Carrefour+Fiocchi+di+mais+corn+flakes",
@@ -65,80 +233,20 @@
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 5,
+      "rank": 19,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560071168674"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=CEREAL+PARTNERS+POLAND+TORU%C5%83-PACIFIC+Sp.+z+o.o.+corn+Flakes+senza+glutine",
-      "barcode": "5900020023797",
-      "name": "CEREAL PARTNERS POLAND TORUŃ-PACIFIC Sp. z o.o. corn Flakes senza glutine",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score D for environmental impact."
-      ],
-      "rank": 6,
-      "sourceUrl": "https://world.openfoodfacts.org/product/5900020023797"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=CENTROS+COMERCIALES+CARREFOUR+S.A.+Corn+flakes",
-      "barcode": "8431876144451",
-      "name": "CENTROS COMERCIALES CARREFOUR S.A. Corn flakes",
+      "amazonLink": "https://amazon.com/s?k=KELLOGG+S+PRODUITS+ALIMENT+SAS+CORN+FLAKES",
+      "barcode": "3159470000120",
+      "name": "KELLOGG S PRODUITS ALIMENT SAS CORN FLAKES",
       "pros": [
         "Nutri-Score D on Open Food Facts.",
         "NOVA group 3: processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 7,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8431876144451"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Tre+mulini+Corn+Flakes",
-      "barcode": "8017596129765",
-      "name": "Tre mulini Corn Flakes",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score D for environmental impact."
-      ],
-      "rank": 8,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8017596129765"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=ESGIR+S.L.+Corn+Flakes+Classic",
-      "barcode": "8414472102308",
-      "name": "ESGIR S.L. Corn Flakes Classic",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score D for environmental impact."
-      ],
-      "rank": 9,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8414472102308"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Kellogg+Italia+SpA+Corn+Flakes",
-      "barcode": "8010265640202",
-      "name": "Kellogg Italia SpA Corn Flakes",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score D for environmental impact."
-      ],
-      "rank": 10,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8010265640202"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Sch%C3%A4r+Corn+Flakes",
-      "barcode": "8008698002223",
-      "name": "Schär Corn Flakes",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score C for environmental impact."
-      ],
-      "rank": 11,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8008698002223"
+      "rank": 20,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3159470000120"
     }
   ],
   "refreshRequested": false,
@@ -149,7 +257,7 @@
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
+  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
   "videoSource": "Open Food Facts: corn flakes",
   "videoUrl": "https://world.openfoodfacts.org/category/corn-flakes"
 }
