@@ -5,7 +5,7 @@
   "displayQuery": "uova",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-21T12:59:21+00:00",
+  "lastUpdatedAt": "2026-12-26T11:43:16+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -253,12 +253,13 @@
   "sourceSignals": [
     "open product database",
     "Open Food Facts",
-    "Il Salvagente"
+    "Il Salvagente",
+    "Il Fatto Alimentare"
   ],
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
+  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
   "videoSource": "Open Food Facts: uova",
   "videoUrl": "https://world.openfoodfacts.org/category/eggs"
 }
