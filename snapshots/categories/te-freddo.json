@@ -5,7 +5,7 @@
   "displayQuery": "te freddo",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-22T12:41:11+00:00",
+  "lastUpdatedAt": "2026-12-27T11:47:43+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -21,6 +21,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/5202178084041"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Conad+Th%C3%A8+al+limone+zero+zuccheri+con+infuso+di+th%C3%A8+te+freddo",
+      "barcode": "80128762",
+      "name": "Conad Thè al limone zero zuccheri con infuso di thè",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (6 unique scans)."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/80128762"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Eurospin+Th%C3%A8+alla+pesca+da+infuso+te+freddo",
       "barcode": "8017596119261",
       "name": "Eurospin Thè alla pesca da infuso",
@@ -29,32 +41,8 @@
         "Green-Score A for environmental impact.",
         "Listed in Italy on Open Food Facts (3 unique scans)."
       ],
-      "rank": 2,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8017596119261"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=San+Benedetto+The+verde+%26+cactus+zero+te+freddo",
-      "barcode": "8001620018644",
-      "name": "San Benedetto The verde & cactus zero",
-      "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "Green-Score B for environmental impact.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
       "rank": 3,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001620018644"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Todis+Th%C3%A8+limone+te+freddo",
-      "barcode": "8025916107898",
-      "name": "Todis Thè limone",
-      "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "Green-Score B for environmental impact.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
-      "rank": 4,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8025916107898"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596119261"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Fuzetea+Fuze+Tea+te+freddo",
@@ -65,7 +53,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 5,
+      "rank": 4,
       "sourceUrl": "https://world.openfoodfacts.org/product/5449000255426"
     },
     {
@@ -77,8 +65,20 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 6,
+      "rank": 5,
       "sourceUrl": "https://world.openfoodfacts.org/product/3245412438523"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Sant%27Anna+san+th%C3%A8+te+freddo",
+      "barcode": "8020141102328",
+      "name": "Sant'Anna san thè",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8020141102328"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Get+up+Th%C3%A8+alla+pesca+te+freddo",
@@ -116,18 +116,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8000500267363"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Blues+Th%C3%A8+zero+limone+te+freddo",
-      "barcode": "8017596011299",
-      "name": "Blues Thè zero limone",
-      "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score B for environmental impact."
-      ],
-      "rank": 10,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8017596011299"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=San+Benedetto+Th%C3%A8+limone+zero+te+freddo",
       "barcode": "8001620005354",
       "name": "San Benedetto Thè limone zero",
@@ -136,7 +124,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 11,
+      "rank": 10,
       "sourceUrl": "https://world.openfoodfacts.org/product/8001620005354"
     },
     {
@@ -148,7 +136,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 12,
+      "rank": 11,
       "sourceUrl": "https://world.openfoodfacts.org/product/8008155504383"
     },
     {
@@ -160,7 +148,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 13,
+      "rank": 12,
       "sourceUrl": "https://world.openfoodfacts.org/product/80930679"
     },
     {
@@ -172,7 +160,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 14,
+      "rank": 13,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560071509248"
     },
     {
@@ -184,8 +172,20 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 15,
+      "rank": 14,
       "sourceUrl": "https://world.openfoodfacts.org/product/5449000237118"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Rauch+Eis+Tee+zero+te+freddo",
+      "barcode": "9008700199339",
+      "name": "Rauch Eis Tee zero",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 15,
+      "sourceUrl": "https://world.openfoodfacts.org/product/9008700199339"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Ferrero+Estath%C3%A9+limone+te+freddo",
@@ -236,16 +236,16 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489289227"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Fuze+Tea+Fuzetea+Pesca+te+freddo",
-      "barcode": "5449000237125",
-      "name": "Fuze Tea Fuzetea Pesca",
+      "amazonLink": "https://amazon.com/s?k=San+Benedetto+Th%C3%A8+Verde+%26+Cactus+te+freddo",
+      "barcode": "8001620003862",
+      "name": "San Benedetto Thè Verde & Cactus",
       "pros": [
         "Nutri-Score D on Open Food Facts.",
         "NOVA group 4: ultra-processed food.",
         "Green-Score A+ for environmental impact."
       ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/5449000237125"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001620003862"
     }
   ],
   "refreshRequested": false,

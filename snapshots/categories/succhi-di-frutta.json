@@ -1,21 +1,71 @@
 {
   "cached": true,
   "categoryKey": "succhi-di-frutta",
-  "channelTitle": null,
+  "channelTitle": "Open Food Facts",
   "displayQuery": "succhi di frutta",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-22T12:41:01+00:00",
+  "lastUpdatedAt": "2026-12-27T11:47:32+00:00",
   "message": "Downloaded snapshot ready.",
-  "products": [],
+  "products": [
+    {
+      "amazonLink": "https://amazon.com/s?k=Italiamo+Succo+di+limone+succhi+di+frutta",
+      "barcode": "20019907",
+      "name": "Italiamo Succo di limone",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 1,
+      "sourceUrl": "https://world.openfoodfacts.org/product/20019907"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+100%25+succo+SUCCO+DI+MELA+succhi+di+frutta",
+      "barcode": "3560070820597",
+      "name": "Carrefour 100% succo SUCCO DI MELA",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560070820597"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Auchan+Bio+Avoine+Bio+succhi+di+frutta",
+      "barcode": "3596710354238",
+      "name": "Auchan Bio Avoine Bio",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3596710354238"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Tropicana+multivitaminico+succhi+di+frutta",
+      "barcode": "3502110003201",
+      "name": "Tropicana multivitaminico",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score E for environmental impact."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3502110003201"
+    }
+  ],
   "refreshRequested": false,
   "sourceSignals": [
-    "official consumer source"
+    "open product database",
+    "Open Food Facts"
   ],
   "stale": false,
-  "status": "missing",
+  "status": "ready",
   "success": true,
-  "trustedSourceSummary": null,
-  "videoSource": null,
-  "videoUrl": null
+  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+  "videoSource": "Open Food Facts: succhi di frutta",
+  "videoUrl": "https://world.openfoodfacts.org/category/fruit-juices"
 }
