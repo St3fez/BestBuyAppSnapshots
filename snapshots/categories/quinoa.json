@@ -5,7 +5,7 @@
   "displayQuery": "quinoa",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-24T12:23:56+00:00",
+  "lastUpdatedAt": "2026-12-28T14:10:55+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -69,6 +69,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8008703001807"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Rewild+Quinoa+bianca",
+      "barcode": "0766150116403",
+      "name": "Rewild Quinoa bianca",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/0766150116403"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Colfiorito+Semi+di+quinoa",
       "barcode": "8011515945030",
       "name": "Colfiorito Semi di quinoa",
@@ -77,7 +89,7 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score E for environmental impact."
       ],
-      "rank": 6,
+      "rank": 7,
       "sourceUrl": "https://world.openfoodfacts.org/product/8011515945030"
     },
     {
@@ -89,20 +101,8 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 7,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001120927118"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Nuova+Terra+Quinoa",
-      "barcode": "8022424008839",
-      "name": "Nuova Terra Quinoa",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Green-Score D for environmental impact."
-      ],
       "rank": 8,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8022424008839"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001120927118"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Bondis+quinoa+bianca",
@@ -129,18 +129,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8008703002644"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Campo+Largo+Cereali+e+quinoa",
-      "barcode": "4056489419761",
-      "name": "Campo Largo Cereali e quinoa",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Green-Score E for environmental impact."
-      ],
-      "rank": 11,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4056489419761"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Primia+Semi+di+Quinoa",
       "barcode": "8030582015255",
       "name": "Primia Semi di Quinoa",
@@ -149,8 +137,20 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score E for environmental impact."
       ],
-      "rank": 12,
+      "rank": 11,
       "sourceUrl": "https://world.openfoodfacts.org/product/8030582015255"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Campo+Largo+Cereali+e+quinoa",
+      "barcode": "4056489419761",
+      "name": "Campo Largo Cereali e quinoa",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score E for environmental impact."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489419761"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Conad+Quinoa",
