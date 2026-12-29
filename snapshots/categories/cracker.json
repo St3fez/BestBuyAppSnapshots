@@ -5,7 +5,7 @@
   "displayQuery": "cracker",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-24T12:31:41+00:00",
+  "lastUpdatedAt": "2026-12-29T13:35:39+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -80,17 +80,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8002590063856"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Penny+Crackers+salati",
-      "barcode": "8024370050771",
-      "name": "Penny Crackers salati",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "Listed in Italy on Open Food Facts."
-      ],
-      "rank": 7,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8024370050771"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Misura+Crackers+integrali+con+avena",
       "barcode": "8002590064440",
       "name": "Misura Crackers integrali con avena",
@@ -98,8 +87,19 @@
         "Nutri-Score C on Open Food Facts.",
         "Listed in Italy on Open Food Facts."
       ],
-      "rank": 8,
+      "rank": 7,
       "sourceUrl": "https://world.openfoodfacts.org/product/8002590064440"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Penny+Crackers+salati",
+      "barcode": "8024370050771",
+      "name": "Penny Crackers salati",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "Listed in Italy on Open Food Facts."
+      ],
+      "rank": 8,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8024370050771"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Germinal+Crackers+Quinoa+%26+Chia",
@@ -184,17 +184,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8005030201320"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Misura+Crackers",
-      "barcode": "8002590005733",
-      "name": "Misura Crackers",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "Listed in Italy on Open Food Facts."
-      ],
-      "rank": 16,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002590005733"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Germinal+Duosnack+minicrackers+%2B+frulla%27mela",
       "barcode": "8001091003927",
       "name": "Germinal Duosnack minicrackers + frulla'mela",
@@ -202,20 +191,30 @@
         "Nutri-Score D on Open Food Facts.",
         "Listed in Italy on Open Food Facts."
       ],
-      "rank": 17,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/8001091003927"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Piovesana+Sfoglie+light+cracker",
-      "barcode": "8005030191164",
-      "name": "Piovesana Sfoglie light",
+      "amazonLink": "https://amazon.com/s?k=Piovesana+Crackers",
+      "barcode": "8005030770024",
+      "name": "Piovesana Crackers",
       "pros": [
         "Nutri-Score D on Open Food Facts.",
-        "Listed in Italy on Open Food Facts.",
-        "Package size: 200 g."
+        "Listed in Italy on Open Food Facts."
+      ],
+      "rank": 17,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8005030770024"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Piovesana+Crackers+salati",
+      "barcode": "8005030191140",
+      "name": "Piovesana Crackers salati",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Listed in Italy on Open Food Facts."
       ],
       "rank": 18,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8005030191164"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8005030191140"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Piovesana+Crackers+podoro+e+origani",
@@ -229,15 +228,16 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8005030211015"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Piovesana+Crackers+salati",
-      "barcode": "8005030191140",
-      "name": "Piovesana Crackers salati",
+      "amazonLink": "https://amazon.com/s?k=Piovesana+Sfoglie+light+cracker",
+      "barcode": "8005030191164",
+      "name": "Piovesana Sfoglie light",
       "pros": [
         "Nutri-Score D on Open Food Facts.",
-        "Listed in Italy on Open Food Facts."
+        "Listed in Italy on Open Food Facts.",
+        "Package size: 200 g."
       ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8005030191140"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8005030191164"
     }
   ],
   "refreshRequested": false,

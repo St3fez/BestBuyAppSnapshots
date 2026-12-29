@@ -5,7 +5,7 @@
   "displayQuery": "semola",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-24T12:29:55+00:00",
+  "lastUpdatedAt": "2026-12-29T13:33:41+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -21,6 +21,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/3270190008606"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Golden+Sun+Couscous+semola",
+      "barcode": "4056489565697",
+      "name": "Golden Sun Couscous",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489565697"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Bia+Cous+Cous+semola",
       "barcode": "8011033004004",
       "name": "Bia Cous Cous",
@@ -29,8 +41,20 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 2,
+      "rank": 3,
       "sourceUrl": "https://world.openfoodfacts.org/product/8011033004004"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Del+Colle+Cous+cous+semola",
+      "barcode": "8023016023629",
+      "name": "Del Colle Cous cous",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8023016023629"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Carrefour+COUS+COUS+Integrale+semola",
@@ -41,20 +65,20 @@
         "NOVA group 3: processed food.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 3,
+      "rank": 5,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560071413316"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Naturas%C3%AC+Cous+cous+bianco+semola",
-      "barcode": "8019010404960",
-      "name": "Naturasì Cous cous bianco",
+      "amazonLink": "https://amazon.com/s?k=De+Cecco+Semolino+semola",
+      "barcode": "8001250641755",
+      "name": "De Cecco Semolino",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 4,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8019010404960"
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001250641755"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Carrefour+Cous+cous+fine+semola",
@@ -65,7 +89,7 @@
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 5,
+      "rank": 7,
       "sourceUrl": "https://world.openfoodfacts.org/product/3245412379284"
     },
     {
@@ -77,7 +101,7 @@
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 6,
+      "rank": 8,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596078568"
     },
     {
@@ -89,7 +113,7 @@
         "NOVA group 3: processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 7,
+      "rank": 9,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560071016982"
     },
     {
@@ -101,20 +125,8 @@
         "Green-Score A+ for environmental impact.",
         "Listed in Italy on Open Food Facts (6 unique scans)."
       ],
-      "rank": 8,
+      "rank": 10,
       "sourceUrl": "https://world.openfoodfacts.org/product/3600900006460"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Lidl+CousCous+semola",
-      "barcode": "4056489721062",
-      "name": "Lidl CousCous",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score B for environmental impact."
-      ],
-      "rank": 9,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4056489721062"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Chef+Select+Insalata+con+lenticchie+nere+e+couscous+semola",
@@ -125,8 +137,20 @@
         "NOVA group 3: processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 10,
+      "rank": 11,
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489730194"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Lidl+CousCous+semola",
+      "barcode": "4056489721062",
+      "name": "Lidl CousCous",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489721062"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Le+stagioni+d%27Italia+Cous+Cous+Senatore+Cappelli+semola",
@@ -137,7 +161,7 @@
         "Green-Score A for environmental impact.",
         "Listed in Italy on Open Food Facts (7 unique scans)."
       ],
-      "rank": 11,
+      "rank": 13,
       "sourceUrl": "https://world.openfoodfacts.org/product/8056324082903"
     },
     {
@@ -149,7 +173,7 @@
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 12,
+      "rank": 14,
       "sourceUrl": "https://world.openfoodfacts.org/product/8032942611541"
     },
     {
@@ -161,7 +185,7 @@
         "Green-Score B for environmental impact.",
         "Listed in Italy on Open Food Facts (11 unique scans)."
       ],
-      "rank": 13,
+      "rank": 15,
       "sourceUrl": "https://world.openfoodfacts.org/product/20047832"
     },
     {
@@ -173,7 +197,7 @@
         "NOVA group 3: processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 14,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/8003170084414"
     },
     {
@@ -185,8 +209,20 @@
         "Green-Score B for environmental impact.",
         "Listed in Italy on Open Food Facts (6 unique scans)."
       ],
-      "rank": 15,
+      "rank": 17,
       "sourceUrl": "https://world.openfoodfacts.org/product/8001120770233"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Barilla+Cous+Cous+grana+media+semola",
+      "barcode": "8076809534376",
+      "name": "Barilla Cous Cous grana media",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 18,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809534376"
     },
     {
       "amazonLink": "https://amazon.com/s?k=IN%27S+Mercato+Cous+Cous+semola",
@@ -197,7 +233,7 @@
         "NOVA group 3: processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 16,
+      "rank": 19,
       "sourceUrl": "https://world.openfoodfacts.org/product/8011033567882"
     },
     {
@@ -209,44 +245,8 @@
         "Green-Score A for environmental impact.",
         "Listed in Italy on Open Food Facts (2 unique scans)."
       ],
-      "rank": 17,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8030582014616"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Spar+Coucous+integrale+semola",
-      "barcode": "8001300400684",
-      "name": "Spar Coucous integrale",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score A for environmental impact."
-      ],
-      "rank": 18,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001300400684"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Altromercato+Cous+cous+di+grano+integrale+semola",
-      "barcode": "8016225093194",
-      "name": "Altromercato Cous cous di grano integrale",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score A for environmental impact."
-      ],
-      "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8016225093194"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Pam%26panorama+Cous+cous+semola",
-      "barcode": "8004263675458",
-      "name": "Pam&panorama Cous cous",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score A for environmental impact."
-      ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8004263675458"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8030582014616"
     }
   ],
   "refreshRequested": false,
