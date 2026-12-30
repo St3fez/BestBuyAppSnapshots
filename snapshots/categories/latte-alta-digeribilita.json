@@ -5,7 +5,7 @@
   "displayQuery": "latte alta digeribilita",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-25T12:14:16+00:00",
+  "lastUpdatedAt": "2026-12-30T12:56:31+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -69,18 +69,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8001120714992"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Parmalat+Latte+latte+alta+digeribilita",
-      "barcode": "8002580007372",
-      "name": "Parmalat Latte",
-      "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Green-Score D for environmental impact."
-      ],
-      "rank": 6,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002580007372"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Granarolo+Latte+Senza+Lattosio+latte+alta+digeribilita",
       "barcode": "8002670163612",
       "name": "Granarolo Latte Senza Lattosio",
@@ -89,8 +77,20 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 7,
+      "rank": 6,
       "sourceUrl": "https://world.openfoodfacts.org/product/8002670163612"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Parmalat+Latte+latte+alta+digeribilita",
+      "barcode": "8002580007372",
+      "name": "Parmalat Latte",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 7,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002580007372"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Latte+Accadi+alta+digeribilit%C3%A0+senza+lattosio%2C+1%25+di+grassi",
@@ -141,18 +141,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/4335619243125"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Aldi+Latte+alta+digeribilit%C3%A0",
-      "barcode": "4099200850894",
-      "name": "Aldi Latte alta digeribilità",
-      "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "Green-Score C for environmental impact.",
-        "Listed in Italy on Open Food Facts (3 unique scans)."
-      ],
-      "rank": 12,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4099200850894"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Consilia+Latte+senza+lattosio+latte+alta+digeribilita",
       "barcode": "8000965418669",
       "name": "Consilia Latte senza lattosio",
@@ -161,8 +149,20 @@
         "Green-Score C for environmental impact.",
         "Listed in Italy on Open Food Facts (3 unique scans)."
       ],
-      "rank": 13,
+      "rank": 12,
       "sourceUrl": "https://world.openfoodfacts.org/product/8000965418669"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Aldi+Latte+alta+digeribilit%C3%A0",
+      "barcode": "4099200850894",
+      "name": "Aldi Latte alta digeribilità",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "Green-Score C for environmental impact.",
+        "Listed in Italy on Open Food Facts (3 unique scans)."
+      ],
+      "rank": 13,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4099200850894"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Wellness+%28Penny%29+Latte+Parzialmente+Scremato+Senza+Lattosio+latte+alta+digeribilita",

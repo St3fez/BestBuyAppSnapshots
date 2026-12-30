@@ -5,7 +5,7 @@
   "displayQuery": "merendine",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-25T12:10:40+00:00",
+  "lastUpdatedAt": "2026-12-30T12:51:21+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -32,16 +32,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8001300802136"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Matilde+Vicenzi+plumcake+merendine",
-      "barcode": "8033102690482",
-      "name": "Matilde Vicenzi plumcake",
-      "pros": [
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
-      "rank": 3,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8033102690482"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Mulino+Bianco+Plum+Cake+merendine",
       "barcode": "8076809582193",
       "name": "Mulino Bianco Plum Cake",
@@ -50,7 +40,7 @@
         "NOVA group 4: ultra-processed food.",
         "Widely scanned in Italy on Open Food Facts (57 unique scans)."
       ],
-      "rank": 4,
+      "rank": 3,
       "sourceUrl": "https://world.openfoodfacts.org/product/8076809582193"
     },
     {
@@ -62,7 +52,7 @@
         "Listed in Italy on Open Food Facts (4 unique scans).",
         "Package size: 198 g."
       ],
-      "rank": 5,
+      "rank": 4,
       "sourceUrl": "https://world.openfoodfacts.org/product/8001300738428"
     },
     {
@@ -74,31 +64,40 @@
         "NOVA group 4: ultra-processed food.",
         "Listed in Italy on Open Food Facts (4 unique scans)."
       ],
-      "rank": 6,
+      "rank": 5,
       "sourceUrl": "https://world.openfoodfacts.org/product/8002590040390"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Selex+Plumcake+classico+merendine",
-      "barcode": "8003100985637",
-      "name": "Selex Plumcake classico",
+      "amazonLink": "https://amazon.com/s?k=Realforno+Plumcake+con+gocce+di+cioccolato+merendine",
+      "barcode": "4335619243040",
+      "name": "Realforno Plumcake con gocce di cioccolato",
+      "pros": [
+        "Listed in Italy on Open Food Facts (7 unique scans)."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4335619243040"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Selex+Plumcake+merendine",
+      "barcode": "8003100986689",
+      "name": "Selex Plumcake",
       "pros": [
         "Nutri-Score D on Open Food Facts.",
         "Listed in Italy on Open Food Facts (2 unique scans)."
       ],
       "rank": 7,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8003100985637"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003100986689"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Sch%C3%A4r+Carrot+Cake+merendine",
-      "barcode": "8008698047958",
-      "name": "Schär Carrot Cake",
+      "amazonLink": "https://amazon.com/s?k=Esselunga+Plum+cake+merendine",
+      "barcode": "8002330091408",
+      "name": "Esselunga Plum cake",
       "pros": [
         "Nutri-Score D on Open Food Facts.",
-        "Listed in Italy on Open Food Facts (2 unique scans).",
-        "Package size: 5 x 40 g."
+        "Listed in Italy on Open Food Facts (2 unique scans)."
       ],
       "rank": 8,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8008698047958"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002330091408"
     },
     {
       "amazonLink": "https://amazon.com/s?k=IN%27s+Plumcake+allo+yogurt+merendine",
@@ -113,17 +112,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8015854490244"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Selex+Plumcake+merendine",
-      "barcode": "8003100986689",
-      "name": "Selex Plumcake",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "Listed in Italy on Open Food Facts (2 unique scans)."
-      ],
-      "rank": 10,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8003100986689"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Consilia+Plumcake+allo+Yogurt+merendine",
       "barcode": "8000965153157",
       "name": "Consilia Plumcake allo Yogurt",
@@ -132,8 +120,31 @@
         "Listed in Italy on Open Food Facts (2 unique scans).",
         "Package size: 198 g."
       ],
-      "rank": 11,
+      "rank": 10,
       "sourceUrl": "https://world.openfoodfacts.org/product/8000965153157"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Selex+Plumcake+classico+merendine",
+      "barcode": "8003100985637",
+      "name": "Selex Plumcake classico",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 11,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003100985637"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Sch%C3%A4r+Carrot+Cake+merendine",
+      "barcode": "8008698047958",
+      "name": "Schär Carrot Cake",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Listed in Italy on Open Food Facts (2 unique scans).",
+        "Package size: 5 x 40 g."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8008698047958"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Esselunga+Plumcake+con+yogurt+merendine",
@@ -143,8 +154,19 @@
         "Nutri-Score D on Open Food Facts.",
         "Listed in Italy on Open Food Facts (2 unique scans)."
       ],
-      "rank": 12,
+      "rank": 13,
       "sourceUrl": "https://world.openfoodfacts.org/product/8002330001186"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=V%C3%A9g%C3%A9+Plumcake+integrale+merendine",
+      "barcode": "8026156010528",
+      "name": "Végé Plumcake integrale",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8026156010528"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Petite+genoise+Pan+di+spagna+rotondo+merendine",
@@ -155,7 +177,7 @@
         "Green-Score C for environmental impact.",
         "Listed in Italy on Open Food Facts (1 unique scans)."
       ],
-      "rank": 13,
+      "rank": 15,
       "sourceUrl": "https://world.openfoodfacts.org/product/8057592823373"
     },
     {
@@ -167,65 +189,19 @@
         "Listed in Italy on Open Food Facts (5 unique scans).",
         "Package size: 35g."
       ],
-      "rank": 14,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/8004905770015"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Bononia+I+classici+plum+cake+merendine",
-      "barcode": "8002285440009",
-      "name": "Bononia I classici plum cake",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
-      "rank": 15,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002285440009"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Primia+Plum+cake+merendine",
-      "barcode": "8030582015125",
-      "name": "Primia Plum cake",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
-      "rank": 16,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8030582015125"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=V%C3%A9g%C3%A9+plumcake+classico+merendine",
-      "barcode": "8026156002455",
-      "name": "Végé plumcake classico",
+      "amazonLink": "https://amazon.com/s?k=Pi%C3%B9+Buono+PlumCake+merendine",
+      "barcode": "8050847510974",
+      "name": "Più Buono PlumCake",
       "pros": [
         "Nutri-Score D on Open Food Facts.",
         "Listed in Italy on Open Food Facts (1 unique scans)."
       ],
       "rank": 17,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8026156002455"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=C%C3%A9r%C3%A9al+Plum+cake+ai+grani+antichi+merendine",
-      "barcode": "3175681291102",
-      "name": "Céréal Plum cake ai grani antichi",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
-      "rank": 18,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3175681291102"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Mangiar+Sano+Plum+cake+0%25+zuccheri+merendine",
-      "barcode": "8005647008138",
-      "name": "Mangiar Sano Plum cake 0% zuccheri",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Listed in Italy on Open Food Facts (1 unique scans)."
-      ],
-      "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8005647008138"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8050847510974"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Dolciando+Plum+Cake+con+yogurt+magro+italiano+merendine",
@@ -236,8 +212,30 @@
         "NOVA group 4: ultra-processed food.",
         "Listed in Italy on Open Food Facts (14 unique scans)."
       ],
-      "rank": 20,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596019134"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Riso+Scotti+Plumcake+merendine",
+      "barcode": "8001860210051",
+      "name": "Riso Scotti Plumcake",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "Listed in Italy on Open Food Facts (12 unique scans).",
+        "Package size: 190 g."
+      ],
+      "rank": 19,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001860210051"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Valdiporro+Plum-cake+integrale+merendine",
+      "barcode": "8002548001398",
+      "name": "Valdiporro Plum-cake integrale",
+      "pros": [
+        "Listed in Italy on Open Food Facts (2 unique scans)."
+      ],
+      "rank": 20,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002548001398"
     }
   ],
   "refreshRequested": false,

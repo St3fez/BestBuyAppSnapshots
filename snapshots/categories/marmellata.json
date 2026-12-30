@@ -5,7 +5,7 @@
   "displayQuery": "marmellata",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-25T12:12:28+00:00",
+  "lastUpdatedAt": "2026-12-30T12:53:36+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -81,16 +81,16 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8006040660152"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Coop+Buonosi+senza+zuccheri+aggiunti+marmellata",
-      "barcode": "8001120448033",
-      "name": "Coop Buonosi senza zuccheri aggiunti",
+      "amazonLink": "https://amazon.com/s?k=Rigoni+di+Asiago+Natu+Arance+marmellata",
+      "barcode": "8052575093200",
+      "name": "Rigoni di Asiago Natu Arance",
       "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score C for environmental impact."
+        "Nutri-Score C on Open Food Facts.",
+        "Green-Score A for environmental impact.",
+        "Listed in Italy on Open Food Facts (5 unique scans)."
       ],
       "rank": 7,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001120448033"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8052575093200"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Rigoni+di+Asiago+Fior+di+frutta+Arance+Amare+marmellata",
@@ -164,18 +164,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8003100010049"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Lidl+Marmellata+di+arance",
-      "barcode": "4056489495680",
-      "name": "Lidl Marmellata di arance",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "Green-Score B for environmental impact.",
-        "Listed in Italy on Open Food Facts (8 unique scans)."
-      ],
-      "rank": 14,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4056489495680"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Amo+essere+biologico+%2F+marmellata+di+arance+amare",
       "barcode": "24101400",
       "name": "Amo essere biologico / marmellata di arance amare",
@@ -184,8 +172,20 @@
         "Green-Score B for environmental impact.",
         "Listed in Italy on Open Food Facts (8 unique scans)."
       ],
-      "rank": 15,
+      "rank": 14,
       "sourceUrl": "https://world.openfoodfacts.org/product/24101400"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Lidl+Marmellata+di+arance",
+      "barcode": "4056489495680",
+      "name": "Lidl Marmellata di arance",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score B for environmental impact.",
+        "Listed in Italy on Open Food Facts (8 unique scans)."
+      ],
+      "rank": 15,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489495680"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Agrisicilia+Marmellata+di+Arancia+Rossa+di+Sicilia+I.G.P.",
@@ -224,18 +224,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8003170059702"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Rigoni+di+Asiago+Fiordifrutta+marmellata+arance+amare",
-      "barcode": "8001505002096",
-      "name": "Rigoni di Asiago Fiordifrutta marmellata arance amare",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score A+ for environmental impact."
-      ],
-      "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001505002096"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Hero+Light+Arance+amare+marmellata",
       "barcode": "8000080004341",
       "name": "Hero Light Arance amare",
@@ -244,8 +232,20 @@
         "Green-Score B for environmental impact.",
         "Listed in Italy on Open Food Facts (10 unique scans)."
       ],
-      "rank": 20,
+      "rank": 19,
       "sourceUrl": "https://world.openfoodfacts.org/product/8000080004341"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=IKEA+Marmellata+Di+Ribes+Rosso",
+      "barcode": "7315122014273",
+      "name": "IKEA Marmellata Di Ribes Rosso",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score C for environmental impact.",
+        "Listed in Italy on Open Food Facts (7 unique scans)."
+      ],
+      "rank": 20,
+      "sourceUrl": "https://world.openfoodfacts.org/product/7315122014273"
     }
   ],
   "refreshRequested": false,

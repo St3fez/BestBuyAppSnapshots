@@ -5,7 +5,7 @@
   "displayQuery": "fagioli",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-26T11:39:42+00:00",
+  "lastUpdatedAt": "2026-12-30T12:49:05+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -33,15 +33,27 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/20166090"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Bonduelle+Fagioli+rossi",
+      "barcode": "3083680009508",
+      "name": "Bonduelle Fagioli rossi",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3083680009508"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Freshona+Fagioli+Bianchi+Di+Spagna",
       "barcode": "20166069",
       "name": "Freshona Fagioli Bianchi Di Spagna",
       "pros": [
-        "Nutri-Score B on Open Food Facts.",
+        "Nutri-Score D on Open Food Facts.",
         "NOVA group 3: processed food.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 3,
+      "rank": 4,
       "sourceUrl": "https://world.openfoodfacts.org/product/20166069"
     }
   ],

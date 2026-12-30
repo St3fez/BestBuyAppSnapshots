@@ -5,7 +5,7 @@
   "displayQuery": "legumi in scatola",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-26T11:39:55+00:00",
+  "lastUpdatedAt": "2026-12-30T12:49:21+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -21,18 +21,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489467595"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=borlotti+cirio+legumi+in+scatola",
-      "barcode": "8000320030055",
-      "name": "borlotti cirio",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Green-Score B for environmental impact."
-      ],
-      "rank": 2,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8000320030055"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+Fagioli+rossi+legumi+in+scatola",
       "barcode": "3560070439140",
       "name": "CARREFOUR FRANCE Fagioli rossi",
@@ -41,8 +29,20 @@
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 3,
+      "rank": 2,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560070439140"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Freshona+Ceci+legumi+in+scatola",
+      "barcode": "4335619378452",
+      "name": "Freshona Ceci",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4335619378452"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Bud+Power+Srl+Fagioli+alla+Bud+Spencer+con+fagioli+neri+Tex+Mex+legumi+in+scatola",
@@ -93,6 +93,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8009004908246"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Fagioli+Bianchi+legumi+in+scatola",
+      "barcode": "3560071257125",
+      "name": "Carrefour Fagioli Bianchi",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 8,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071257125"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Conad+Ceci+biologici+legumi+in+scatola",
       "barcode": "8003170067943",
       "name": "Conad Ceci biologici",
@@ -101,20 +113,20 @@
         "NOVA group 3: processed food.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 8,
+      "rank": 9,
       "sourceUrl": "https://world.openfoodfacts.org/product/8003170067943"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Alce+nero+Fagiolini+cannellini+legumi+lessati+legumi+in+scatola",
-      "barcode": "8009004908451",
-      "name": "Alce nero Fagiolini cannellini legumi lessati",
+      "amazonLink": "https://amazon.com/s?k=Alce+nero+Borlotti+Bohnen+legumi+in+scatola",
+      "barcode": "8009004809536",
+      "name": "Alce nero Borlotti Bohnen",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 3: processed food.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 9,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8009004908451"
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8009004809536"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Carrefour+Fagiolini+legumi+in+scatola",
@@ -125,7 +137,7 @@
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 10,
+      "rank": 11,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560070334940"
     },
     {
@@ -137,7 +149,7 @@
         "NOVA group 3: processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 11,
+      "rank": 12,
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489228561"
     },
     {
@@ -149,8 +161,32 @@
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 12,
+      "rank": 13,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596014825"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Conserve+Italia+Piselli+italiani+piccoli+legumi+in+scatola",
+      "barcode": "8001440001338",
+      "name": "Conserve Italia Piselli italiani piccoli",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001440001338"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Delizie+dal+sole+Piselli+fini+legumi+in+scatola",
+      "barcode": "8017596013996",
+      "name": "Delizie dal sole Piselli fini",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 15,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596013996"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Bonduelle+Il+tuo+tocco+di+soia+edamame+legumi+in+scatola",
@@ -161,8 +197,20 @@
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 13,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/3083681079647"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Coop+Fagioli+Borlotti+legumi+in+scatola",
+      "barcode": "8001120909916",
+      "name": "Coop Fagioli Borlotti",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 17,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001120909916"
     },
     {
       "amazonLink": "https://amazon.com/s?k=H+J+Heinz+Foods+UK+Ltd+BEANZ+legumi+in+scatola",
@@ -173,20 +221,8 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 14,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/5000157024671"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Delizie+dal+sole+CECI+legumi+in+scatola",
-      "barcode": "8017596014832",
-      "name": "Delizie dal sole CECI",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score B for environmental impact."
-      ],
-      "rank": 15,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8017596014832"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Delizie+Sole+Fagioli+Borlotti+legumi+in+scatola",
@@ -197,56 +233,20 @@
         "NOVA group 3: processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 16,
+      "rank": 19,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596014818"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Coop+Ceci+biologici+legumi+in+scatola",
-      "barcode": "8001120600448",
-      "name": "Coop Ceci biologici",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score A+ for environmental impact."
-      ],
-      "rank": 17,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001120600448"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Coop+Lenticchie+legumi+in+scatola",
-      "barcode": "8001120859440",
-      "name": "Coop Lenticchie",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score A for environmental impact."
-      ],
-      "rank": 18,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8001120859440"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Bonduelle+Ceci+1%2F2+vapore+legumi+in+scatola",
-      "barcode": "3083681003949",
-      "name": "Bonduelle Ceci 1/2 vapore",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score B for environmental impact."
-      ],
-      "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3083681003949"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Lidl+Cannellini+legumi+in+scatola",
-      "barcode": "4056489524519",
-      "name": "Lidl Cannellini",
+      "amazonLink": "https://amazon.com/s?k=Delizie+dal+sole+CECI+legumi+in+scatola",
+      "barcode": "8017596014832",
+      "name": "Delizie dal sole CECI",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 3: processed food.",
         "Green-Score B for environmental impact."
       ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4056489524519"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596014832"
     }
   ],
   "refreshRequested": false,

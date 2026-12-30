@@ -5,7 +5,7 @@
   "displayQuery": "pane",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-25T12:10:55+00:00",
+  "lastUpdatedAt": "2026-12-30T12:51:42+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -57,18 +57,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/7300400117975"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Carrefour+Pane+azzimo",
-      "barcode": "3560070218196",
-      "name": "Carrefour Pane azzimo",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Listed in Italy on Open Food Facts (3 unique scans)."
-      ],
-      "rank": 5,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3560070218196"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Carrefour+BIO+Fette+biscottate+con+frumento+integrale+Senza+zuccheri%2A+e+senza+sale+aggiunti+pane",
       "barcode": "3560071433277",
       "name": "Carrefour BIO Fette biscottate con frumento integrale Senza zuccheri* e senza sale aggiunti",
@@ -77,8 +65,20 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 6,
+      "rank": 5,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560071433277"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Crunchy+Toasts+Segale+integrale+pane",
+      "barcode": "3560071097011",
+      "name": "Carrefour Crunchy Toasts Segale integrale",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A+ for environmental impact."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071097011"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Tastino+Fette+croccanti+con+sesamo+pane",
@@ -93,6 +93,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/20006167"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=DailyBread+Pane+di+segale",
+      "barcode": "8032998903300",
+      "name": "DailyBread Pane di segale",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 8,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8032998903300"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Misura+dolcesenza+pane",
       "barcode": "8002590043155",
       "name": "Misura dolcesenza",
@@ -101,20 +113,8 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 8,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002590043155"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=ALIMENTOS+POLAR+COMERCIAL+C.A.+Pan+Maispaniermehl+pane",
-      "barcode": "7591002000547",
-      "name": "ALIMENTOS POLAR COMERCIAL C.A. Pan Maispaniermehl",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "Green-Score A for environmental impact.",
-        "Widely scanned in Italy on Open Food Facts (38 unique scans)."
-      ],
       "rank": 9,
-      "sourceUrl": "https://world.openfoodfacts.org/product/7591002000547"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002590043155"
     },
     {
       "amazonLink": "https://amazon.com/s?k=MISURA+Fette+biscottate+pane",
@@ -129,6 +129,30 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8002590043148"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Mulino+Bianco+Gran+bauletto+integrale+e+noci+pane",
+      "barcode": "8076809584074",
+      "name": "Mulino Bianco Gran bauletto integrale e noci",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 11,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8076809584074"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Zonnomo+Vegan+Tortilla+Wrap+pane",
+      "barcode": "4056489978213",
+      "name": "Zonnomo Vegan Tortilla Wrap",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Widely scanned in Italy on Open Food Facts (65 unique scans)."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489978213"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Mulino+Bianco+Pan+Bauletto+Bianco+pane",
       "barcode": "8076809504720",
       "name": "Mulino Bianco Pan Bauletto Bianco",
@@ -137,8 +161,20 @@
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 11,
+      "rank": 13,
       "sourceUrl": "https://world.openfoodfacts.org/product/8076809504720"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=essa+Sesame+%26+Sea+Salt+pane",
+      "barcode": "7300400111119",
+      "name": "essa Sesame & Sea Salt",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/7300400111119"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Carrefour+Original+Pane+tostato",
@@ -149,32 +185,8 @@
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 12,
+      "rank": 15,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560070737079"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Mulino+Bianco+Fiori+d%27acqua+pane",
-      "barcode": "8076809520003",
-      "name": "Mulino Bianco Fiori d'acqua",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score A for environmental impact."
-      ],
-      "rank": 13,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8076809520003"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Barilla+Fette+biscottate+Dorate+315+gr+pane",
-      "barcode": "8076809512060",
-      "name": "Barilla Fette biscottate Dorate 315 gr",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score A for environmental impact."
-      ],
-      "rank": 14,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8076809512060"
     },
     {
       "amazonLink": "https://amazon.com/s?k=GranBaule+Gran+bauletto+rustico+pane",
@@ -185,20 +197,20 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 15,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/8076809568357"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Daily+Bread+Pane+cereali+con+semi+di+lino+e+semi+di+girasole",
-      "barcode": "8032998903973",
-      "name": "Daily Bread Pane cereali con semi di lino e semi di girasole",
+      "amazonLink": "https://amazon.com/s?k=Mestemacher+High+Protein+Eiwei%C3%9Fbrot+pane",
+      "barcode": "4000446011376",
+      "name": "Mestemacher High Protein Eiweißbrot",
       "pros": [
-        "Nutri-Score B on Open Food Facts.",
+        "Nutri-Score A on Open Food Facts.",
         "NOVA group 4: ultra-processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 16,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8032998903973"
+      "rank": 17,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4000446011376"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Sch%C3%A4r+Maestro+essentiel+pane",
@@ -209,32 +221,20 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 17,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/8008698040782"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=LIDL+High+Protein+Wraps+pane",
+      "amazonLink": "https://amazon.com/s?k=Lidl+High+Protein+Wraps+pane",
       "barcode": "4056489983507",
-      "name": "LIDL High Protein Wraps",
+      "name": "Lidl High Protein Wraps",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 4: ultra-processed food.",
         "Widely scanned in Italy on Open Food Facts (235 unique scans)."
       ],
-      "rank": 18,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4056489983507"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+Grissini+con+olio+extra+vergine+d%27oliva+10g%2A+pane",
-      "barcode": "3560070420148",
-      "name": "CARREFOUR FRANCE Grissini con olio extra vergine d'oliva 10g*",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score A+ for environmental impact."
-      ],
       "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3560070420148"
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489983507"
     },
     {
       "amazonLink": "https://amazon.com/s?k=GrissinBon+Le+Fresche+Biscottate+Integrali+pane",
