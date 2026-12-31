@@ -5,21 +5,9 @@
   "displayQuery": "prosciutto cotto",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-26T11:44:30+00:00",
+  "lastUpdatedAt": "2026-12-31T13:06:09+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
-    {
-      "amazonLink": "https://amazon.com/s?k=Esselunga+Prosciutto+cotto+di+alta+qualit%C3%A0",
-      "barcode": "8002330007331",
-      "name": "Esselunga Prosciutto cotto di alta qualità",
-      "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "Green-Score F for environmental impact.",
-        "Listed in Italy on Open Food Facts (2 unique scans)."
-      ],
-      "rank": 1,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002330007331"
-    },
     {
       "amazonLink": "https://amazon.com/s?k=MD+Prosciutto+cotto+alta+qualit%C3%A0+affumicato",
       "barcode": "8019730089935",
@@ -29,7 +17,7 @@
         "Green-Score F for environmental impact.",
         "Listed in Italy on Open Food Facts (2 unique scans)."
       ],
-      "rank": 2,
+      "rank": 1,
       "sourceUrl": "https://world.openfoodfacts.org/product/8019730089935"
     },
     {
@@ -41,7 +29,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score E for environmental impact."
       ],
-      "rank": 3,
+      "rank": 2,
       "sourceUrl": "https://world.openfoodfacts.org/product/8007141516836"
     },
     {
@@ -53,8 +41,20 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score E for environmental impact."
       ],
-      "rank": 4,
+      "rank": 3,
       "sourceUrl": "https://world.openfoodfacts.org/product/20971496"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Piacersi+CONAD+Prosciutto+Cotto+Alta+Qualit%C3%A0",
+      "barcode": "8003170035225",
+      "name": "Piacersi CONAD Prosciutto Cotto Alta Qualità",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "Green-Score F for environmental impact.",
+        "Listed in Italy on Open Food Facts (5 unique scans)."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8003170035225"
     },
     {
       "amazonLink": "https://amazon.com/s?k=AIA+Aequilibrium+cottomagro+prosciutto+cotto",
@@ -69,18 +69,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8008110034665"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Piacersi+CONAD+Prosciutto+Cotto+Alta+Qualit%C3%A0",
-      "barcode": "8003170035225",
-      "name": "Piacersi CONAD Prosciutto Cotto Alta Qualità",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "Green-Score F for environmental impact.",
-        "Listed in Italy on Open Food Facts (5 unique scans)."
-      ],
-      "rank": 6,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8003170035225"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=ROVAGNATI+Prosciutto+Cotto",
       "barcode": "8007141519998",
       "name": "ROVAGNATI Prosciutto Cotto",
@@ -89,8 +77,20 @@
         "Green-Score E for environmental impact.",
         "Listed in Italy on Open Food Facts (3 unique scans)."
       ],
-      "rank": 7,
+      "rank": 6,
       "sourceUrl": "https://world.openfoodfacts.org/product/8007141519998"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Rovagnati+Prosciutto+cotto+alta+qualit%C3%A0",
+      "barcode": "8007141520376",
+      "name": "Rovagnati Prosciutto cotto alta qualità",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "Green-Score F for environmental impact.",
+        "Listed in Italy on Open Food Facts (3 unique scans)."
+      ],
+      "rank": 7,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8007141520376"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Negroni+Prosciutto+cotto+alta+qualit%C3%A0",
@@ -129,40 +129,26 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596126849"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Motta+Barlassina+prosciutto+cotto+praga",
-      "barcode": "8006429107803",
-      "name": "Motta Barlassina prosciutto cotto praga",
+      "amazonLink": "https://amazon.com/s?k=Aldi+Prosciutto+Cotto+Light",
+      "barcode": "4099200853796",
+      "name": "Aldi Prosciutto Cotto Light",
       "pros": [
-        "Green-Score E for environmental impact.",
-        "Listed in Italy on Open Food Facts (1 unique scans).",
-        "Package size: 150 g."
+        "Green-Score F for environmental impact.",
+        "Listed in Italy on Open Food Facts (3 unique scans)."
       ],
       "rank": 11,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8006429107803"
+      "sourceUrl": "https://world.openfoodfacts.org/product/4099200853796"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Pedrazzoli+PROSCIUTTO+COTTO+ITALIANO",
-      "barcode": "8020819009645",
-      "name": "Pedrazzoli PROSCIUTTO COTTO ITALIANO",
+      "amazonLink": "https://amazon.com/s?k=Il+Tagliere+Del+Re+Prosciutto+cotto+light",
+      "barcode": "4061464008496",
+      "name": "Il Tagliere Del Re Prosciutto cotto light",
       "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score D for environmental impact."
+        "Green-Score F for environmental impact.",
+        "Listed in Italy on Open Food Facts (2 unique scans)."
       ],
       "rank": 12,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8020819009645"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Rovagnati+Gran+cotto+snello+prosciutto+cotto",
-      "barcode": "8007141520314",
-      "name": "Rovagnati Gran cotto snello",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score D for environmental impact."
-      ],
-      "rank": 13,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8007141520314"
+      "sourceUrl": "https://world.openfoodfacts.org/product/4061464008496"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Citterio+Prosciutto+Cotto+%28Sofficette%29",
@@ -173,8 +159,20 @@
         "NOVA group 3: processed food.",
         "Green-Score F for environmental impact."
       ],
-      "rank": 14,
+      "rank": 13,
       "sourceUrl": "https://world.openfoodfacts.org/product/80551010"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Parmacotto+Prosciutto+cotto",
+      "barcode": "8012698018009",
+      "name": "Parmacotto Prosciutto cotto",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "Green-Score F for environmental impact.",
+        "Listed in Italy on Open Food Facts (5 unique scans)."
+      ],
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8012698018009"
     },
     {
       "amazonLink": "https://amazon.com/s?k=MD+prosciutto+cotto",
@@ -213,18 +211,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/80415985"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=LiberaMente+GranTerre+Prosciutto+cotto+di+alta+qualit%C3%A0+magro",
-      "barcode": "8004225044360",
-      "name": "LiberaMente GranTerre Prosciutto cotto di alta qualità magro",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score F for environmental impact."
-      ],
-      "rank": 18,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8004225044360"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Dal+Salumiere+Prosciutto+Cotto+Alta+Qualit%C3%A0+%28Sgrassato%29",
       "barcode": "4056489161028",
       "name": "Dal Salumiere Prosciutto Cotto Alta Qualità (Sgrassato)",
@@ -233,20 +219,32 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score F for environmental impact."
       ],
-      "rank": 19,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489161028"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Eurospin+Burgheroni+prosciutto+cotto",
-      "barcode": "8017596062550",
-      "name": "Eurospin Burgheroni prosciutto cotto",
+      "amazonLink": "https://amazon.com/s?k=LiberaMente+GranTerre+Prosciutto+cotto+di+alta+qualit%C3%A0+magro",
+      "barcode": "8004225044360",
+      "name": "LiberaMente GranTerre Prosciutto cotto di alta qualità magro",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score F for environmental impact."
+      ],
+      "rank": 19,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8004225044360"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Lidl+Prosciutto+cotto+arrosto+alle+erbe",
+      "barcode": "4056489721796",
+      "name": "Lidl Prosciutto cotto arrosto alle erbe",
       "pros": [
         "Nutri-Score D on Open Food Facts.",
-        "Green-Score E for environmental impact.",
-        "Listed in Italy on Open Food Facts (2 unique scans)."
+        "Green-Score F for environmental impact.",
+        "Listed in Italy on Open Food Facts (3 unique scans)."
       ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8017596062550"
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489721796"
     }
   ],
   "refreshRequested": false,

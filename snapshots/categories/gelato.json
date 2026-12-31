@@ -5,9 +5,21 @@
   "displayQuery": "gelato",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-26T11:45:48+00:00",
+  "lastUpdatedAt": "2026-12-31T13:07:54+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
+    {
+      "amazonLink": "https://amazon.com/s?k=Kinder+Buenos+Coppa+di+Gelato",
+      "barcode": "8000500467145",
+      "name": "Kinder Buenos Coppa di Gelato",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 1,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8000500467145"
+    },
     {
       "amazonLink": "https://amazon.com/s?k=Nestl%C3%A9+Panna+e+pistacchi+dell%E2%80%99Anatolia+gelato",
       "barcode": "5900130036335",
@@ -17,32 +29,44 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 1,
+      "rank": 2,
       "sourceUrl": "https://world.openfoodfacts.org/product/5900130036335"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Mars+Ice+Cream+gelato",
-      "barcode": "5000159541435",
-      "name": "Mars Ice Cream",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score E for environmental impact."
-      ],
-      "rank": 2,
-      "sourceUrl": "https://world.openfoodfacts.org/product/5000159541435"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Kinder+Bueno+Cono+gelato+Classic+confezione+da+4",
-      "barcode": "8000500384664",
-      "name": "Kinder Bueno Cono gelato Classic confezione da 4",
+      "amazonLink": "https://amazon.com/s?k=H%C3%A4agen-Dazs+Favorite+Selection+Mini+Cups+gelato",
+      "barcode": "3415581571110",
+      "name": "Häagen-Dazs Favorite Selection Mini Cups",
       "pros": [
         "Nutri-Score E on Open Food Facts.",
         "NOVA group 4: ultra-processed food.",
-        "Green-Score B for environmental impact."
+        "Green-Score A for environmental impact."
       ],
       "rank": 3,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8000500384664"
+      "sourceUrl": "https://world.openfoodfacts.org/product/3415581571110"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Magnum+La-Pistache+Signature+gelato",
+      "barcode": "8721274812831",
+      "name": "Magnum La-Pistache Signature",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8721274812831"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Sammontana+Gruvi+Pistacchio+gelato",
+      "barcode": "8005840008928",
+      "name": "Sammontana Gruvi Pistacchio",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8005840008928"
     }
   ],
   "refreshRequested": false,

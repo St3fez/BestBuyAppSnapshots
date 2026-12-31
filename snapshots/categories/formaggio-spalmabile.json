@@ -5,7 +5,7 @@
   "displayQuery": "formaggio spalmabile",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-26T11:43:04+00:00",
+  "lastUpdatedAt": "2026-12-31T13:05:33+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -33,28 +33,28 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/20692285"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Mila+Skyr+al+lampone+formaggio+spalmabile",
-      "barcode": "80480273",
-      "name": "Mila Skyr al lampone",
+      "amazonLink": "https://amazon.com/s?k=Coop+Skyr+bianco+formaggio+spalmabile",
+      "barcode": "8001120768070",
+      "name": "Coop Skyr bianco",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
+        "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
       "rank": 3,
-      "sourceUrl": "https://world.openfoodfacts.org/product/80480273"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001120768070"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Philadelphia+Light+formaggio+spalmabile",
-      "barcode": "7622210669223",
-      "name": "Philadelphia Light",
+      "amazonLink": "https://amazon.com/s?k=Danone+Skyr+formaggio+spalmabile",
+      "barcode": "8410500031633",
+      "name": "Danone Skyr",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
+        "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
       "rank": 4,
-      "sourceUrl": "https://world.openfoodfacts.org/product/7622210669223"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8410500031633"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Protein+naturella+formaggio+spalmabile",
@@ -81,18 +81,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/4019300161768"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Milk+Formaggio+fresco+formaggio+spalmabile",
-      "barcode": "8034066600043",
-      "name": "Milk Formaggio fresco",
-      "pros": [
-        "Nutri-Score B on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score D for environmental impact."
-      ],
-      "rank": 7,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8034066600043"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Granarolo+Ricottine+formaggio+spalmabile",
       "barcode": "8002670005738",
       "name": "Granarolo Ricottine",
@@ -101,7 +89,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 8,
+      "rank": 7,
       "sourceUrl": "https://world.openfoodfacts.org/product/8002670005738"
     },
     {
@@ -113,7 +101,7 @@
         "NOVA group 3: processed food.",
         "Green-Score E for environmental impact."
       ],
-      "rank": 9,
+      "rank": 8,
       "sourceUrl": "https://world.openfoodfacts.org/product/3272770003148"
     },
     {
@@ -125,7 +113,7 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 10,
+      "rank": 9,
       "sourceUrl": "https://world.openfoodfacts.org/product/8000430030129"
     },
     {
@@ -137,8 +125,20 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score C for environmental impact."
       ],
-      "rank": 11,
+      "rank": 10,
       "sourceUrl": "https://world.openfoodfacts.org/product/7622210780751"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Prealpi+Quick+formaggio+spalmabile",
+      "barcode": "80179115",
+      "name": "Prealpi Quick",
+      "pros": [
+        "NOVA group 3: processed food.",
+        "Green-Score D for environmental impact.",
+        "Listed in Italy on Open Food Facts (5 unique scans)."
+      ],
+      "rank": 11,
+      "sourceUrl": "https://world.openfoodfacts.org/product/80179115"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Zanetti+Mascarpone+Italiano+formaggio+spalmabile",
@@ -165,6 +165,30 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/4019300155491"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Eurospin+Mascarpone+cremoso+formaggio+spalmabile",
+      "barcode": "8017596006752",
+      "name": "Eurospin Mascarpone cremoso",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8017596006752"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Philadelphia+Lightest+formaggio+spalmabile",
+      "barcode": "7622201693930",
+      "name": "Philadelphia Lightest",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 15,
+      "sourceUrl": "https://world.openfoodfacts.org/product/7622201693930"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Mondelez+Schweiz+GmbH+Queso+Crema+Philadelphia+Original+formaggio+spalmabile",
       "barcode": "7622300441937",
       "name": "Mondelez Schweiz GmbH Queso Crema Philadelphia Original",
@@ -173,7 +197,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 14,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/7622300441937"
     },
     {
@@ -185,7 +209,7 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 15,
+      "rank": 17,
       "sourceUrl": "https://world.openfoodfacts.org/product/8000430030136"
     },
     {
@@ -197,7 +221,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 16,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/8003170050563"
     },
     {
@@ -209,7 +233,7 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 17,
+      "rank": 19,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596005380"
     },
     {
@@ -221,32 +245,8 @@
         "NOVA group 3: processed food.",
         "Green-Score D for environmental impact."
       ],
-      "rank": 18,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8002670002010"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Naturella+Light+formaggio+spalmabile",
-      "barcode": "4019300051311",
-      "name": "Naturella Light",
-      "pros": [
-        "Nutri-Score C on Open Food Facts.",
-        "NOVA group 4: ultra-processed food.",
-        "Green-Score D for environmental impact."
-      ],
-      "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4019300051311"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Milbona+Mascarpone+Senza+Lattosio+formaggio+spalmabile",
-      "barcode": "4056489098607",
-      "name": "Milbona Mascarpone Senza Lattosio",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score D for environmental impact."
-      ],
       "rank": 20,
-      "sourceUrl": "https://world.openfoodfacts.org/product/4056489098607"
+      "sourceUrl": "https://world.openfoodfacts.org/product/8002670002010"
     }
   ],
   "refreshRequested": false,

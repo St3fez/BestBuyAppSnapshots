@@ -1,21 +1,143 @@
 {
   "cached": true,
   "categoryKey": "riso-basmati",
-  "channelTitle": null,
+  "channelTitle": "Open Food Facts",
   "displayQuery": "riso basmati",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-27T11:46:05+00:00",
+  "lastUpdatedAt": "2026-12-31T13:02:49+00:00",
   "message": "Downloaded snapshot ready.",
-  "products": [],
+  "products": [
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Riso+BASMATI+Integrale",
+      "barcode": "3560071254179",
+      "name": "Carrefour Riso BASMATI Integrale",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 1,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071254179"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Riso+BASMATI+BIO",
+      "barcode": "3560070393619",
+      "name": "Carrefour Riso BASMATI BIO",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560070393619"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Golden+Sun+Basmati+Reis+riso+basmati",
+      "barcode": "20073763",
+      "name": "Golden Sun Basmati Reis",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 3,
+      "sourceUrl": "https://world.openfoodfacts.org/product/20073763"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Worldwide+Foods+Micro+Basmati+riso+basmati",
+      "barcode": "4088600157924",
+      "name": "Worldwide Foods Micro Basmati",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4088600157924"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Veetee+Basmati+Rice+riso+basmati",
+      "barcode": "5016805010156",
+      "name": "Veetee Basmati Rice",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score E for environmental impact."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/5016805010156"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Tilda+Limited+Tilda+Genuine+goodness+riso+basmati+Lime+e+coriandolo",
+      "barcode": "5011157888163",
+      "name": "Tilda Limited Tilda Genuine goodness riso basmati Lime e coriandolo",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/5011157888163"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+BASMATI+Semilavorato+riso+basmati",
+      "barcode": "3560071230685",
+      "name": "Carrefour BASMATI Semilavorato",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 7,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071230685"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Riso+BASMATI",
+      "barcode": "3560071272555",
+      "name": "Carrefour Riso BASMATI",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 8,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071272555"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Basmati+riso+basmati",
+      "barcode": "3560070837984",
+      "name": "Carrefour Basmati",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 9,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560070837984"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Basmati+del+PUNJAB+riso+basmati",
+      "barcode": "3560071053345",
+      "name": "Carrefour Basmati del PUNJAB",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score E for environmental impact."
+      ],
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071053345"
+    }
+  ],
   "refreshRequested": false,
   "sourceSignals": [
-    "official consumer source"
+    "open product database",
+    "Open Food Facts"
   ],
   "stale": false,
-  "status": "missing",
+  "status": "ready",
   "success": true,
-  "trustedSourceSummary": null,
-  "videoSource": null,
-  "videoUrl": null
+  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+  "videoSource": "Open Food Facts: riso basmati",
+  "videoUrl": "https://world.openfoodfacts.org/category/basmati-rices"
 }
