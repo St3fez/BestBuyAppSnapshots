@@ -5,7 +5,7 @@
   "displayQuery": "succhi di frutta",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-27T11:47:32+00:00",
+  "lastUpdatedAt": "2027-01-01T13:39:42+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -21,6 +21,18 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/20019907"
     },
     {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+100%25+succo+POMPELMO+ROSA+succhi+di+frutta",
+      "barcode": "3560070823277",
+      "name": "Carrefour 100% succo POMPELMO ROSA",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 2,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560070823277"
+    },
+    {
       "amazonLink": "https://amazon.com/s?k=Carrefour+100%25+succo+SUCCO+DI+MELA+succhi+di+frutta",
       "barcode": "3560070820597",
       "name": "Carrefour 100% succo SUCCO DI MELA",
@@ -29,20 +41,56 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 2,
+      "rank": 3,
       "sourceUrl": "https://world.openfoodfacts.org/product/3560070820597"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Auchan+Bio+Avoine+Bio+succhi+di+frutta",
-      "barcode": "3596710354238",
-      "name": "Auchan Bio Avoine Bio",
+      "amazonLink": "https://amazon.com/s?k=Solevita+succo+di+mela+succhi+di+frutta",
+      "barcode": "4056489126652",
+      "name": "Solevita succo di mela",
       "pros": [
         "Nutri-Score C on Open Food Facts.",
-        "NOVA group 3: processed food.",
-        "Green-Score A for environmental impact."
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score B for environmental impact."
       ],
-      "rank": 3,
-      "sourceUrl": "https://world.openfoodfacts.org/product/3596710354238"
+      "rank": 4,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489126652"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Solevita+Succo+d%27arancia+da+concentrato+succhi+di+frutta",
+      "barcode": "4056489939887",
+      "name": "Solevita Succo d'arancia da concentrato",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 5,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489939887"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Lidl+Shot+de+gingembre+bio+succhi+di+frutta",
+      "barcode": "4056489028109",
+      "name": "Lidl Shot de gingembre bio",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 6,
+      "sourceUrl": "https://world.openfoodfacts.org/product/4056489028109"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Skipper+Arancia+senza+zuccheri+aggiunti+succhi+di+frutta",
+      "barcode": "8000340473450",
+      "name": "Skipper Arancia senza zuccheri aggiunti",
+      "pros": [
+        "Nutri-Score B on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 7,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8000340473450"
     },
     {
       "amazonLink": "https://amazon.com/s?k=Tropicana+multivitaminico+succhi+di+frutta",
@@ -53,19 +101,163 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score E for environmental impact."
       ],
-      "rank": 4,
+      "rank": 8,
       "sourceUrl": "https://world.openfoodfacts.org/product/3502110003201"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Ace+yoga+succhi+di+frutta",
+      "barcode": "8001440136177",
+      "name": "Ace yoga",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "Green-Score E for environmental impact.",
+        "Listed in Italy on Open Food Facts (14 unique scans)."
+      ],
+      "rank": 9,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001440136177"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Skipper+Succo+Arancia+succhi+di+frutta",
+      "barcode": "8000340473696",
+      "name": "Skipper Succo Arancia",
+      "pros": [
+        "Green-Score D for environmental impact.",
+        "Listed in Italy on Open Food Facts (12 unique scans)."
+      ],
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8000340473696"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Pfanner+Succo+Zero+succhi+di+frutta",
+      "barcode": "90426704",
+      "name": "Pfanner Succo Zero",
+      "pros": [
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score E for environmental impact.",
+        "Listed in Italy on Open Food Facts (12 unique scans)."
+      ],
+      "rank": 11,
+      "sourceUrl": "https://world.openfoodfacts.org/product/90426704"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=San+Benedetto+Succoso+ACE+succhi+di+frutta",
+      "barcode": "8001620015612",
+      "name": "San Benedetto Succoso ACE",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 12,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001620015612"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Rauch+Bravo+arancia+rossa+succhi+di+frutta",
+      "barcode": "9008700230582",
+      "name": "Rauch Bravo arancia rossa",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 13,
+      "sourceUrl": "https://world.openfoodfacts.org/product/9008700230582"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Yoga+ACE+ZERO+succhi+di+frutta",
+      "barcode": "8001440136986",
+      "name": "Yoga ACE ZERO",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score E for environmental impact."
+      ],
+      "rank": 14,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8001440136986"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Pfanner+B%2BC%2BE+Frutti+di+Bosco+succhi+di+frutta",
+      "barcode": "9006900014001",
+      "name": "Pfanner B+C+E Frutti di Bosco",
+      "pros": [
+        "Nutri-Score E on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score D for environmental impact."
+      ],
+      "rank": 15,
+      "sourceUrl": "https://world.openfoodfacts.org/product/9006900014001"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+100%25+succo+mela+succhi+di+frutta",
+      "barcode": "3560070275267",
+      "name": "Carrefour 100% succo mela",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 16,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560070275267"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+100%25+Succo+Arancia+Senza+polpa+succhi+di+frutta",
+      "barcode": "3560070820542",
+      "name": "Carrefour 100% Succo Arancia Senza polpa",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 17,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560070820542"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+Succo+di+mela+succhi+di+frutta",
+      "barcode": "3560071258900",
+      "name": "Carrefour Succo di mela",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 18,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071258900"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+100%25+succo+succo+d%27arancia+senza+polpa+succhi+di+frutta",
+      "barcode": "3560070823246",
+      "name": "Carrefour 100% succo succo d'arancia senza polpa",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 19,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560070823246"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Carrefour+100%25+succo+MELA+MANGO+succhi+di+frutta",
+      "barcode": "3560070823260",
+      "name": "Carrefour 100% succo MELA MANGO",
+      "pros": [
+        "Nutri-Score C on Open Food Facts.",
+        "NOVA group 1: unprocessed or minimally processed.",
+        "Green-Score C for environmental impact."
+      ],
+      "rank": 20,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560070823260"
     }
   ],
   "refreshRequested": false,
   "sourceSignals": [
     "open product database",
-    "Open Food Facts"
+    "Open Food Facts",
+    "Il Salvagente"
   ],
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Products listed worldwide were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test.",
+  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente) but did not contain an explicit product list for this category.",
   "videoSource": "Open Food Facts: succhi di frutta",
   "videoUrl": "https://world.openfoodfacts.org/category/fruit-juices"
 }

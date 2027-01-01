@@ -5,7 +5,7 @@
   "displayQuery": "passata",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-28T14:12:13+00:00",
+  "lastUpdatedAt": "2027-01-01T13:38:02+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -117,28 +117,16 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/8009004800113"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Alce+nero+Passata+vellutata",
-      "barcode": "8009004814042",
-      "name": "Alce nero Passata vellutata",
-      "pros": [
-        "Nutri-Score A on Open Food Facts.",
-        "NOVA group 1: unprocessed or minimally processed.",
-        "Green-Score A+ for environmental impact."
-      ],
-      "rank": 10,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8009004814042"
-    },
-    {
-      "amazonLink": "https://amazon.com/s?k=Baresa+Tomato+Passata",
-      "barcode": "20163419",
-      "name": "Baresa Tomato Passata",
+      "amazonLink": "https://amazon.com/s?k=Rosso+Gargano+Passata+di+Puglia",
+      "barcode": "8033837720720",
+      "name": "Rosso Gargano Passata di Puglia",
       "pros": [
         "Nutri-Score A on Open Food Facts.",
         "NOVA group 3: processed food.",
-        "Green-Score A for environmental impact."
+        "Green-Score A+ for environmental impact."
       ],
-      "rank": 11,
-      "sourceUrl": "https://world.openfoodfacts.org/product/20163419"
+      "rank": 10,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8033837720720"
     },
     {
       "amazonLink": "https://amazon.com/s?k=De+Cecco+Passata+Classica",
@@ -149,7 +137,7 @@
         "NOVA group 3: processed food.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 12,
+      "rank": 11,
       "sourceUrl": "https://world.openfoodfacts.org/product/8001250009852"
     },
     {
@@ -161,7 +149,7 @@
         "NOVA group 3: processed food.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 13,
+      "rank": 12,
       "sourceUrl": "https://world.openfoodfacts.org/product/8003496004073"
     },
     {
@@ -173,7 +161,7 @@
         "NOVA group 1: unprocessed or minimally processed.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 14,
+      "rank": 13,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017356001041"
     },
     {
@@ -185,7 +173,7 @@
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 15,
+      "rank": 14,
       "sourceUrl": "https://world.openfoodfacts.org/product/8017596005359"
     },
     {
@@ -197,7 +185,7 @@
         "Green-Score A for environmental impact.",
         "Listed in Italy on Open Food Facts (12 unique scans)."
       ],
-      "rank": 16,
+      "rank": 15,
       "sourceUrl": "https://world.openfoodfacts.org/product/8008825012538"
     },
     {
@@ -209,7 +197,7 @@
         "NOVA group 3: processed food.",
         "Green-Score A+ for environmental impact."
       ],
-      "rank": 17,
+      "rank": 16,
       "sourceUrl": "https://world.openfoodfacts.org/product/8001120751300"
     },
     {
@@ -221,7 +209,7 @@
         "Green-Score A for environmental impact.",
         "Listed in Italy on Open Food Facts (6 unique scans)."
       ],
-      "rank": 18,
+      "rank": 17,
       "sourceUrl": "https://world.openfoodfacts.org/product/80037859"
     },
     {
@@ -233,7 +221,7 @@
         "NOVA group 3: processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 19,
+      "rank": 18,
       "sourceUrl": "https://world.openfoodfacts.org/product/8032817246526"
     },
     {
@@ -245,8 +233,20 @@
         "NOVA group 3: processed food.",
         "Green-Score A for environmental impact."
       ],
-      "rank": 20,
+      "rank": 19,
       "sourceUrl": "https://world.openfoodfacts.org/product/8003170034167"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=Dico+Passata+di+pomodoro",
+      "barcode": "8033753083886",
+      "name": "Dico Passata di pomodoro",
+      "pros": [
+        "Nutri-Score A on Open Food Facts.",
+        "NOVA group 3: processed food.",
+        "Green-Score A for environmental impact."
+      ],
+      "rank": 20,
+      "sourceUrl": "https://world.openfoodfacts.org/product/8033753083886"
     }
   ],
   "refreshRequested": false,
@@ -255,14 +255,12 @@
     "Open Food Facts",
     "Il Salvagente",
     "ADICONSUM APS",
-    "U.Di.Con.",
-    "Assoutenti APS",
     "Il Fatto Alimentare"
   ],
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, ADICONSUM APS, U.Di.Con., Assoutenti APS, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
+  "trustedSourceSummary": "Products sold in Italy were ranked with open data from Open Food Facts: Nutri-Score, NOVA processing level, Green-Score and how often each product is scanned. This is a nutrition and popularity ranking, not a laboratory taste test. Official consumer sources were checked first (Il Salvagente, ADICONSUM APS, Il Fatto Alimentare) but did not contain an explicit product list for this category.",
   "videoSource": "Open Food Facts: passata di pomodoro",
   "videoUrl": "https://world.openfoodfacts.org/category/strained-tomatoes"
 }
