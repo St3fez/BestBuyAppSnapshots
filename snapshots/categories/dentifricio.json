@@ -5,7 +5,7 @@
   "displayQuery": "dentifricio",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-28T14:12:59+00:00",
+  "lastUpdatedAt": "2027-01-02T12:11:18+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -231,13 +231,12 @@
   "refreshRequested": false,
   "sourceSignals": [
     "open product database",
-    "Open Beauty Facts",
-    "UNC"
+    "Open Beauty Facts"
   ],
   "stale": false,
   "status": "ready",
   "success": true,
-  "trustedSourceSummary": "Products sold in Italy were ranked by popularity on Open Beauty Facts. This open database does not provide quality scores, so treat these as widely used options rather than tested winners. Official consumer sources were checked first (UNC) but did not contain an explicit product list for this category.",
+  "trustedSourceSummary": "Products sold in Italy were ranked by popularity on Open Beauty Facts. This open database does not provide quality scores, so treat these as widely used options rather than tested winners. Official consumer sources were checked first (no explicit product list) but did not contain an explicit product list for this category.",
   "videoSource": "Open Beauty Facts: dentifricio",
   "videoUrl": "https://world.openbeautyfacts.org/category/toothpastes"
 }

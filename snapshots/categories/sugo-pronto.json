@@ -5,7 +5,7 @@
   "displayQuery": "sugo pronto",
   "error": null,
   "freshnessDays": 60,
-  "lastUpdatedAt": "2026-12-29T13:29:12+00:00",
+  "lastUpdatedAt": "2027-01-02T12:09:29+00:00",
   "message": "Downloaded snapshot ready.",
   "products": [
     {
@@ -225,18 +225,6 @@
       "sourceUrl": "https://world.openfoodfacts.org/product/4056489204183"
     },
     {
-      "amazonLink": "https://amazon.com/s?k=Eurospin+Sugo+Arrabbiata+sugo+pronto",
-      "barcode": "8017596007216",
-      "name": "Eurospin Sugo Arrabbiata",
-      "pros": [
-        "Nutri-Score D on Open Food Facts.",
-        "Green-Score B for environmental impact.",
-        "Listed in Italy on Open Food Facts (5 unique scans)."
-      ],
-      "rank": 19,
-      "sourceUrl": "https://world.openfoodfacts.org/product/8017596007216"
-    },
-    {
       "amazonLink": "https://amazon.com/s?k=Star+il+mio+gran+rag%C3%B9+con+speck+sugo+pronto",
       "barcode": "8000050017470",
       "name": "Star il mio gran ragù con speck",
@@ -245,8 +233,20 @@
         "NOVA group 4: ultra-processed food.",
         "Green-Score B for environmental impact."
       ],
-      "rank": 20,
+      "rank": 19,
       "sourceUrl": "https://world.openfoodfacts.org/product/8000050017470"
+    },
+    {
+      "amazonLink": "https://amazon.com/s?k=CARREFOUR+FRANCE+PESTO+alla+Genovese+sugo+pronto",
+      "barcode": "3560071420277",
+      "name": "CARREFOUR FRANCE PESTO alla Genovese",
+      "pros": [
+        "Nutri-Score D on Open Food Facts.",
+        "NOVA group 4: ultra-processed food.",
+        "Green-Score B for environmental impact."
+      ],
+      "rank": 20,
+      "sourceUrl": "https://world.openfoodfacts.org/product/3560071420277"
     }
   ],
   "refreshRequested": false,
